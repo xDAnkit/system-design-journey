@@ -14,6 +14,7 @@ This is not an app. There is no root build, lint, or test command. Each video to
 | `season-1/4.Database/` | Database: ScyllaDB with Fastify and Go (planned) |
 | `season-1/5.Stats/` | Stats: Insta Stats, and Blinkit-style quick commerce search (V1 and V2) |
 | `season-1/6.Insta-Story/` | Insta Story: architecture questions, a docs site, and the Fastify + Mongo + Redis + Kafka API with a single-file UI |
+| `season-1/7.Frontend/` | Frontend: a Vite + React 19 design system boilerplate, built bottom up from atoms to pages |
 
 New topic path: `season-1/<number>.<topic-name>/`.
 
@@ -51,6 +52,23 @@ The two quick commerce search folders share the same Kafka and Typesense contain
 | `3.Apps/1.Insta Story/` | Fastify 5 API, MongoDB, Redis counters, Kafka consumers, Swagger and the single-file UI in `public/index.html` |
 
 The app has its own README with the full run order: `pnpm install`, `pnpm dev` on port 5003, then `pnpm consumers` in a second terminal and `pnpm seed:insta` once.
+
+### Frontend folders
+
+| Path | Contents |
+|---|---|
+| `1.The-Boilerplate/` | Vite 8, React 19, TypeScript and CSS Modules. 14 atoms, 24 molecules, 29 organisms, 10 templates and five built pages: Home, Catalog, Cart, Checkout and admin Dashboard. Pages read mocks through their own `X.Services.ts` |
+
+Run from `1.The-Boilerplate`: `pnpm install`, then `pnpm dev`.
+
+| Command | Does |
+|---|---|
+| `pnpm dev` | dev server |
+| `pnpm build` | typecheck, then build |
+| `pnpm lint` | oxlint |
+| `pnpm check:structure` | layer imports, file suffixes, hex colours and the component registry |
+
+The app keeps its own README and docs: `1.The-Boilerplate/README.md` and `1.The-Boilerplate/docs/`.
 
 ## Shared scripts
 
