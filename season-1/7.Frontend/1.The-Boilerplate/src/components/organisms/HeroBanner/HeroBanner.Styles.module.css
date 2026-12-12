@@ -1,0 +1,12 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-background-alt);
+  font-family: var(--font-body);
+}

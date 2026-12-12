@@ -1,0 +1,19 @@
+/* Tokens only. No hex, no magic numbers. */
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-6) var(--space-5) var(--space-7);
+}
+
+.sectionHead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+@media (max-width: 720px) {
+  .section {
+    padding: var(--space-5) var(--space-4) var(--space-6);
+  }
+}

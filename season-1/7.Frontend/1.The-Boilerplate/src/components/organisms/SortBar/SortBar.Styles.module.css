@@ -1,0 +1,14 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+  font-family: var(--font-body);
+}
+
+.sort {
+  width: 200px;
+}

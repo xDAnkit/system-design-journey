@@ -1,0 +1,28 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  display: block;
+  background: linear-gradient(
+    90deg,
+    var(--color-background-alt) 25%,
+    var(--color-border) 37%,
+    var(--color-background-alt) 63%
+  );
+  background-size: 400% 100%;
+  border-radius: var(--radius-sm);
+  animation: shimmer 1400ms ease infinite;
+}
+
+.rounded {
+  border-radius: var(--radius-pill);
+}
+
+@keyframes shimmer {
+  from {
+    background-position: 100% 0;
+  }
+
+  to {
+    background-position: 0 0;
+  }
+}
