@@ -1,0 +1,47 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-background);
+  font-family: var(--font-body);
+  transition:
+    box-shadow 140ms ease,
+    transform 140ms ease;
+}
+
+.root:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.soldOut {
+  opacity: 0.7;
+}
+
+.media {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-2);
+}
+
+.heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}

@@ -105,3 +105,8 @@ The user reads fast and does not want to decode. Write so the answer is clear on
 | Confused user | If the user says they do not understand, restart from the problem in plain words. Do not add more detail. |
 | Say who acts | Mark each step as "I do" or "you do". |
 
+## Skill
+
+Before any change under `season-1/7.Frontend/`, read `skills/frontend-feature/SKILL.md`.
+The scoped rule for that folder is `rules/scoped/frontend.md`.
+The step list every feature follows is `season-1/7.Frontend/1.The-Boilerplate/docs/12-contributing.md`.

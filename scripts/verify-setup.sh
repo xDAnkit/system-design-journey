@@ -65,6 +65,12 @@ else
   bad "AGENTS.md synced"
 fi
 
+if scripts/sync-agent-rules.sh --check >/dev/null 2>&1; then
+  ok "agent adapters in sync"
+else
+  bad "agent adapters in sync"
+fi
+
 for f in rules/always/*.md rules/scoped/*.md; do
   [[ -f "$f" ]] && ok "file $f" || bad "file $f"
 done
