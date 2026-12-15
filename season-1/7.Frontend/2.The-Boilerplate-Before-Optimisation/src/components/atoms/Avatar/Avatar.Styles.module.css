@@ -1,0 +1,33 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  overflow: hidden;
+  background: var(--color-background-alt);
+  color: var(--color-text-muted);
+  font-family: var(--font-body);
+  font-weight: var(--weight-medium);
+  border-radius: var(--radius-pill);
+  object-fit: cover;
+}
+
+.sm {
+  width: var(--text-xl);
+  height: var(--text-xl);
+  font-size: var(--text-xs);
+}
+
+.md {
+  width: var(--space-6);
+  height: var(--space-6);
+  font-size: var(--text-sm);
+}
+
+.lg {
+  width: var(--space-8);
+  height: var(--space-8);
+  font-size: var(--text-lg);
+}

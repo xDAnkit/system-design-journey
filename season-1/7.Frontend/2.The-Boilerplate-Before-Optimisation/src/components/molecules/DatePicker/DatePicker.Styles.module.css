@@ -1,0 +1,25 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  line-height: var(--line-normal);
+}
+
+.root:focus-visible {
+  outline: none;
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-brand) 20%, transparent);
+}
+
+.root:disabled {
+  cursor: not-allowed;
+  background: var(--color-background-alt);
+  opacity: 0.6;
+}

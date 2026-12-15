@@ -1,0 +1,25 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.thumb {
+  width: var(--space-8);
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  background: transparent;
+  cursor: pointer;
+}
+
+.thumb:hover {
+  border-color: var(--color-border);
+}
+
+.active {
+  border-color: var(--color-brand);
+}

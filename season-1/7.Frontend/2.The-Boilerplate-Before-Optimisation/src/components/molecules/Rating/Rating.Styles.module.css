@@ -1,0 +1,38 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  line-height: var(--line-tight);
+}
+
+.stars {
+  position: relative;
+  display: inline-block;
+  color: var(--color-border);
+  letter-spacing: 0.05em;
+}
+
+.base {
+  display: block;
+}
+
+.fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.stars .fill {
+  color: var(--color-warning);
+}
+
+.count {
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+}
