@@ -1,6 +1,10 @@
-export type PageStatus = 'idle' | 'loading' | 'ready' | 'error'
+export interface ResetPasswordProps {
+  onNavigate: (href: string) => void
+  search?: string
+}
 
-export interface ResetPasswordState {
-  status: PageStatus
-  error?: string
+export interface ResetPasswordData {
+  brand: string
+  email: string | null
+  code: string | null
 }

@@ -1,6 +1,17 @@
-export type PageStatus = 'idle' | 'loading' | 'ready' | 'error'
+import type { UserRole, UserSummary } from '@/types'
 
-export interface CustomersState {
-  status: PageStatus
-  error?: string
+export interface CustomersProps {
+  onNavigate: (href: string) => void
 }
+
+export interface CustomerRow extends UserSummary {
+  orderCount: number
+  totalSpent: number
+  lastOrder?: string
+}
+
+export interface AdminCustomersData {
+  customers: CustomerRow[]
+}
+
+export type CustomerRole = UserRole

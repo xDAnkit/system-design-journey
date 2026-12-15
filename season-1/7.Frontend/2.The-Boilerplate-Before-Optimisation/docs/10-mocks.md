@@ -25,6 +25,7 @@ There is no backend yet. Mocks are the first data source, and they are a real da
 | `search.mock.ts` | type ahead suggestions |
 | `stats.mock.ts` | dashboard metrics for admin, seller and customer |
 | `site.mock.ts` | brand, footer columns and demo nav links |
+| `home.mock.ts` | home hero slides, popular searches, trust items, category copy and customer testimonials |
 
 ## Flow while there is no backend
 

@@ -1,6 +1,9 @@
-export type PageStatus = 'idle' | 'loading' | 'ready' | 'error'
+export interface SignupProps {
+  onNavigate: (href: string) => void
+  redirectTo?: string | null
+}
 
-export interface SignupState {
-  status: PageStatus
-  error?: string
+export interface SignupData {
+  brand: string
+  tagline: string
 }

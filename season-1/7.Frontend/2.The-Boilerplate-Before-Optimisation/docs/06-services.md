@@ -4,16 +4,16 @@ Pages never call http or socket. They call `X.Services.ts` or a domain service.
 
 | Folder | Entry | Status |
 | --- | --- | --- |
-| auth | getSession | stub |
-| user | getProfile | stub |
-| product | listProducts | stub |
+| auth | signIn, startSignup, startPasswordReset | ready |
+| user | listUsers | ready |
+| product | listProducts, getProduct, searchProducts | ready |
 | search | listSuggestions | stub |
-| cart | listCartLines | stub |
-| order | listOrders | stub |
+| cart | listCartLines, saveCartLines | ready |
+| order | listOrders, placeOrder, updateOrderStatus | ready |
 | payment | listPaymentMethods | stub |
 | coupon | listCoupons | stub |
 | review | listReviews | stub |
-| address | listAddresses | stub |
+| address | listAddresses, saveAddress | ready |
 | wishlist | listWishlist | stub |
 | upload | uploadFile | stub |
 | pdf | buildInvoice | stub |

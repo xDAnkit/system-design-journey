@@ -47,6 +47,14 @@ export function ProductSummary({
         <Badge tone="danger">{soldOutLabel}</Badge>
       )}
 
+      <div className={styles.delivery}>
+        <span className={styles.deliveryBadge}>10 min</span>
+        <div className={styles.deliveryCopy}>
+          <p className={styles.deliveryTitle}>Delivery in 10 minutes</p>
+          <p className={styles.deliveryDetail}>From a Jaldi-The Late store near you</p>
+        </div>
+      </div>
+
       <Divider />
 
       <ColorSwatch

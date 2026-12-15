@@ -2,8 +2,11 @@
 
 .root {
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: baseline;
   gap: var(--space-2);
+  min-width: 0;
+  max-width: 100%;
   color: var(--color-text);
   font-family: var(--font-body);
   line-height: var(--line-tight);

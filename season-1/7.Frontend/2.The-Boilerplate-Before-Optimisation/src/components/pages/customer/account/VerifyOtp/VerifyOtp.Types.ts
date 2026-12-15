@@ -1,6 +1,10 @@
-export type PageStatus = 'idle' | 'loading' | 'ready' | 'error'
+export interface VerifyOtpProps {
+  onNavigate: (href: string) => void
+  search?: string
+}
 
-export interface VerifyOtpState {
-  status: PageStatus
-  error?: string
+export interface VerifyOtpData {
+  brand: string
+  flow: 'signup' | 'reset' | null
+  email: string | null
 }

@@ -1,4 +1,32 @@
 /* Tokens only. No hex, no magic numbers. */
 .root {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.sectionHead {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.productCell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
 }

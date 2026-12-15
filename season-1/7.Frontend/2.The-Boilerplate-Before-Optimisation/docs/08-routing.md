@@ -48,7 +48,7 @@ Guards wrap a route. A page never checks the role itself, and never redirects on
 
 `Link` renders a react-router link for internal targets and a plain anchor for external ones. `AppRouter` gets `navigate` from `useNavigate` and passes it to each page as `onNavigate`, so a page never imports the router.
 
-`ProtectedRoute.tsx` and `RoleRoute.tsx` stay comment only until an auth session exists. The demo routes stay open, and each row keeps its `role` for when the guards turn on.
+`ProtectedRoute.tsx` sends a signed out user to `/signin` and keeps the return path in router state. `RoleRoute.tsx` sends a signed in user on the wrong role to their own home. The guards are live on every non public route in `appRoutes`.
 
 ## Hard rules
 

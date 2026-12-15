@@ -2,48 +2,35 @@
  * Layer: pages > customer/Cart
  * Purpose: edit the cart and see totals
  * Used by: App
- * TODO: persist lines in a cart store once one exists
  */
 
 import { useMemo, useState } from 'react'
 import { Heading, Text } from '@/components/atoms'
 import { CartLineItem, CartSummary, Footer, Header } from '@/components/organisms'
 import { EmptyState, MainLayout } from '@/components/templates'
-import type { CartLine, CartProps, CartTotals } from './Cart.Types'
-import { loadCart } from './Cart.Services'
+import { useAuth, useCart, useToast } from '@/context'
+import { accountLabel, roleHomePath } from '@/utils'
+import type { CartProps, CartTotals } from './Cart.Types'
+import { calculateTotals, loadCart } from './Cart.Services'
 import styles from './Cart.Styles.module.css'
 
-const FREE_SHIPPING_FROM = 4999
-const SHIPPING_FEE = 79
-const FLAT_DISCOUNT = 500
-const DISCOUNT_FROM = 5000
-const TAX_RATE = 0.05
-
 export function Cart({ onNavigate }: CartProps) {
-  const { brand, tagline, legal, columns, lines: seedLines } = loadCart()
-  const [lines, setLines] = useState<CartLine[]>(seedLines)
+  const { user, signOut } = useAuth()
+  const { lines, itemCount, changeQuantity, removeLine } = useCart()
+  const { show } = useToast()
+  const [query, setQuery] = useState('')
+  const { brand, tagline, legal, columns } = loadCart()
+  const totals = useMemo<CartTotals>(() => calculateTotals(lines), [lines])
 
-  const totals = useMemo<CartTotals>(() => {
-    const itemsTotal = lines.reduce((sum, line) => sum + line.product.price * line.quantity, 0)
-    const discount = itemsTotal >= DISCOUNT_FROM ? FLAT_DISCOUNT : 0
-    const shipping = itemsTotal === 0 || itemsTotal >= FREE_SHIPPING_FROM ? 0 : SHIPPING_FEE
-    const tax = Math.round(itemsTotal * TAX_RATE)
-
-    return { itemsTotal, discount, shipping, tax, total: itemsTotal - discount + shipping + tax }
-  }, [lines])
-
-  function changeQuantity(id: string, quantity: number) {
-    setLines((current) =>
-      current.map((line) =>
-        line.id === id
-          ? { ...line, quantity: Math.min(Math.max(1, quantity), line.maxQuantity) }
-          : line,
-      ),
-    )
+  function handleSearchSubmit(value: string) {
+    const needle = value.trim()
+    onNavigate(needle ? `/catalog?q=${encodeURIComponent(needle)}` : '/catalog')
   }
 
-  function removeLine(id: string) {
-    setLines((current) => current.filter((line) => line.id !== id))
+  function handleSignOut() {
+    signOut()
+    show('Signed out.', 'info')
+    onNavigate('/')
   }
 
   return (
@@ -51,16 +38,20 @@ export function Cart({ onNavigate }: CartProps) {
       header={
         <Header
           brand={brand}
-          cartCount={lines.length}
+          cartCount={itemCount}
           cartLabel="Cart"
-          accountLabel="Account"
-          searchValue=""
+          accountLabel={accountLabel(user?.name)}
+          accountUser={user}
+          signOutLabel="Sign out"
+          searchValue={query}
           searchLabel="Search products"
-          searchPlaceholder="Search headphones, shirts, lamps"
+          searchPlaceholder="Search for anything you need"
           searchSubmitLabel="Search"
-          onSearch={() => onNavigate('/catalog')}
+          onSearch={setQuery}
+          onSearchSubmit={handleSearchSubmit}
           onOpenCart={() => onNavigate('/cart')}
-          onOpenAccount={() => onNavigate('/signin')}
+          onOpenAccount={() => onNavigate(user ? roleHomePath(user.role) : '/signin')}
+          onSignOut={handleSignOut}
         />
       }
       footer={
@@ -73,7 +64,8 @@ export function Cart({ onNavigate }: CartProps) {
             Your cart
           </Heading>
           <Text size="sm" tone="muted">
-            {lines.length} line{lines.length === 1 ? '' : 's'} ready to check out.
+            {itemCount} item{itemCount === 1 ? '' : 's'} in {lines.length} line
+            {lines.length === 1 ? '' : 's'} ready to check out.
           </Text>
         </div>
 

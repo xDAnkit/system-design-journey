@@ -1,6 +1,13 @@
-export type PageStatus = 'idle' | 'loading' | 'ready' | 'error'
+import type { StatItem } from '@/mocks'
+import type { OrderRecord } from '@/services/order'
+import type { SiteChrome } from '@/types'
 
-export interface DashboardState {
-  status: PageStatus
-  error?: string
+export interface DashboardProps {
+  onNavigate: (href: string) => void
+}
+
+export interface DashboardData extends SiteChrome {
+  stats: StatItem[]
+  recentOrders: OrderRecord[]
+  totalOrders: number
 }

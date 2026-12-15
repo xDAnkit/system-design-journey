@@ -1,4 +1,19 @@
 /* Tokens only. No hex, no magic numbers. */
 .root {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-3);
+  align-items: end;
+}
+
+.productCell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
 }

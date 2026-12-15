@@ -5,5 +5,6 @@ export interface ImageProps {
   alt: string
   ratio?: ImageRatio
   rounded?: boolean
+  loading?: 'lazy' | 'eager'
   className?: string
 }

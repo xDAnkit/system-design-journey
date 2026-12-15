@@ -1,2 +1,2 @@
 export { AutoComplete } from './AutoComplete.Component'
-export type { AutoCompleteProps } from './AutoComplete.Types'
+export type { AutoCompleteItem, AutoCompleteProps } from './AutoComplete.Types'

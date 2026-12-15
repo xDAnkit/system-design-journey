@@ -1,8 +1,8 @@
-export interface Product {
-  id: string
-}
+import type { ProductSummary } from '@/types'
+
+export type Product = ProductSummary
 
 export interface ProductPage {
-  items: Product[]
+  items: ProductSummary[]
   totalCount: number
 }

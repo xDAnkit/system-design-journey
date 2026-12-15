@@ -5,6 +5,21 @@ export { cartLines } from './cart.mock'
 export type { CartLine } from './cart.mock'
 export { categories } from './categories.mock'
 export type { CategoryItem } from './categories.mock'
+export {
+  homeCategoryCopy,
+  homeHeroSlides,
+  homePopularSearches,
+  homeTestimonials,
+  homeTrendingCopy,
+  homeTrustItems,
+} from './home.mock'
+export type {
+  HomeCategoryCopy,
+  HomeTestimonialCopy,
+  HomeTrendingCopy,
+  HomeTrustItemCopy,
+} from './home.mock'
+export { defaultLocationId, locations } from './locations.mock'
 export { adminOrders } from './orders-admin.mock'
 export { orders } from './orders.mock'
 export { findProduct, products } from './products.mock'

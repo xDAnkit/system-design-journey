@@ -1,9 +1,13 @@
+import { findProduct, products } from '@/mocks'
 import type { ProductPage } from './product.types'
 
 /**
- * TODO: replace the stub with the real call.
- * Only services call http or socket. Pages never do.
+ * Mock product reads, replaced by the catalog API later.
  */
 export function listProducts(): ProductPage {
-  return { items: [], totalCount: 0 }
+  return { items: products, totalCount: products.length }
+}
+
+export function getProduct(id: string) {
+  return findProduct(id) ?? null
 }

@@ -10,3 +10,8 @@ export function writeStorage(key: string, value: string): void {
   if (typeof localStorage === 'undefined') return
   localStorage.setItem(key, value)
 }
+
+export function removeStorage(key: string): void {
+  if (typeof localStorage === 'undefined') return
+  localStorage.removeItem(key)
+}

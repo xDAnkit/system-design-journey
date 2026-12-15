@@ -1,6 +1,10 @@
-export type PageStatus = 'idle' | 'loading' | 'ready' | 'error'
+import type { OrderRecord } from '@/services/order'
+import type { SiteChrome } from '@/types'
 
-export interface OrderListState {
-  status: PageStatus
-  error?: string
+export interface OrderListProps {
+  onNavigate: (href: string) => void
+}
+
+export interface OrderListData extends SiteChrome {
+  orders: OrderRecord[]
 }

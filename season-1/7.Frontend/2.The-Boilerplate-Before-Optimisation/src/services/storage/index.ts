@@ -1,1 +1,1 @@
-export { readStorage, writeStorage } from './storage.service'
+export { readStorage, removeStorage, writeStorage } from './storage.service'

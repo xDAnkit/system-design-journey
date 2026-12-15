@@ -40,7 +40,7 @@ export function SearchBar({
             items={suggestions}
             label={suggestionsLabel}
             emptyLabel={emptyLabel}
-            onPick={onChange}
+            onPick={(item) => onChange(item.label)}
           />
         </div>
       ) : null}

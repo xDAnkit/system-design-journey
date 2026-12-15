@@ -50,7 +50,7 @@ Every component is one row. A new folder without a row fails review.
 | organisms | SearchBar | global search with suggestions | styled |
 | organisms | AutoComplete | suggestion list for a text query | styled |
 | organisms | PageNavLinks | page level navigation links | styled |
-| organisms | HeroBanner | first screen promotion | styled |
+| organisms | HeroBanner | first screen promotion slider | styled |
 | organisms | ProductCard | one product in a grid | styled |
 | organisms | ProductGrid | responsive grid of product cards | styled |
 | organisms | ProductGallery | image gallery for one product | styled |
@@ -66,9 +66,11 @@ Every component is one row. A new folder without a row fails review.
 | organisms | SortBar | sort order for a product list | styled |
 | organisms | ImagePreview | zoom view for an image | styled |
 | organisms | Dialog | modal confirmation or form | styled |
+| organisms | LocationPicker | modal to pick a delivery location | styled |
 | organisms | NotificationBell | bell with unread count | styled |
 | organisms | UserMenu | account menu for the current user | styled |
 | organisms | AuthForm | shared sign in and sign up form | styled |
+| organisms | AddressForm | delivery address form in a dialog | styled |
 | organisms | DataTable | table with sort and paging | styled |
 | organisms | StatsCard | one metric with trend | styled |
 | organisms | KpiRow | row of stats cards | styled |
@@ -90,23 +92,22 @@ Every component is one row. A new folder without a row fails review.
 | --- | --- | --- | --- | --- | --- |
 | pages | Home | public/Home | MainLayout | mock | built |
 | pages | ProductList | customer/Catalog/ProductList | MainLayout | mock | built |
-| pages | Cart | customer/Cart | MainLayout | mock | built |
-| pages | Checkout | customer/Checkout | MainLayout | mock | built |
+| pages | ProductDetails | customer/Catalog/ProductDetails | MainLayout | mock | built |
+| pages | Cart | customer/Cart | MainLayout | state | built |
+| pages | Checkout | customer/Checkout | MainLayout | state | built |
+| pages | Signin | customer/account/Signin | AuthLayout | state | built |
+| pages | Signup | customer/account/Signup | AuthLayout | state | built |
+| pages | ResetPassword | customer/account/ResetPassword | AuthLayout | state | built |
+| pages | VerifyOtp | customer/account/VerifyOtp | AuthLayout | state | built |
+| pages | Profile | customer/account/Profile | MainLayout | state | built |
+| pages | Dashboard | customer/Dashboard | MainLayout | state | built |
+| pages | OrderList | customer/Orders/OrderList | MainLayout | state | built |
+| pages | OrderDetails | customer/Orders/OrderDetails | MainLayout | state | built |
 | pages | Dashboard | admin/Dashboard | AdminLayout | mock | built |
-| pages | Signin | customer/account/Signin | AuthLayout | state | planned |
-| pages | Signup | customer/account/Signup | AuthLayout | state | planned |
-| pages | ResetPassword | customer/account/ResetPassword | AuthLayout | state | planned |
-| pages | VerifyOtp | customer/account/VerifyOtp | AuthLayout | state | planned |
-| pages | Profile | customer/account/Profile | MainLayout | static | planned |
-| pages | Dashboard | customer/Dashboard | MainLayout | state | planned |
-| pages | OrderList | customer/Orders/OrderList | MainLayout | state | planned |
-| pages | OrderDetails | customer/Orders/OrderDetails | MainLayout | state | planned |
-| pages | Products | admin/Products | AdminLayout | state | planned |
-| pages | Orders | admin/Orders | AdminLayout | state | planned |
-| pages | Customers | admin/Customers | AdminLayout | state | planned |
-| pages | Dashboard | seller/Dashboard | MainLayout | state | planned |
-| pages | Products | seller/Products | MainLayout | state | planned |
+| pages | Products | admin/Products | AdminLayout | mock | built |
+| pages | Orders | admin/Orders | AdminLayout | state | built |
+| pages | Customers | admin/Customers | AdminLayout | state | built |
+| pages | Dashboard | seller/Dashboard | AdminLayout | state | built |
+| pages | Products | seller/Products | AdminLayout | mock | built |
 
-Five pages compose the organisms today. Every other page folder keeps an
-`index.ts` marker only, so the structure check still passes.
-See `docs/11-roadmap.md`.
+Every page row above composes organisms and services. See `docs/11-roadmap.md`.

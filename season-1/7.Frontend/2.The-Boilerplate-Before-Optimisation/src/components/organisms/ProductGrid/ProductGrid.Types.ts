@@ -1,4 +1,9 @@
-import type { ProductSummary } from '@/types'
+import type { ProductCardVariant, ProductSummary } from '@/types'
+
+export interface ProductQuantity {
+  quantity: number
+  maxQuantity: number
+}
 
 export interface ProductGridProps {
   products: ProductSummary[]
@@ -7,6 +12,15 @@ export interface ProductGridProps {
   ratingLabel: string
   addLabel: string
   soldOutLabel: string
+  quantities: Record<string, ProductQuantity>
+  decreaseLabel: string
+  increaseLabel: string
+  variant?: ProductCardVariant
+  showRank?: boolean
+  viewLabel?: string
+  loading?: boolean
+  loadingLabel?: string
   onOpen: (id: string) => void
   onAdd: (id: string) => void
+  onQuantityChange: (id: string, quantity: number) => void
 }

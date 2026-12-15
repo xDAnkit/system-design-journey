@@ -1,11 +1,4 @@
-import type { ProductSummary, SiteChrome } from '@/types'
-
-export interface CartLine {
-  id: string
-  product: ProductSummary
-  quantity: number
-  maxQuantity: number
-}
+import type { SiteChrome } from '@/types'
 
 export interface CartProps {
   onNavigate: (href: string) => void
@@ -19,6 +12,4 @@ export interface CartTotals {
   total: number
 }
 
-export interface CartData extends SiteChrome {
-  lines: CartLine[]
-}
+export interface CartData extends SiteChrome {}

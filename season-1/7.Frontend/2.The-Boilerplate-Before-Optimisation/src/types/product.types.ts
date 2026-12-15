@@ -1,6 +1,8 @@
-export type ProductCategory = 'electronics' | 'fashion' | 'home' | 'beauty'
+export type ProductCategory = 'electronics' | 'fashion' | 'home' | 'beauty' | 'grocery'
 
 export type ProductTag = 'new' | 'bestseller' | 'limited'
+
+export type ProductCardVariant = 'standard' | 'compact' | 'horizontal' | 'overlay'
 
 export interface ProductSummary {
   id: string
@@ -14,4 +16,5 @@ export interface ProductSummary {
   image: string
   inStock: boolean
   tag?: ProductTag
+  keywords?: string[]
 }

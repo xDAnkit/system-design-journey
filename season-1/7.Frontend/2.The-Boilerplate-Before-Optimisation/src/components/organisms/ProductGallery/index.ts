@@ -1,2 +1,2 @@
 export { ProductGallery } from './ProductGallery.Component'
-export type { ProductGalleryProps } from './ProductGallery.Types'
+export type { GalleryFocus, GalleryImage, ProductGalleryProps } from './ProductGallery.Types'

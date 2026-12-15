@@ -2,6 +2,7 @@ import type { ProductSummary, SiteChrome } from '@/types'
 
 export interface ProductListProps {
   onNavigate: (href: string) => void
+  search?: string
 }
 
 export interface PriceBand {
@@ -20,7 +21,6 @@ export interface CatalogCategory {
 }
 
 export interface CatalogData extends SiteChrome {
-  cartCount: number
   products: ProductSummary[]
   categories: CatalogCategory[]
 }

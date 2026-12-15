@@ -1,6 +1,7 @@
-export type PageStatus = 'idle' | 'loading' | 'ready' | 'error'
+import type { SiteChrome } from '@/types'
 
-export interface ProfileState {
-  status: PageStatus
-  error?: string
+export interface ProfileProps {
+  onNavigate: (href: string) => void
 }
+
+export interface ProfileData extends SiteChrome {}

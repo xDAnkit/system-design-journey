@@ -14,11 +14,12 @@ export interface FooterColumnCopy {
   items: FooterLink[]
 }
 
-export const brandName = 'Shopfront'
+export const brandName = 'Jaldi-The Late'
 
-export const brandTagline = 'Everyday things, well made.'
+export const brandTagline = 'Everything you need, delivered in 10 minutes.'
 
-export const footerLegal = 'Demo storefront for the Season 1 frontend. No real orders are placed.'
+export const footerLegal =
+  'Jaldi-The Late demo store. Accounts, cart and orders are saved in this browser only.'
 
 export const footerColumns: FooterColumnCopy[] = [
   {
@@ -35,8 +36,8 @@ export const footerColumns: FooterColumnCopy[] = [
     title: 'Account',
     items: [
       { label: 'Checkout', href: '/checkout' },
-      { label: 'Sign in', href: '/signin' },
       { label: 'Orders', href: '/orders' },
+      { label: 'Profile', href: '/account/profile' },
     ],
   },
   {
@@ -53,6 +54,4 @@ export const navLinks: FooterLink[] = [
   { label: 'Home', href: '/' },
   { label: 'Catalog', href: '/catalog' },
   { label: 'Cart', href: '/cart' },
-  { label: 'Checkout', href: '/checkout' },
-  { label: 'Admin', href: '/admin' },
 ]

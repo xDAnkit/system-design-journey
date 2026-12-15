@@ -1,15 +1,34 @@
+import { readStorage, removeStorage, writeStorage } from '@/services/storage'
+
 /**
- * TODO: store the token from the auth service here.
+ * Keeps the current mock session in local storage.
  */
 export interface SessionInfo {
   userId: string | null
   token: string | null
 }
 
+const SESSION_KEY = 'shopfront.session'
+
 export function readSession(): SessionInfo {
-  return { userId: null, token: null }
+  const raw = readStorage(SESSION_KEY)
+  if (!raw) return { userId: null, token: null }
+
+  try {
+    const parsed = JSON.parse(raw) as Partial<SessionInfo>
+    return {
+      userId: typeof parsed.userId === 'string' ? parsed.userId : null,
+      token: typeof parsed.token === 'string' ? parsed.token : null,
+    }
+  } catch {
+    return { userId: null, token: null }
+  }
+}
+
+export function writeSession(info: SessionInfo): void {
+  writeStorage(SESSION_KEY, JSON.stringify(info))
 }
 
 export function clearSession(): void {
-  // TODO: remove the stored token
+  removeStorage(SESSION_KEY)
 }

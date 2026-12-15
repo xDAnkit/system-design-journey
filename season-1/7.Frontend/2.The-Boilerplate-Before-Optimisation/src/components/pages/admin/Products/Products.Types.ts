@@ -1,6 +1,10 @@
-export type PageStatus = 'idle' | 'loading' | 'ready' | 'error'
+import type { ProductSummary } from '@/types'
 
-export interface ProductsState {
-  status: PageStatus
-  error?: string
+export interface ProductsProps {
+  onNavigate: (href: string) => void
+}
+
+export interface AdminProductsData {
+  items: ProductSummary[]
+  totalCount: number
 }

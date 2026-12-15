@@ -3,6 +3,8 @@ export type OrderStatus = 'placed' | 'packed' | 'shipped' | 'delivered' | 'cance
 export interface OrderLine {
   productId: string
   name: string
+  brand?: string
+  image?: string
   quantity: number
   price: number
 }

@@ -1,19 +1,38 @@
 /* Tokens only. No hex, no magic numbers. */
 
 .root {
-  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
   padding: var(--space-1);
-  list-style: none;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-background);
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-lg);
   font-family: var(--font-body);
 }
 
+.title {
+  margin: 0;
+  padding: var(--space-1) var(--space-2);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  max-height: 60vh;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
 .option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
   width: 100%;
-  padding: var(--space-2) var(--space-3);
+  padding: var(--space-2);
   border: 0;
   border-radius: var(--radius-sm);
   background: transparent;
@@ -25,9 +44,57 @@
   cursor: pointer;
 }
 
-.option:hover {
+.option:hover,
+.active {
   background: var(--color-background-alt);
+}
+
+.active {
+  box-shadow: inset 3px 0 0 var(--color-brand);
+}
+
+.thumb {
+  display: block;
+  flex: none;
+  width: var(--space-7);
+  height: var(--space-7);
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--color-background-alt);
+}
+
+.optionText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-0);
+  min-width: 0;
+}
+
+.price {
+  flex: none;
+  white-space: nowrap;
+}
+
+.action {
+  width: 100%;
+  padding: var(--space-2);
+  border: 0;
+  border-top: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: transparent;
   color: var(--color-brand);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  line-height: var(--line-normal);
+  text-align: left;
+  cursor: pointer;
+}
+
+.action:hover {
+  background: var(--color-background-alt);
+  color: var(--color-brand-strong);
 }
 
 .empty {

@@ -1,2 +1,2 @@
 export { ProductGrid } from './ProductGrid.Component'
-export type { ProductGridProps } from './ProductGrid.Types'
+export type { ProductGridProps, ProductQuantity } from './ProductGrid.Types'

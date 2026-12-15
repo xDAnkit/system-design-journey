@@ -1,14 +1,14 @@
 /**
  * Layer: pages > admin/Dashboard
- * Purpose: store health, today numbers and the newest orders
+ * Purpose: store health, live numbers and the newest orders
  * Used by: App
- * TODO: swap adminStats and adminOrders for a dashboard service
  */
 
 import { useState } from 'react'
 import { Badge, Button, Heading, Text } from '@/components/atoms'
 import { DataTable, KpiRow, Sidebar } from '@/components/organisms'
 import { AdminLayout } from '@/components/templates'
+import { useAuth, useToast } from '@/context'
 import { formatCurrency, formatDay } from '@/utils'
 import type { OrderStatus } from '@/types'
 import type { DashboardProps } from './Dashboard.Types'
@@ -39,8 +39,16 @@ const COLUMNS = [
 ]
 
 export function Dashboard({ onNavigate }: DashboardProps) {
+  const { signOut } = useAuth()
+  const { show } = useToast()
   const [page, setPage] = useState(1)
   const { stats, orders } = loadDashboard()
+
+  function handleSignOut() {
+    signOut()
+    show('Signed out.', 'info')
+    onNavigate('/')
+  }
 
   const rows = orders.map((order) => ({
     id: order.id,
@@ -75,12 +83,22 @@ export function Dashboard({ onNavigate }: DashboardProps) {
           title="Store admin"
           links={NAV_LINKS}
           onNavigate={onNavigate}
+          footer={
+            <Button variant="ghost" size="sm" fullWidth onClick={handleSignOut}>
+              Sign out
+            </Button>
+          }
         />
       }
       actions={
-        <Button variant="secondary" size="sm" onClick={() => onNavigate('/')}>
-          View store
-        </Button>
+        <div className={styles.actions}>
+          <Button variant="secondary" size="sm" onClick={() => onNavigate('/admin/orders')}>
+            Manage orders
+          </Button>
+          <Button variant="secondary" size="sm" onClick={() => onNavigate('/')}>
+            View store
+          </Button>
+        </div>
       }
     >
       <div className={styles.root}>
@@ -98,7 +116,7 @@ export function Dashboard({ onNavigate }: DashboardProps) {
               Recent orders
             </Heading>
             <Text size="sm" tone="muted">
-              The last {orders.length} orders from the mock feed.
+              The latest {orders.length} orders across all customers.
             </Text>
           </div>
 

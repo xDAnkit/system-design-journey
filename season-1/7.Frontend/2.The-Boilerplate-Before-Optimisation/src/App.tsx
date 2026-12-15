@@ -1,32 +1,21 @@
-import { BrowserRouter, useLocation, useNavigate } from 'react-router'
-import { Button, Text } from '@/components/atoms'
+import { useLayoutEffect } from 'react'
+import { BrowserRouter, useLocation } from 'react-router'
+import { Toast } from '@/components/molecules'
 import { ErrorBoundary } from '@/components/templates'
+import { useToast } from '@/context'
 import { AppRouter } from '@/routes'
-import { navLinks } from '@/mocks'
 import styles from './App.Styles.module.css'
 
 function AppShell() {
-  const navigate = useNavigate()
-  const { pathname } = useLocation()
+  const { pathname, search } = useLocation()
+  const toast = useToast()
+
+  useLayoutEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname, search])
 
   return (
     <div className={styles.app}>
-      <nav className={styles.switcher} aria-label="Demo pages">
-        <Text size="xs" tone="muted" className={styles.label}>
-          Demo pages
-        </Text>
-        {navLinks.map((link) => (
-          <Button
-            key={link.href}
-            size="sm"
-            variant={pathname === link.href ? 'primary' : 'ghost'}
-            onClick={() => navigate(link.href)}
-          >
-            {link.label}
-          </Button>
-        ))}
-      </nav>
-
       <ErrorBoundary
         key={pathname}
         title="This page failed to render"
@@ -35,6 +24,17 @@ function AppShell() {
       >
         <AppRouter />
       </ErrorBoundary>
+
+      {toast.message ? (
+        <div className={styles.toastHost}>
+          <Toast
+            message={toast.message}
+            tone={toast.tone}
+            dismissLabel="Dismiss message"
+            onDismiss={toast.dismiss}
+          />
+        </div>
+      ) : null}
     </div>
   )
 }

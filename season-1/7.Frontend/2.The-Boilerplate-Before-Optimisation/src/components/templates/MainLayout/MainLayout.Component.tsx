@@ -2,7 +2,7 @@
  * Layer: templates > MainLayout
  * Purpose: public and customer shell with header, main and footer slots
  * Used by: Home, Catalog, Cart, Checkout, Orders pages
- * TODO: skip link, scroll reset on route change
+ * TODO: skip link
  */
 
 import type { MainLayoutProps } from './MainLayout.Types'

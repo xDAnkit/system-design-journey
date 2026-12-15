@@ -1,4 +1,4 @@
-import type { AddressSummary, ProductSummary, SiteChrome } from '@/types'
+import type { SiteChrome } from '@/types'
 
 export interface CheckoutProps {
   onNavigate: (href: string) => void
@@ -12,13 +12,4 @@ export interface CheckoutSummary {
   total: number
 }
 
-export interface CheckoutLine {
-  id: string
-  product: ProductSummary
-  quantity: number
-}
-
-export interface CheckoutData extends SiteChrome {
-  addresses: AddressSummary[]
-  lines: CheckoutLine[]
-}
+export interface CheckoutData extends SiteChrome {}

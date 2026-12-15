@@ -1,6 +1,9 @@
-export type PageStatus = 'idle' | 'loading' | 'ready' | 'error'
+import type { OrderRecord } from '@/services/order'
 
-export interface OrdersState {
-  status: PageStatus
-  error?: string
+export interface OrdersProps {
+  onNavigate: (href: string) => void
+}
+
+export interface AdminOrdersData {
+  orders: OrderRecord[]
 }

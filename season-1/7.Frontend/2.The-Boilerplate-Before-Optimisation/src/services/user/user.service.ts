@@ -1,9 +1,13 @@
+import { getAccountUsers, getCurrentUser } from '@/services/auth'
 import type { User } from './user.types'
 
 /**
- * TODO: replace the stub with the real call.
- * Only services call http or socket. Pages never do.
+ * Mock user lookups that read from the auth account store.
  */
 export function getProfile(): User | null {
-  return null
+  return getCurrentUser()
+}
+
+export function listUsers(): User[] {
+  return getAccountUsers()
 }

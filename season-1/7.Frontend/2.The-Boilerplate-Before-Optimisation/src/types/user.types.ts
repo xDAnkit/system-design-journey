@@ -5,6 +5,7 @@ export interface UserSummary {
   name: string
   email: string
   role: UserRole
+  phone?: string
 }
 
 export interface AddressSummary {

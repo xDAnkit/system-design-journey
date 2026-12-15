@@ -1,4 +1,13 @@
 /* Tokens only. No hex, no magic numbers. */
+
 .root {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
 }

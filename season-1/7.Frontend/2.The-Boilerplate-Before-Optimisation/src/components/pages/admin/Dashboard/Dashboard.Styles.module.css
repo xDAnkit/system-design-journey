@@ -16,3 +16,9 @@
   flex-direction: column;
   gap: var(--space-1);
 }
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}

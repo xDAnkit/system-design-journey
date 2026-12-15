@@ -14,10 +14,14 @@ export function Footer({ brand, tagline, columns, legal }: FooterProps) {
   return (
     <footer className={styles.root}>
       <div className={styles.grid}>
-        <div className={styles.intro}>
-          <Text size="md" weight="bold">
-            {brand}
-          </Text>
+        <div className={styles.intro} aria-label={brand}>
+          <span className={styles.logo} aria-hidden="true">
+            <span className={styles.logoWord}>
+              <span className={styles.logoJal}>Jal</span>
+              <span className={styles.logoDi}>di</span>
+            </span>
+            <span className={styles.logoSub}>THE LATE</span>
+          </span>
           <Text size="sm" tone="muted">
             {tagline}
           </Text>
