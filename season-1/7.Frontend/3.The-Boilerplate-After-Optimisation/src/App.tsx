@@ -1,5 +1,6 @@
-import { useLayoutEffect } from "react";
+import { Suspense, useLayoutEffect } from "react";
 import { BrowserRouter, useLocation } from "react-router";
+import { Spinner } from "@/components/atoms";
 import { Toast } from "@/components/molecules";
 import { ErrorBoundary } from "@/components/templates";
 import { useToast } from "@/context";
@@ -22,7 +23,15 @@ function AppShell() {
         body="Pick another page above, or reload the tab to start again."
         retryLabel="Try again"
       >
-        <AppRouter />
+        <Suspense
+          fallback={
+            <div className={styles.routeLoading}>
+              <Spinner size="lg" label="Loading page" />
+            </div>
+          }
+        >
+          <AppRouter />
+        </Suspense>
       </ErrorBoundary>
 
       {toast.message ? (

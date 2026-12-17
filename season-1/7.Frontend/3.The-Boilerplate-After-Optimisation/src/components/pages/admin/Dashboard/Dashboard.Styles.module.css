@@ -5,18 +5,6 @@
   gap: var(--space-6);
 }
 
-.section {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
-}
-
-.sectionHead {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-}
-
 .actions {
   display: flex;
   flex-wrap: wrap;

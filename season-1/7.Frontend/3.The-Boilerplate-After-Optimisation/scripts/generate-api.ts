@@ -136,6 +136,38 @@ const apiCategories = categories.map((category) => ({
   image: imageAsset(category.image),
 }));
 
+const BESTSELLER_LIMIT = 8;
+const NEW_ARRIVAL_LIMIT = 10;
+const TRENDING_LIMIT = 5;
+
+const apiHomeCategories = homeCategoryCopy.map((copy) => {
+  const category = apiCategories.find((item) => item.id === copy.id);
+  return {
+    id: copy.id,
+    name: category?.name ?? copy.id,
+    count: apiProducts.filter((product) => product.category === copy.id).length,
+    image: category?.image ?? defaultImage(),
+    caption: copy.caption,
+  };
+});
+
+const bestSellers = apiProducts
+  .filter((product) => product.inStock && product.tag === "bestseller")
+  .sort((left, right) => right.reviewCount - left.reviewCount)
+  .slice(0, BESTSELLER_LIMIT);
+
+const newArrivals = apiProducts
+  .filter((product) => product.inStock && product.tag === "new")
+  .sort((left, right) => right.reviewCount - left.reviewCount)
+  .slice(0, NEW_ARRIVAL_LIMIT);
+
+function rankProducts(items: typeof apiProducts) {
+  return [...items].sort(
+    (left, right) =>
+      right.rating * right.reviewCount - left.rating * left.reviewCount,
+  );
+}
+
 writeJson("products.json", {
   items: apiProducts,
   totalCount: apiProducts.length,
@@ -155,13 +187,31 @@ writeJson("home.json", {
     ...slide,
     image: imageAsset(heroSource[slide.art]),
   })),
-  categories: apiCategories,
   popularSearches: homePopularSearches,
   trustItems: homeTrustItems,
-  categoryCopy: homeCategoryCopy,
-  trendingCopy: homeTrendingCopy,
-  testimonials: homeTestimonials,
 });
+
+writeJson("home-categories.json", { items: apiHomeCategories });
+
+writeJson("home-best-sellers.json", { items: bestSellers });
+
+writeJson("home-new-arrivals.json", { items: newArrivals });
+
+for (const copy of homeTrendingCopy) {
+  const ranked = rankProducts(
+    apiProducts.filter(
+      (product) => product.inStock && product.category === copy.id,
+    ),
+  ).slice(0, TRENDING_LIMIT);
+  writeJson(`home-trending/${copy.id}.json`, {
+    id: copy.id,
+    label: copy.label,
+    caption: copy.caption,
+    products: ranked,
+  });
+}
+
+writeJson("home-testimonials.json", { items: homeTestimonials });
 
 writeJson("locations.json", { defaultId: defaultLocationId, items: locations });
 
@@ -175,5 +225,5 @@ writeJson("site.json", {
 });
 
 console.log(
-  `GET API generated: ${apiProducts.length} products, ${apiCategories.length} categories, ${homeHeroSlides.length} hero slides`,
+  `GET API generated: ${apiProducts.length} products, ${apiCategories.length} categories, ${homeHeroSlides.length} hero slides, home section files`,
 );

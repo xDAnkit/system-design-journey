@@ -6,28 +6,32 @@
 
 import { useState } from "react";
 import { Button, Heading, Text } from "@/components/atoms";
-import {
-  EmptyStateBlock,
-  Footer,
-  Header,
-  KpiRow,
-  OrderCard,
-} from "@/components/organisms";
-import { MainLayout } from "@/components/templates";
+import { Footer, Header } from "@/components/organisms";
+import { LazyVisible, MainLayout } from "@/components/templates";
 import { useAuth, useCart, useToast } from "@/context";
+import { createLazyComponent } from "@/services/lazy";
 import { accountLabel, roleHomePath } from "@/utils";
-import type { OrderStatus } from "@/types";
+import type { KpiSectionProps } from "./Parts/KpiSection";
+import type { RecentOrdersSectionProps } from "./Parts/RecentOrdersSection";
 import type { DashboardProps } from "./Dashboard.Types";
 import { loadCustomerDashboard } from "./Dashboard.Services";
 import styles from "./Dashboard.Styles.module.css";
 
-const STATUS_LABEL: Record<OrderStatus, string> = {
-  placed: "Placed",
-  packed: "Packed",
-  shipped: "Shipped",
-  delivered: "Delivered",
-  cancelled: "Cancelled",
-};
+const kpiSection = createLazyComponent<KpiSectionProps>(
+  "customer.dashboard.kpi",
+  () =>
+    import("./Parts/KpiSection").then((module) => ({
+      default: module.KpiSection,
+    })),
+);
+
+const recentOrdersSection = createLazyComponent<RecentOrdersSectionProps>(
+  "customer.dashboard.recentOrders",
+  () =>
+    import("./Parts/RecentOrdersSection").then((module) => ({
+      default: module.RecentOrdersSection,
+    })),
+);
 
 export function Dashboard({ onNavigate }: DashboardProps) {
   const { user, signOut } = useAuth();
@@ -94,12 +98,12 @@ export function Dashboard({ onNavigate }: DashboardProps) {
           </Text>
         </div>
 
-        <KpiRow
-          label="Your account at a glance"
-          items={stats}
-          upLabel="Up"
-          downLabel="Down"
-          flatLabel="No change"
+        <LazyVisible
+          cached={kpiSection.cached}
+          load={kpiSection.load}
+          componentProps={{ items: stats }}
+          loadingLabel="Loading account numbers"
+          variant="kpi"
         />
 
         <div className={styles.quick}>
@@ -120,42 +124,12 @@ export function Dashboard({ onNavigate }: DashboardProps) {
           </Button>
         </div>
 
-        <section className={styles.section} aria-label="Recent orders">
-          <div className={styles.sectionHead}>
-            <Heading level={2} size="md">
-              Recent orders
-            </Heading>
-            <Text size="sm" tone="muted">
-              {totalOrders > 0
-                ? `Your latest ${recentOrders.length} of ${totalOrders} orders.`
-                : "Orders you place will show up here."}
-            </Text>
-          </div>
-
-          {recentOrders.length === 0 ? (
-            <EmptyStateBlock
-              title="No orders yet"
-              body="Your first order will appear here with live delivery status."
-              actionLabel="Browse the catalog"
-              hint="Delivery in 10 minutes. Free delivery on orders over Rs 199"
-              onAction={() => onNavigate("/catalog")}
-            />
-          ) : (
-            <div className={styles.orders}>
-              {recentOrders.map((order) => (
-                <OrderCard
-                  key={order.id}
-                  order={order}
-                  statusLabel={STATUS_LABEL[order.status]}
-                  itemsText="Items"
-                  placedLabel="Placed"
-                  openLabel="View order"
-                  onOpen={(id) => onNavigate(`/orders/${id}`)}
-                />
-              ))}
-            </div>
-          )}
-        </section>
+        <LazyVisible
+          cached={recentOrdersSection.cached}
+          load={recentOrdersSection.load}
+          componentProps={{ recentOrders, totalOrders, onNavigate }}
+          loadingLabel="Loading recent orders"
+        />
       </div>
     </MainLayout>
   );

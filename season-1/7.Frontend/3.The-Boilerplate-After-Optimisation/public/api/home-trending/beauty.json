@@ -1,0 +1,181 @@
+{
+  "id": "beauty",
+  "label": "Beauty",
+  "caption": "Top rated skincare, makeup and fragrance favourites.",
+  "products": [
+    {
+      "id": "p107",
+      "name": "Petal Lab Sunscreen SPF 50",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 799,
+      "compareAt": 999,
+      "rating": 4.5,
+      "reviewCount": 1180,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "sunscreen",
+        "spf",
+        "sunblock",
+        "uv"
+      ]
+    },
+    {
+      "id": "p114",
+      "name": "Petal Lab Kajal Pencil",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 299,
+      "compareAt": 399,
+      "rating": 4.2,
+      "reviewCount": 1024,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "kajal",
+        "pencil",
+        "eyes",
+        "makeup"
+      ]
+    },
+    {
+      "id": "p197",
+      "name": "Petal Lab Precision Kajal",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 349,
+      "compareAt": 449,
+      "rating": 4.4,
+      "reviewCount": 948,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "kajal",
+        "precision",
+        "eyes",
+        "bold"
+      ]
+    },
+    {
+      "id": "p108",
+      "name": "Petal Lab Face Wash Gel",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 449,
+      "compareAt": 599,
+      "rating": 4.2,
+      "reviewCount": 942,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "face wash",
+        "cleanser",
+        "gel",
+        "oily skin"
+      ]
+    },
+    {
+      "id": "p118",
+      "name": "Petal Lab Hair Shampoo 250ml",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 549,
+      "compareAt": 699,
+      "rating": 4.3,
+      "reviewCount": 888,
+      "image": {
+        "src": "/compressed-images/compressed/haircare.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/haircare.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/haircare.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "shampoo",
+        "haircare",
+        "hair",
+        "wash"
+      ]
+    }
+  ]
+}

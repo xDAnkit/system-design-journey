@@ -1,54 +1,33 @@
 /**
  * Layer: pages > public/Home
  * Purpose: page data for the storefront home
- * Used by: Home.Layout
+ * Used by: Home.Layout and Home Parts
  */
 
-import { getHomeContent } from "@/services/home";
-import { listProducts } from "@/services/product";
+import {
+  fetchHomeBestSellers,
+  fetchHomeCategories,
+  fetchHomeNewArrivals,
+  fetchHomeTestimonials,
+  fetchHomeTrending,
+  getHomeContent,
+} from "@/services/home";
+import { listProducts, toProductSummary } from "@/services/product";
 import { getSiteChrome } from "@/services/site";
-import type { HomeData } from "./Home.Types";
+import type {
+  HomeCategoryCard,
+  HomeData,
+  HomeTestimonial,
+  HomeTrendingSection,
+} from "./Home.Types";
 import type { ProductCategory, ProductSummary } from "@/types";
 
-const BESTSELLER_LIMIT = 8;
-const NEW_ARRIVAL_LIMIT = 10;
-const TRENDING_LIMIT = 5;
 const DEAL_LIMIT = 8;
-
-const CATEGORY_NAME: Record<ProductCategory, string> = {
-  electronics: "Electronics",
-  fashion: "Fashion",
-  home: "Home and kitchen",
-  beauty: "Beauty",
-  grocery: "Grocery",
-};
-
-function rankProducts(items: ProductSummary[]) {
-  return [...items].sort(
-    (left, right) =>
-      right.rating * right.reviewCount - left.rating * left.reviewCount,
-  );
-}
 
 export function loadHome(): HomeData {
   const content = getHomeContent();
   const site = getSiteChrome();
   const catalog = listProducts().items;
-
-  const categoryCards = content.categoryCopy.map((copy) => {
-    const items = catalog.filter((product) => product.category === copy.id);
-    const category = content.categories.find((item) => item.id === copy.id);
-    const name = category?.name ?? CATEGORY_NAME[copy.id];
-
-    return {
-      id: copy.id,
-      name,
-      count: items.length,
-      image: category?.image.src ?? "",
-      imageVariants: category?.image.variants,
-      caption: copy.caption,
-    };
-  });
 
   const deals = catalog
     .flatMap((product) => {
@@ -74,25 +53,6 @@ export function loadHome(): HomeData {
     .sort((left, right) => right.discount - left.discount)
     .slice(0, DEAL_LIMIT);
 
-  const bestSellers = catalog
-    .filter((product) => product.inStock && product.tag === "bestseller")
-    .sort((left, right) => right.reviewCount - left.reviewCount)
-    .slice(0, BESTSELLER_LIMIT);
-
-  const newArrivals = catalog
-    .filter((product) => product.inStock && product.tag === "new")
-    .sort((left, right) => right.reviewCount - left.reviewCount)
-    .slice(0, NEW_ARRIVAL_LIMIT);
-
-  const trending = content.trendingCopy.map((copy) => ({
-    ...copy,
-    products: rankProducts(
-      catalog.filter(
-        (product) => product.inStock && product.category === copy.id,
-      ),
-    ).slice(0, TRENDING_LIMIT),
-  }));
-
   return {
     brand: site.brand,
     tagline: site.tagline,
@@ -100,13 +60,47 @@ export function loadHome(): HomeData {
     columns: site.columns,
     catalog,
     heroSlides: content.heroSlides,
-    categories: categoryCards,
     popularSearches: content.popularSearches,
     trustItems: content.trustItems,
     deals,
-    bestSellers,
-    newArrivals,
-    trending,
-    testimonials: content.testimonials,
   };
+}
+
+export async function loadCategories(): Promise<HomeCategoryCard[]> {
+  const { items } = await fetchHomeCategories();
+  return items.map((item) => ({
+    id: item.id,
+    name: item.name,
+    count: item.count,
+    image: item.image.src,
+    imageVariants: item.image.variants,
+    caption: item.caption,
+  }));
+}
+
+export async function loadBestSellers(): Promise<ProductSummary[]> {
+  const { items } = await fetchHomeBestSellers();
+  return items.map(toProductSummary);
+}
+
+export async function loadTrending(
+  categoryId: ProductCategory,
+): Promise<HomeTrendingSection> {
+  const section = await fetchHomeTrending(categoryId);
+  return {
+    id: section.id,
+    label: section.label,
+    caption: section.caption,
+    products: section.products.map(toProductSummary),
+  };
+}
+
+export async function loadNewArrivals(): Promise<ProductSummary[]> {
+  const { items } = await fetchHomeNewArrivals();
+  return items.map(toProductSummary);
+}
+
+export async function loadTestimonials(): Promise<HomeTestimonial[]> {
+  const { items } = await fetchHomeTestimonials();
+  return items;
 }

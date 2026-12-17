@@ -52,12 +52,7 @@ export interface HomeTestimonial {
 export interface HomeData extends SiteChrome {
   catalog: ProductSummary[];
   heroSlides: HeroSlide[];
-  categories: HomeCategoryCard[];
   popularSearches: string[];
   trustItems: HomeTrustItem[];
   deals: HomeDealItem[];
-  bestSellers: ProductSummary[];
-  newArrivals: ProductSummary[];
-  trending: HomeTrendingSection[];
-  testimonials: HomeTestimonial[];
 }

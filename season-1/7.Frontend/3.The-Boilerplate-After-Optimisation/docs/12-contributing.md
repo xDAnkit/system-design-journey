@@ -46,6 +46,12 @@ The step list every feature follows, human or agent.
 | 9 | `docs/04-components.md` | new row, status `skeleton` |
 | 10 | checks | all four commands |
 
+## Build output
+
+`pnpm build` runs four steps: `generate:api` writes `public/api`, `tsc -b` type checks, `vite build` minifies HTML, CSS and JS into `dist`, and `postbuild` (`scripts/compress-dist.mjs`) writes `.gz` and `.br` siblings next to every HTML, CSS, JS, JSON, SVG, TXT and XML file in `dist`.
+
+`pnpm dev` also gzips HTML, CSS, JS, JSON and SVG responses from the dev server, so the Network tab shows `Content-Encoding: gzip` while developing. `pnpm preview` gzips responses too.
+
 ## Do not
 
 | Do not | Why |

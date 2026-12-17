@@ -1,30 +1,46 @@
 /**
  * Layer: pages > public/Home
- * Purpose: storefront home with hero slider, search, categories and product sections
+ * Purpose: storefront home with hero, search and lazy loaded sections
  * Used by: App
  */
 
-import { useRef, useState } from "react";
-import { Avatar, Button, Heading, Image, Text } from "@/components/atoms";
+import { useState } from "react";
+import { Heading, Text } from "@/components/atoms";
 import { SearchBox } from "@/components/molecules";
-import {
-  Footer,
-  Header,
-  HeroBanner,
-  ProductGrid,
-} from "@/components/organisms";
-import { MainLayout } from "@/components/templates";
+import { Footer, Header, HeroBanner } from "@/components/organisms";
+import { LazyVisible, MainLayout } from "@/components/templates";
 import { useAuth, useCart, useToast } from "@/context";
+import { createLazyComponent } from "@/services/lazy";
 import { searchProducts } from "@/services/product";
 import { cx } from "@/utils/ClassNames";
 import { accountLabel, roleHomePath } from "@/utils";
 import type { AutoCompleteItem } from "@/components/organisms";
-import type { ProductCardVariant, ProductSummary } from "@/types";
+import type { ProductCategory } from "@/types";
+import type { CategoriesSectionProps } from "./Parts/CategoriesSection";
+import type { BestSellersSectionProps } from "./Parts/BestSellersSection";
+import type { TrendingSectionProps } from "./Parts/TrendingSection";
+import type { NewArrivalsSectionProps } from "./Parts/NewArrivalsSection";
+import type { TestimonialsSectionProps } from "./Parts/TestimonialsSection";
 import type { HomeProps } from "./Home.Types";
-import { loadHome } from "./Home.Services";
+import {
+  loadBestSellers,
+  loadCategories,
+  loadHome,
+  loadNewArrivals,
+  loadTestimonials,
+  loadTrending,
+} from "./Home.Services";
 import styles from "./Home.Styles.module.css";
 
 const SUGGESTION_LIMIT = 6;
+
+const TRENDING_CATEGORIES: ProductCategory[] = [
+  "electronics",
+  "fashion",
+  "home",
+  "beauty",
+  "grocery",
+];
 
 const CATEGORY_LABEL = {
   electronics: "Electronics",
@@ -34,16 +50,51 @@ const CATEGORY_LABEL = {
   grocery: "Grocery",
 } as const;
 
+const categoriesSection = createLazyComponent<CategoriesSectionProps>(
+  "home.categories",
+  () =>
+    import("./Parts/CategoriesSection").then((module) => ({
+      default: module.CategoriesSection,
+    })),
+);
+
+const bestSellersSection = createLazyComponent<BestSellersSectionProps>(
+  "home.bestSellers",
+  () =>
+    import("./Parts/BestSellersSection").then((module) => ({
+      default: module.BestSellersSection,
+    })),
+);
+
+const trendingSection = createLazyComponent<TrendingSectionProps>(
+  "home.trending",
+  () =>
+    import("./Parts/TrendingSection").then((module) => ({
+      default: module.TrendingSection,
+    })),
+);
+
+const newArrivalsSection = createLazyComponent<NewArrivalsSectionProps>(
+  "home.newArrivals",
+  () =>
+    import("./Parts/NewArrivalsSection").then((module) => ({
+      default: module.NewArrivalsSection,
+    })),
+);
+
+const testimonialsSection = createLazyComponent<TestimonialsSectionProps>(
+  "home.testimonials",
+  () =>
+    import("./Parts/TestimonialsSection").then((module) => ({
+      default: module.TestimonialsSection,
+    })),
+);
+
 export function Home({ onNavigate }: HomeProps) {
   const { user, signOut } = useAuth();
   const { lines, itemCount, addLine, changeQuantity, removeLine } = useCart();
   const { show } = useToast();
   const [query, setQuery] = useState("");
-  const [testimonialScroll, setTestimonialScroll] = useState({
-    prev: false,
-    next: true,
-  });
-  const testimonialTrackRef = useRef<HTMLDivElement>(null);
   const {
     brand,
     tagline,
@@ -51,14 +102,9 @@ export function Home({ onNavigate }: HomeProps) {
     columns,
     catalog,
     heroSlides,
-    categories,
     popularSearches,
     trustItems,
     deals,
-    bestSellers,
-    newArrivals,
-    trending,
-    testimonials,
   } = loadHome();
 
   const quantities = Object.fromEntries(
@@ -84,30 +130,6 @@ export function Home({ onNavigate }: HomeProps) {
         }))
     : [];
 
-  function handleTestimonialScroll() {
-    const track = testimonialTrackRef.current;
-    if (!track) return;
-    const prev = track.scrollLeft > 0;
-    const next =
-      Math.ceil(track.scrollLeft + track.clientWidth) < track.scrollWidth;
-    setTestimonialScroll((current) =>
-      current.prev === prev && current.next === next ? current : { prev, next },
-    );
-  }
-
-  function scrollTestimonials(direction: -1 | 1) {
-    const track = testimonialTrackRef.current;
-    if (!track) return;
-    const card = track.querySelector<HTMLElement>("[data-testimonial-card]");
-    if (!card) return;
-    const gap =
-      Number.parseFloat(window.getComputedStyle(track).columnGap) || 0;
-    track.scrollBy({
-      left: direction * (card.offsetWidth + gap),
-      behavior: "smooth",
-    });
-  }
-
   function handleSearchSubmit(value: string) {
     const needle = value.trim();
     onNavigate(
@@ -119,6 +141,10 @@ export function Home({ onNavigate }: HomeProps) {
     signOut();
     show("Signed out.", "info");
     onNavigate("/");
+  }
+
+  function handleOpen(productId: string) {
+    onNavigate(`/product/${productId}`);
   }
 
   function handleAdd(productId: string) {
@@ -139,38 +165,13 @@ export function Home({ onNavigate }: HomeProps) {
     changeQuantity(line.id, nextQuantity);
   }
 
-  function renderProductGrid(
-    products: ProductSummary[],
-    label: string,
-    emptyLabel: string,
-    options?: {
-      variant?: ProductCardVariant;
-      showRank?: boolean;
-      viewLabel?: string;
-    },
-  ) {
-    const { variant = "standard", showRank, viewLabel } = options ?? {};
-
-    return (
-      <ProductGrid
-        products={products}
-        label={label}
-        emptyLabel={emptyLabel}
-        ratingLabel="Rating"
-        addLabel="Add to cart"
-        soldOutLabel="Sold out"
-        viewLabel={viewLabel}
-        variant={variant}
-        showRank={showRank}
-        quantities={quantities}
-        decreaseLabel="Decrease quantity"
-        increaseLabel="Increase quantity"
-        onOpen={(id) => onNavigate(`/product/${id}`)}
-        onAdd={handleAdd}
-        onQuantityChange={handleQuantityChange}
-      />
-    );
-  }
+  const productHandlers = {
+    quantities,
+    onOpen: handleOpen,
+    onAdd: handleAdd,
+    onQuantityChange: handleQuantityChange,
+    onNavigate,
+  };
 
   return (
     <MainLayout
@@ -321,300 +322,48 @@ export function Home({ onNavigate }: HomeProps) {
           ))}
         </section>
 
-        <section className={styles.section} aria-label="Shop by category">
-          <div className={styles.sectionHead}>
-            <div className={styles.sectionTitleGroup}>
-              <Text
-                as="p"
-                size="xs"
-                tone="brand"
-                weight="bold"
-                className={styles.eyebrow}
-              >
-                Quick commerce
-              </Text>
-              <Heading level={2} size="lg">
-                Shop by category
-              </Heading>
-            </div>
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={() => onNavigate("/catalog")}
-            >
-              View all products
-            </Button>
-          </div>
+        <LazyVisible
+          cached={categoriesSection.cached}
+          load={categoriesSection.load}
+          componentProps={{ load: loadCategories, onNavigate }}
+          loadingLabel="Loading categories"
+          variant="cards"
+        />
 
-          <div className={styles.categoryGrid}>
-            {categories.map((category) => (
-              <button
-                key={category.id}
-                type="button"
-                className={styles.categoryCard}
-                onClick={() => onNavigate(`/catalog?category=${category.id}`)}
-              >
-                <span className={styles.categoryArt}>
-                  <Image
-                    src={category.image}
-                    variants={category.imageVariants}
-                    alt=""
-                    ratio="square"
-                  />
-                </span>
-                <span className={styles.categoryBody}>
-                  <span className={styles.categoryName}>{category.name}</span>
-                  <span className={styles.categoryCount}>
-                    {category.count} products
-                  </span>
-                </span>
-              </button>
-            ))}
-          </div>
-        </section>
+        <LazyVisible
+          cached={bestSellersSection.cached}
+          load={bestSellersSection.load}
+          componentProps={{ ...productHandlers, load: loadBestSellers }}
+          loadingLabel="Loading best sellers"
+        />
 
-        <section
-          className={cx(styles.section, styles.spotlight)}
-          aria-label="Best sellers"
-        >
-          <div className={styles.sectionHead}>
-            <div className={styles.sectionTitleGroup}>
-              <Text
-                as="p"
-                size="xs"
-                tone="brand"
-                weight="bold"
-                className={styles.eyebrow}
-              >
-                Loved by shoppers
-              </Text>
-              <Heading level={2} size="lg">
-                Best sellers
-              </Heading>
-              <Text size="sm" tone="muted">
-                Most ordered picks across every category, updated weekly.
-              </Text>
-            </div>
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={() => onNavigate("/catalog?q=bestseller")}
-            >
-              Shop all best sellers
-            </Button>
-          </div>
-          {renderProductGrid(
-            bestSellers,
-            "Best sellers",
-            "No best sellers yet.",
-            {
-              variant: "horizontal",
-              showRank: true,
-            },
-          )}
-        </section>
-
-        {trending.map((section) => (
-          <section
-            key={section.id}
-            className={cx(styles.section, styles.trendingSection)}
-            aria-label={`Trending in ${section.label}`}
-          >
-            <div className={styles.sectionHead}>
-              <div className={styles.sectionTitleGroup}>
-                <Text
-                  as="p"
-                  size="xs"
-                  tone="brand"
-                  weight="bold"
-                  className={styles.eyebrow}
-                >
-                  Trending now
-                </Text>
-                <Heading level={2} size="lg">
-                  Trending in {section.label}
-                </Heading>
-                <Text size="sm" tone="muted">
-                  {section.caption}
-                </Text>
-              </div>
-              <Button
-                variant="ghost"
-                size="sm"
-                onClick={() => onNavigate(`/catalog?category=${section.id}`)}
-              >
-                View all {section.label.toLowerCase()}
-              </Button>
-            </div>
-            {renderProductGrid(
-              section.products,
-              `Trending in ${section.label}`,
-              `No trending products in ${section.label}.`,
-              { variant: "compact" },
-            )}
-          </section>
+        {TRENDING_CATEGORIES.map((categoryId) => (
+          <LazyVisible
+            key={categoryId}
+            cached={trendingSection.cached}
+            load={trendingSection.load}
+            componentProps={{
+              ...productHandlers,
+              categoryId,
+              load: loadTrending,
+            }}
+            loadingLabel="Loading trending products"
+          />
         ))}
 
-        <section
-          className={cx(styles.section, styles.spotlightAlt)}
-          aria-label="New arrivals"
-        >
-          <div className={styles.sectionHead}>
-            <div className={styles.sectionTitleGroup}>
-              <Text
-                as="p"
-                size="xs"
-                tone="brand"
-                weight="bold"
-                className={styles.eyebrow}
-              >
-                Arriving in 10 minutes
-              </Text>
-              <Heading level={2} size="lg">
-                New arrivals
-              </Heading>
-              <Text size="sm" tone="muted">
-                The latest drops across tech, style, home, beauty and grocery.
-              </Text>
-            </div>
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={() => onNavigate("/catalog?q=new")}
-            >
-              Shop all new arrivals
-            </Button>
-          </div>
-          {renderProductGrid(
-            newArrivals,
-            "New arrivals",
-            "No new arrivals yet.",
-            {
-              variant: "overlay",
-              viewLabel: "View details",
-            },
-          )}
-        </section>
+        <LazyVisible
+          cached={newArrivalsSection.cached}
+          load={newArrivalsSection.load}
+          componentProps={{ ...productHandlers, load: loadNewArrivals }}
+          loadingLabel="Loading new arrivals"
+        />
 
-        <section
-          className={cx(styles.section, styles.testimonialSection)}
-          aria-label="Customer testimonials"
-        >
-          <div className={styles.sectionHead}>
-            <div className={styles.sectionTitleGroup}>
-              <Text
-                as="p"
-                size="xs"
-                tone="brand"
-                weight="bold"
-                className={styles.eyebrow}
-              >
-                Customer stories
-              </Text>
-              <Heading level={2} size="lg">
-                Trusted by everyday shoppers
-              </Heading>
-              <Text size="sm" tone="muted">
-                Real feedback from verified buyers across India on products,
-                delivery and support.
-              </Text>
-            </div>
-
-            <div className={styles.testimonialControls}>
-              <div className={styles.testimonialScore}>
-                <span className={styles.testimonialScoreValue}>4.8</span>
-                <span className={styles.testimonialScoreMeta}>
-                  <span
-                    className={styles.testimonialScoreStars}
-                    aria-hidden="true"
-                  >
-                    ★★★★★
-                  </span>
-                  <span>Verified buyer rating</span>
-                </span>
-              </div>
-              <div className={styles.testimonialArrows}>
-                <button
-                  type="button"
-                  className={styles.testimonialArrow}
-                  aria-label="Previous testimonials"
-                  onClick={() => scrollTestimonials(-1)}
-                  disabled={!testimonialScroll.prev}
-                >
-                  ←
-                </button>
-                <button
-                  type="button"
-                  className={styles.testimonialArrow}
-                  aria-label="Next testimonials"
-                  onClick={() => scrollTestimonials(1)}
-                  disabled={!testimonialScroll.next}
-                >
-                  →
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <div
-            ref={testimonialTrackRef}
-            className={styles.testimonialTrack}
-            role="region"
-            aria-label="Customer reviews carousel"
-            tabIndex={0}
-            onScroll={handleTestimonialScroll}
-          >
-            {testimonials.map((item) => (
-              <article
-                key={item.id}
-                className={styles.testimonialCard}
-                data-testimonial-card
-              >
-                <div className={styles.testimonialTop}>
-                  <span
-                    className={styles.testimonialQuoteMark}
-                    aria-hidden="true"
-                  >
-                    “
-                  </span>
-                  <span
-                    className={styles.testimonialStars}
-                    aria-label={`${item.rating} out of 5 stars`}
-                  >
-                    {"★".repeat(item.rating)}
-                    <span
-                      className={styles.testimonialStarsMuted}
-                      aria-hidden="true"
-                    >
-                      {"★".repeat(5 - item.rating)}
-                    </span>
-                  </span>
-                </div>
-
-                <p className={styles.testimonialQuote}>{item.quote}</p>
-
-                <div className={styles.testimonialFooter}>
-                  <Avatar name={item.name} size="md" />
-                  <div className={styles.testimonialPerson}>
-                    <p className={styles.testimonialName}>{item.name}</p>
-                    <p className={styles.testimonialMeta}>
-                      {item.role}, {item.location}
-                    </p>
-                  </div>
-                </div>
-
-                <div className={styles.testimonialProof}>
-                  <span className={styles.testimonialVerified}>
-                    ✓ Verified buyer
-                  </span>
-                  <span className={styles.testimonialPurchase}>
-                    Purchased: {item.purchase}
-                  </span>
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
+        <LazyVisible
+          cached={testimonialsSection.cached}
+          load={testimonialsSection.load}
+          componentProps={{ load: loadTestimonials }}
+          loadingLabel="Loading customer testimonials"
+        />
       </div>
     </MainLayout>
   );

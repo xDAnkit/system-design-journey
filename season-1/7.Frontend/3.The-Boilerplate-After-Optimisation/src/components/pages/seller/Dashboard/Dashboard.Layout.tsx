@@ -4,12 +4,14 @@
  * Used by: App
  */
 
-import { Badge, Button, Heading, Text } from "@/components/atoms";
-import { DataTable, KpiRow, Sidebar } from "@/components/organisms";
-import { AdminLayout } from "@/components/templates";
+import { Button } from "@/components/atoms";
+import { Sidebar } from "@/components/organisms";
+import { AdminLayout, LazyVisible } from "@/components/templates";
 import { useAuth, useToast } from "@/context";
-import { formatCurrency, formatDay } from "@/utils";
-import type { OrderStatus, ProductCategory } from "@/types";
+import { createLazyComponent } from "@/services/lazy";
+import type { KpiSectionProps } from "./Parts/KpiSection";
+import type { SellerOrdersSectionProps } from "./Parts/SellerOrdersSection";
+import type { SellerProductsSectionProps } from "./Parts/SellerProductsSection";
 import type { DashboardProps } from "./Dashboard.Types";
 import { loadSellerDashboard } from "./Dashboard.Services";
 import styles from "./Dashboard.Styles.module.css";
@@ -19,48 +21,29 @@ const NAV_LINKS = [
   { label: "Products", href: "/seller/products" },
 ];
 
-const STATUS_LABEL: Record<OrderStatus, string> = {
-  placed: "Placed",
-  packed: "Packed",
-  shipped: "Shipped",
-  delivered: "Delivered",
-  cancelled: "Cancelled",
-};
+const kpiSection = createLazyComponent<KpiSectionProps>(
+  "seller.dashboard.kpi",
+  () =>
+    import("./Parts/KpiSection").then((module) => ({
+      default: module.KpiSection,
+    })),
+);
 
-const STATUS_TONE: Record<
-  OrderStatus,
-  "neutral" | "brand" | "success" | "warning" | "danger"
-> = {
-  placed: "warning",
-  packed: "warning",
-  shipped: "brand",
-  delivered: "success",
-  cancelled: "danger",
-};
+const sellerOrdersSection = createLazyComponent<SellerOrdersSectionProps>(
+  "seller.dashboard.orders",
+  () =>
+    import("./Parts/SellerOrdersSection").then((module) => ({
+      default: module.SellerOrdersSection,
+    })),
+);
 
-const CATEGORY_LABEL: Record<ProductCategory, string> = {
-  electronics: "Electronics",
-  fashion: "Fashion",
-  home: "Home",
-  beauty: "Beauty",
-  grocery: "Grocery",
-};
-
-const ORDER_COLUMNS = [
-  { key: "order", label: "Order" },
-  { key: "customer", label: "Customer" },
-  { key: "items", label: "Your items", align: "right" as const },
-  { key: "share", label: "Your share", align: "right" as const },
-  { key: "status", label: "Status" },
-  { key: "placed", label: "Placed", align: "right" as const },
-];
-
-const PRODUCT_COLUMNS = [
-  { key: "product", label: "Product" },
-  { key: "category", label: "Category" },
-  { key: "price", label: "Price", align: "right" as const },
-  { key: "stock", label: "Stock" },
-];
+const sellerProductsSection = createLazyComponent<SellerProductsSectionProps>(
+  "seller.dashboard.products",
+  () =>
+    import("./Parts/SellerProductsSection").then((module) => ({
+      default: module.SellerProductsSection,
+    })),
+);
 
 export function Dashboard({ onNavigate }: DashboardProps) {
   const { user, signOut } = useAuth();
@@ -70,62 +53,6 @@ export function Dashboard({ onNavigate }: DashboardProps) {
 
   const sellerName = user.name;
   const { stats, products, orders } = loadSellerDashboard(sellerName);
-  const recentOrders = orders.slice(0, 5);
-
-  const orderRows = recentOrders.map((row) => ({
-    id: row.order.id,
-    cells: {
-      order: (
-        <Text size="sm" weight="medium">
-          {row.order.id}
-        </Text>
-      ),
-      customer: <Text size="sm">{row.order.customer}</Text>,
-      items: <Text size="sm">{row.ownUnits}</Text>,
-      share: (
-        <Text size="sm" weight="medium">
-          {formatCurrency(row.ownTotal)}
-        </Text>
-      ),
-      status: (
-        <Badge tone={STATUS_TONE[row.order.status]}>
-          {STATUS_LABEL[row.order.status]}
-        </Badge>
-      ),
-      placed: (
-        <Text size="sm" tone="muted">
-          {formatDay(row.order.placedAt)}
-        </Text>
-      ),
-    },
-  }));
-
-  const productRows = products.map((product) => ({
-    id: product.id,
-    cells: {
-      product: (
-        <div className={styles.productCell}>
-          <Text size="sm" weight="medium">
-            {product.name}
-          </Text>
-          <Text size="xs" tone="muted">
-            {product.id}
-          </Text>
-        </div>
-      ),
-      category: <Text size="sm">{CATEGORY_LABEL[product.category]}</Text>,
-      price: (
-        <Text size="sm" weight="medium">
-          {formatCurrency(product.price)}
-        </Text>
-      ),
-      stock: (
-        <Badge tone={product.inStock ? "success" : "danger"}>
-          {product.inStock ? "In stock" : "Sold out"}
-        </Badge>
-      ),
-    },
-  }));
 
   function handleSignOut() {
     signOut();
@@ -157,70 +84,27 @@ export function Dashboard({ onNavigate }: DashboardProps) {
       }
     >
       <div className={styles.root}>
-        <KpiRow
-          label="Seller numbers at a glance"
-          items={stats}
-          upLabel="Up"
-          downLabel="Down"
-          flatLabel="No change"
+        <LazyVisible
+          cached={kpiSection.cached}
+          load={kpiSection.load}
+          componentProps={{ items: stats }}
+          loadingLabel="Loading seller numbers"
+          variant="kpi"
         />
 
-        <section className={styles.section} aria-label="Recent orders">
-          <div className={styles.sectionHead}>
-            <Heading level={2} size="md">
-              Orders with your products
-            </Heading>
-            <Text size="sm" tone="muted">
-              Customer orders that include at least one item from {sellerName}.
-            </Text>
-          </div>
+        <LazyVisible
+          cached={sellerOrdersSection.cached}
+          load={sellerOrdersSection.load}
+          componentProps={{ sellerName, orders }}
+          loadingLabel="Loading seller orders"
+        />
 
-          <DataTable
-            label="Seller orders"
-            columns={ORDER_COLUMNS}
-            rows={orderRows}
-            emptyLabel="No orders include your products yet."
-            page={1}
-            totalPages={1}
-            paginationLabel="Seller order pages"
-            previousLabel="Previous page"
-            nextLabel="Next page"
-            onPageChange={() => undefined}
-          />
-        </section>
-
-        <section className={styles.section} aria-label="Listed products">
-          <div className={styles.sectionHead}>
-            <div className={styles.sectionTitle}>
-              <Heading level={2} size="md">
-                Your products
-              </Heading>
-              <Button
-                variant="secondary"
-                size="sm"
-                onClick={() => onNavigate("/seller/products")}
-              >
-                Manage products
-              </Button>
-            </div>
-            <Text size="sm" tone="muted">
-              Products currently listed under your brand.
-            </Text>
-          </div>
-
-          <DataTable
-            label="Seller products"
-            columns={PRODUCT_COLUMNS}
-            rows={productRows}
-            emptyLabel="No products are listed under your brand yet."
-            page={1}
-            totalPages={1}
-            paginationLabel="Seller product pages"
-            previousLabel="Previous page"
-            nextLabel="Next page"
-            onPageChange={() => undefined}
-          />
-        </section>
+        <LazyVisible
+          cached={sellerProductsSection.cached}
+          load={sellerProductsSection.load}
+          componentProps={{ products, onNavigate }}
+          loadingLabel="Loading listed products"
+        />
       </div>
     </AdminLayout>
   );

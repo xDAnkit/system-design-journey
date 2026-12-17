@@ -3,12 +3,16 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
   "scripts": {
     "generate:api": "tsx scripts/generate-api.ts",
     "predev": "pnpm generate:api",
     "dev": "vite",
     "prebuild": "pnpm generate:api",
     "build": "tsc -b && vite build",
+    "postbuild": "node scripts/compress-dist.mjs",
     "lint": "oxlint",
     "check:structure": "node scripts/check-structure.mjs",
     "preview": "vite preview"
@@ -17,6 +21,7 @@
     "fuse.js": "^7.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "react-intersection-observer": "^11.0.1",
     "react-router": "^8.5.4"
   },
   "devDependencies": {

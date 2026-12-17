@@ -85,6 +85,7 @@ Every component is one row. A new folder without a row fails review.
 | templates | EmptyState       | page level empty state                  | styled |
 | templates | ConfirmDialog    | yes no dialog with a message            | styled |
 | templates | ErrorBoundary    | catches render errors                   | styled |
+| templates | LazyVisible      | loads a section module near the viewport | styled |
 
 ## Pages
 

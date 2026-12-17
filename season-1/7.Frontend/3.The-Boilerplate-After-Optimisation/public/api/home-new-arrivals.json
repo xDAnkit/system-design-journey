@@ -1,0 +1,356 @@
+{
+  "items": [
+    {
+      "id": "p28",
+      "name": "Pulse Air Smartwatch",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 11999,
+      "compareAt": 13999,
+      "rating": 4.6,
+      "reviewCount": 1520,
+      "image": {
+        "src": "/compressed-images/compressed/smartwatch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/smartwatch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/smartwatch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "smartwatch",
+        "amoled",
+        "fitness",
+        "calling"
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "Nimbus Wireless Earbuds",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 3299,
+      "compareAt": 4499,
+      "rating": 4.3,
+      "reviewCount": 1208,
+      "image": {
+        "src": "/compressed-images/compressed/earbuds.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/earbuds.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/earbuds.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "earbuds",
+        "wireless",
+        "bluetooth",
+        "audio",
+        "music"
+      ]
+    },
+    {
+      "id": "p127",
+      "name": "Nova Commute ANC Earbuds",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 3999,
+      "compareAt": 4999,
+      "rating": 4.5,
+      "reviewCount": 934,
+      "image": {
+        "src": "/compressed-images/compressed/earbuds.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/earbuds.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/earbuds.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "anc",
+        "earbuds",
+        "commute",
+        "bluetooth"
+      ]
+    },
+    {
+      "id": "p149",
+      "name": "Stride Court Sneakers",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 3699,
+      "compareAt": 4499,
+      "rating": 4.5,
+      "reviewCount": 740,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "court",
+        "sneakers",
+        "white",
+        "casual"
+      ]
+    },
+    {
+      "id": "p22",
+      "name": "Velvet Matte Lipstick",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 749,
+      "compareAt": 999,
+      "rating": 4.4,
+      "reviewCount": 690,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "lipstick",
+        "makeup",
+        "matte",
+        "velvet",
+        "lip"
+      ]
+    },
+    {
+      "id": "p51",
+      "name": "Flux Wireless Charging Pad",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 1399,
+      "compareAt": 1799,
+      "rating": 4.1,
+      "reviewCount": 640,
+      "image": {
+        "src": "/compressed-images/compressed/charger.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/charger.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/charger.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "wireless charger",
+        "qi",
+        "pad",
+        "phone"
+      ]
+    },
+    {
+      "id": "p105",
+      "name": "Petal Lab Hyaluronic Serum",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 1099,
+      "compareAt": 1399,
+      "rating": 4.3,
+      "reviewCount": 640,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "hyaluronic",
+        "serum",
+        "hydration",
+        "face"
+      ]
+    },
+    {
+      "id": "p217",
+      "name": "Daily Basket Roasted Almonds 250g",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 249,
+      "compareAt": 299,
+      "rating": 4.5,
+      "reviewCount": 560,
+      "image": {
+        "src": "/compressed-images/compressed/staples.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/staples.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/staples.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "almonds",
+        "dry fruits",
+        "healthy",
+        "snacks"
+      ]
+    },
+    {
+      "id": "p188",
+      "name": "Petal Lab Overnight Lip Mask",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 549,
+      "compareAt": 699,
+      "rating": 4.4,
+      "reviewCount": 486,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "lip mask",
+        "overnight",
+        "hydration",
+        "lips"
+      ]
+    },
+    {
+      "id": "p160",
+      "name": "Stride Walking Shoes",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 3199,
+      "compareAt": 3899,
+      "rating": 4.4,
+      "reviewCount": 468,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "walking",
+        "sneakers",
+        "comfort",
+        "daily"
+      ]
+    }
+  ]
+}

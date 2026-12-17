@@ -12,7 +12,7 @@ One page folder per route. One row per route in `src/routes/routes.config.ts`.
 | --------- | -------------------------------------------------------- |
 | `path`    | URL path, lowercase, kebab-case                          |
 | `role`    | who may open it: `public`, `customer`, `admin`, `seller` |
-| `element` | the page component, imported eagerly                     |
+| `element` | lazy loaded page component, one chunk per route          |
 
 ## Guards
 
@@ -42,7 +42,7 @@ Guards wrap a route. A page never checks the role itself, and never redirects on
 
 ## Current state
 
-`react-router` is installed. `AppRouter.tsx` renders one `Route` per row in `appRoutes`. Every page is imported eagerly in `routes.config.ts`, so there are no lazy chunks or `Suspense` wrapper. Unknown paths redirect to `/`.
+`react-router` is installed. `AppRouter.tsx` renders one `Route` per row in `appRoutes`. Every page is created with `React.lazy` in `routes.config.ts`, so each route gets its own chunk and the shared shell stays in the main bundle. `App.tsx` wraps `AppRouter` in `Suspense` with a centered spinner fallback while a chunk loads. Unknown paths redirect to `/`.
 
 `src/App.tsx` wraps the app in `BrowserRouter`, keeps the demo nav from `navLinks` in `src/mocks/site.mock.ts`, and mounts `AppRouter` inside `ErrorBoundary`.
 

@@ -5,6 +5,13 @@
   min-height: 100vh;
 }
 
+.routeLoading {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .toastHost {
   position: fixed;
   right: var(--space-5);

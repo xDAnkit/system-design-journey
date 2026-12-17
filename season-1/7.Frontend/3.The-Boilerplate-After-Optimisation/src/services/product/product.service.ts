@@ -20,7 +20,7 @@ interface CatalogCache {
 
 let cache: CatalogCache | null = null;
 
-function toProduct(item: ApiProduct): ProductSummary {
+export function toProductSummary(item: ApiProduct): ProductSummary {
   return {
     ...item,
     image: item.image.src,
@@ -43,7 +43,7 @@ export async function preloadProducts(): Promise<void> {
   ]);
   cache = {
     page: {
-      items: page.items.map(toProduct),
+      items: page.items.map(toProductSummary),
       totalCount: page.totalCount,
     },
     categories: categoryList.items.map(toCategory),

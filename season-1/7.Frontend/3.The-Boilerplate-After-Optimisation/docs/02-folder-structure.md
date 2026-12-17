@@ -67,9 +67,9 @@ The skeleton is generated and it builds. `node scripts/scaffold.mjs` created it 
 | atoms | 14 | styled from tokens, real props and states |
 | molecules | 24 | all styled from tokens, real props and states |
 | organisms | 29 | styled from tokens, real props and states |
-| templates | 10 | styled, real slot APIs |
+| templates | 11 | styled, real slot APIs |
 | pages | 16 | 5 built end to end, 11 markers only |
-| services | 23 | stub, `http` and `storage` are real |
+| services | 24 | stub, `http` and `storage` are real |
 | hooks | 15 | stub |
 | utils | 9 | real pure functions |
 | context | 4 | provider and hook ready |
