@@ -5,8 +5,8 @@
  * TODO: skip link
  */
 
-import type { MainLayoutProps } from './MainLayout.Types'
-import styles from './MainLayout.Styles.module.css'
+import type { MainLayoutProps } from "./MainLayout.Types";
+import styles from "./MainLayout.Styles.module.css";
 
 export function MainLayout({ header, footer, children }: MainLayoutProps) {
   return (
@@ -15,5 +15,5 @@ export function MainLayout({ header, footer, children }: MainLayoutProps) {
       <main className={styles.main}>{children}</main>
       {footer}
     </div>
-  )
+  );
 }

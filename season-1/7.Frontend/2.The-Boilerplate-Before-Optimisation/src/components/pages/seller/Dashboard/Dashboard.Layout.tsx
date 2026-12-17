@@ -4,70 +4,73 @@
  * Used by: App
  */
 
-import { Badge, Button, Heading, Text } from '@/components/atoms'
-import { DataTable, KpiRow, Sidebar } from '@/components/organisms'
-import { AdminLayout } from '@/components/templates'
-import { useAuth, useToast } from '@/context'
-import { formatCurrency, formatDay } from '@/utils'
-import type { OrderStatus, ProductCategory } from '@/types'
-import type { DashboardProps } from './Dashboard.Types'
-import { loadSellerDashboard } from './Dashboard.Services'
-import styles from './Dashboard.Styles.module.css'
+import { Badge, Button, Heading, Text } from "@/components/atoms";
+import { DataTable, KpiRow, Sidebar } from "@/components/organisms";
+import { AdminLayout } from "@/components/templates";
+import { useAuth, useToast } from "@/context";
+import { formatCurrency, formatDay } from "@/utils";
+import type { OrderStatus, ProductCategory } from "@/types";
+import type { DashboardProps } from "./Dashboard.Types";
+import { loadSellerDashboard } from "./Dashboard.Services";
+import styles from "./Dashboard.Styles.module.css";
 
 const NAV_LINKS = [
-  { label: 'Overview', href: '/seller', active: true },
-  { label: 'Products', href: '/seller/products' },
-]
+  { label: "Overview", href: "/seller", active: true },
+  { label: "Products", href: "/seller/products" },
+];
 
 const STATUS_LABEL: Record<OrderStatus, string> = {
-  placed: 'Placed',
-  packed: 'Packed',
-  shipped: 'Shipped',
-  delivered: 'Delivered',
-  cancelled: 'Cancelled',
-}
+  placed: "Placed",
+  packed: "Packed",
+  shipped: "Shipped",
+  delivered: "Delivered",
+  cancelled: "Cancelled",
+};
 
-const STATUS_TONE: Record<OrderStatus, 'neutral' | 'brand' | 'success' | 'warning' | 'danger'> = {
-  placed: 'warning',
-  packed: 'warning',
-  shipped: 'brand',
-  delivered: 'success',
-  cancelled: 'danger',
-}
+const STATUS_TONE: Record<
+  OrderStatus,
+  "neutral" | "brand" | "success" | "warning" | "danger"
+> = {
+  placed: "warning",
+  packed: "warning",
+  shipped: "brand",
+  delivered: "success",
+  cancelled: "danger",
+};
 
 const CATEGORY_LABEL: Record<ProductCategory, string> = {
-  electronics: 'Electronics',
-  fashion: 'Fashion',
-  home: 'Home',
-  beauty: 'Beauty',
-  grocery: 'Grocery',
-}
+  electronics: "Electronics",
+  fashion: "Fashion",
+  home: "Home",
+  beauty: "Beauty",
+  grocery: "Grocery",
+};
 
 const ORDER_COLUMNS = [
-  { key: 'order', label: 'Order' },
-  { key: 'customer', label: 'Customer' },
-  { key: 'items', label: 'Your items', align: 'right' as const },
-  { key: 'share', label: 'Your share', align: 'right' as const },
-  { key: 'status', label: 'Status' },
-  { key: 'placed', label: 'Placed', align: 'right' as const },
-]
+  { key: "order", label: "Order" },
+  { key: "customer", label: "Customer" },
+  { key: "items", label: "Your items", align: "right" as const },
+  { key: "share", label: "Your share", align: "right" as const },
+  { key: "status", label: "Status" },
+  { key: "placed", label: "Placed", align: "right" as const },
+];
 
 const PRODUCT_COLUMNS = [
-  { key: 'product', label: 'Product' },
-  { key: 'category', label: 'Category' },
-  { key: 'price', label: 'Price', align: 'right' as const },
-  { key: 'stock', label: 'Stock' },
-]
+  { key: "product", label: "Product" },
+  { key: "category", label: "Category" },
+  { key: "price", label: "Price", align: "right" as const },
+  { key: "stock", label: "Stock" },
+];
 
 export function Dashboard({ onNavigate }: DashboardProps) {
-  const { user, signOut } = useAuth()
-  const { show } = useToast()
+  const { user, signOut } = useAuth();
+  const { show } = useToast();
 
-  if (!user) return null
+  if (!user) return null;
 
-  const sellerName = user.name
-  const { stats, products, orders } = loadSellerDashboard(sellerName)
-  const recentOrders = orders.slice(0, 5)
+  const sellerName = user.name;
+  const { stats, products, orders } = loadSellerDashboard(sellerName);
+  const recentOrders = orders.slice(0, 5);
 
   const orderRows = recentOrders.map((row) => ({
     id: row.order.id,
@@ -95,7 +98,7 @@ export function Dashboard({ onNavigate }: DashboardProps) {
         </Text>
       ),
     },
-  }))
+  }));
 
   const productRows = products.map((product) => ({
     id: product.id,
@@ -117,17 +120,17 @@ export function Dashboard({ onNavigate }: DashboardProps) {
         </Text>
       ),
       stock: (
-        <Badge tone={product.inStock ? 'success' : 'danger'}>
-          {product.inStock ? 'In stock' : 'Sold out'}
+        <Badge tone={product.inStock ? "success" : "danger"}>
+          {product.inStock ? "In stock" : "Sold out"}
         </Badge>
       ),
     },
-  }))
+  }));
 
   function handleSignOut() {
-    signOut()
-    show('Signed out.', 'info')
-    onNavigate('/')
+    signOut();
+    show("Signed out.", "info");
+    onNavigate("/");
   }
 
   return (
@@ -148,7 +151,7 @@ export function Dashboard({ onNavigate }: DashboardProps) {
         />
       }
       actions={
-        <Button variant="secondary" size="sm" onClick={() => onNavigate('/')}>
+        <Button variant="secondary" size="sm" onClick={() => onNavigate("/")}>
           View store
         </Button>
       }
@@ -195,7 +198,7 @@ export function Dashboard({ onNavigate }: DashboardProps) {
               <Button
                 variant="secondary"
                 size="sm"
-                onClick={() => onNavigate('/seller/products')}
+                onClick={() => onNavigate("/seller/products")}
               >
                 Manage products
               </Button>
@@ -220,5 +223,5 @@ export function Dashboard({ onNavigate }: DashboardProps) {
         </section>
       </div>
     </AdminLayout>
-  )
+  );
 }

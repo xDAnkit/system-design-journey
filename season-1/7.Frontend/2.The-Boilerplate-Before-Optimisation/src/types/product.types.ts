@@ -1,20 +1,29 @@
-export type ProductCategory = 'electronics' | 'fashion' | 'home' | 'beauty' | 'grocery'
+export type ProductCategory =
+  | "electronics"
+  | "fashion"
+  | "home"
+  | "beauty"
+  | "grocery";
 
-export type ProductTag = 'new' | 'bestseller' | 'limited'
+export type ProductTag = "new" | "bestseller" | "limited";
 
-export type ProductCardVariant = 'standard' | 'compact' | 'horizontal' | 'overlay'
+export type ProductCardVariant =
+  | "standard"
+  | "compact"
+  | "horizontal"
+  | "overlay";
 
 export interface ProductSummary {
-  id: string
-  name: string
-  brand: string
-  category: ProductCategory
-  price: number
-  compareAt?: number
-  rating: number
-  reviewCount: number
-  image: string
-  inStock: boolean
-  tag?: ProductTag
-  keywords?: string[]
+  id: string;
+  name: string;
+  brand: string;
+  category: ProductCategory;
+  price: number;
+  compareAt?: number;
+  rating: number;
+  reviewCount: number;
+  image: string;
+  inStock: boolean;
+  tag?: ProductTag;
+  keywords?: string[];
 }

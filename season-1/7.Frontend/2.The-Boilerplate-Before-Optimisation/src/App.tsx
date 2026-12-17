@@ -1,18 +1,18 @@
-import { useLayoutEffect } from 'react'
-import { BrowserRouter, useLocation } from 'react-router'
-import { Toast } from '@/components/molecules'
-import { ErrorBoundary } from '@/components/templates'
-import { useToast } from '@/context'
-import { AppRouter } from '@/routes'
-import styles from './App.Styles.module.css'
+import { useLayoutEffect } from "react";
+import { BrowserRouter, useLocation } from "react-router";
+import { Toast } from "@/components/molecules";
+import { ErrorBoundary } from "@/components/templates";
+import { useToast } from "@/context";
+import { AppRouter } from "@/routes";
+import styles from "./App.Styles.module.css";
 
 function AppShell() {
-  const { pathname, search } = useLocation()
-  const toast = useToast()
+  const { pathname, search } = useLocation();
+  const toast = useToast();
 
   useLayoutEffect(() => {
-    window.scrollTo(0, 0)
-  }, [pathname, search])
+    window.scrollTo(0, 0);
+  }, [pathname, search]);
 
   return (
     <div className={styles.app}>
@@ -36,7 +36,7 @@ function AppShell() {
         </div>
       ) : null}
     </div>
-  )
+  );
 }
 
 function App() {
@@ -44,7 +44,7 @@ function App() {
     <BrowserRouter>
       <AppShell />
     </BrowserRouter>
-  )
+  );
 }
 
-export default App
+export default App;

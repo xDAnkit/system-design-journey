@@ -4,54 +4,54 @@
  */
 
 export interface FooterLink {
-  label: string
-  href: string
+  label: string;
+  href: string;
 }
 
 export interface FooterColumnCopy {
-  id: string
-  title: string
-  items: FooterLink[]
+  id: string;
+  title: string;
+  items: FooterLink[];
 }
 
-export const brandName = 'Jaldi-The Late'
+export const brandName = "Jaldi-The Late";
 
-export const brandTagline = 'Everything you need, delivered in 10 minutes.'
+export const brandTagline = "Everything you need, delivered in 10 minutes.";
 
 export const footerLegal =
-  'Jaldi-The Late demo store. Accounts, cart and orders are saved in this browser only.'
+  "Jaldi-The Late demo store. Accounts, cart and orders are saved in this browser only.";
 
 export const footerColumns: FooterColumnCopy[] = [
   {
-    id: 'shop',
-    title: 'Shop',
+    id: "shop",
+    title: "Shop",
     items: [
-      { label: 'Home', href: '/' },
-      { label: 'Catalog', href: '/catalog' },
-      { label: 'Cart', href: '/cart' },
+      { label: "Home", href: "/" },
+      { label: "Catalog", href: "/catalog" },
+      { label: "Cart", href: "/cart" },
     ],
   },
   {
-    id: 'account',
-    title: 'Account',
+    id: "account",
+    title: "Account",
     items: [
-      { label: 'Checkout', href: '/checkout' },
-      { label: 'Orders', href: '/orders' },
-      { label: 'Profile', href: '/account/profile' },
+      { label: "Checkout", href: "/checkout" },
+      { label: "Orders", href: "/orders" },
+      { label: "Profile", href: "/account/profile" },
     ],
   },
   {
-    id: 'team',
-    title: 'Team',
+    id: "team",
+    title: "Team",
     items: [
-      { label: 'Admin dashboard', href: '/admin' },
-      { label: 'Seller centre', href: '/seller' },
+      { label: "Admin dashboard", href: "/admin" },
+      { label: "Seller centre", href: "/seller" },
     ],
   },
-]
+];
 
 export const navLinks: FooterLink[] = [
-  { label: 'Home', href: '/' },
-  { label: 'Catalog', href: '/catalog' },
-  { label: 'Cart', href: '/cart' },
-]
+  { label: "Home", href: "/" },
+  { label: "Catalog", href: "/catalog" },
+  { label: "Cart", href: "/cart" },
+];

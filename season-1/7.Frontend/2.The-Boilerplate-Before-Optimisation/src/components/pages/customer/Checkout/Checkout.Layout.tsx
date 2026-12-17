@@ -4,9 +4,9 @@
  * Used by: App
  */
 
-import { useState } from 'react'
-import { Button, Heading, Text } from '@/components/atoms'
-import { Alert } from '@/components/molecules'
+import { useState } from "react";
+import { Button, Heading, Text } from "@/components/atoms";
+import { Alert } from "@/components/molecules";
 import {
   AddressForm,
   CartSummary,
@@ -15,13 +15,13 @@ import {
   Dialog,
   Footer,
   Header,
-} from '@/components/organisms'
-import { EmptyState, MainLayout } from '@/components/templates'
-import { useAuth, useCart, useToast } from '@/context'
-import { accountLabel, roleHomePath } from '@/utils'
-import type { AddressField, AddressFormValues } from '@/components/organisms'
-import type { AddressSummary } from '@/types'
-import type { CheckoutProps } from './Checkout.Types'
+} from "@/components/organisms";
+import { EmptyState, MainLayout } from "@/components/templates";
+import { useAuth, useCart, useToast } from "@/context";
+import { accountLabel, roleHomePath } from "@/utils";
+import type { AddressField, AddressFormValues } from "@/components/organisms";
+import type { AddressSummary } from "@/types";
+import type { CheckoutProps } from "./Checkout.Types";
 import {
   buildSummary,
   createAddress,
@@ -29,89 +29,94 @@ import {
   loadCheckout,
   submitOrder,
   validateAddress,
-} from './Checkout.Services'
-import styles from './Checkout.Styles.module.css'
+} from "./Checkout.Services";
+import styles from "./Checkout.Styles.module.css";
 
 const PAYMENT_METHODS = [
-  { id: 'upi', label: 'UPI', hint: 'Pay with any UPI app' },
-  { id: 'card', label: 'Card', hint: 'Visa, Mastercard and RuPay' },
-  { id: 'cod', label: 'Cash on delivery', hint: 'Pay when the parcel arrives' },
-]
+  { id: "upi", label: "UPI", hint: "Pay with any UPI app" },
+  { id: "card", label: "Card", hint: "Visa, Mastercard and RuPay" },
+  { id: "cod", label: "Cash on delivery", hint: "Pay when the parcel arrives" },
+];
 
 const NEW_ADDRESS: AddressFormValues = {
-  label: '',
-  line1: '',
-  city: '',
-  state: '',
-  pincode: '',
-  phone: '',
-}
+  label: "",
+  line1: "",
+  city: "",
+  state: "",
+  pincode: "",
+  phone: "",
+};
 
 export function Checkout({ onNavigate }: CheckoutProps) {
-  const { user, signOut } = useAuth()
-  const { lines, itemCount, clearCart } = useCart()
-  const { show } = useToast()
-  const [query, setQuery] = useState('')
-  const { brand, tagline, legal, columns } = loadCheckout()
-  const initialAddresses = user ? loadAddresses(user.id) : []
-  const [addresses, setAddresses] = useState<AddressSummary[]>(initialAddresses)
-  const [addressId, setAddressId] = useState(initialAddresses[0]?.id ?? '')
-  const [paymentId, setPaymentId] = useState(PAYMENT_METHODS[0].id)
-  const [error, setError] = useState<string | undefined>(undefined)
-  const [dialogOpen, setDialogOpen] = useState(false)
-  const [formValues, setFormValues] = useState<AddressFormValues>(NEW_ADDRESS)
-  const [formError, setFormError] = useState<string | undefined>(undefined)
-  const summary = buildSummary(lines)
+  const { user, signOut } = useAuth();
+  const { lines, itemCount, clearCart } = useCart();
+  const { show } = useToast();
+  const [query, setQuery] = useState("");
+  const { brand, tagline, legal, columns } = loadCheckout();
+  const initialAddresses = user ? loadAddresses(user.id) : [];
+  const [addresses, setAddresses] =
+    useState<AddressSummary[]>(initialAddresses);
+  const [addressId, setAddressId] = useState(initialAddresses[0]?.id ?? "");
+  const [paymentId, setPaymentId] = useState(PAYMENT_METHODS[0].id);
+  const [error, setError] = useState<string | undefined>(undefined);
+  const [dialogOpen, setDialogOpen] = useState(false);
+  const [formValues, setFormValues] = useState<AddressFormValues>(NEW_ADDRESS);
+  const [formError, setFormError] = useState<string | undefined>(undefined);
+  const summary = buildSummary(lines);
 
   function handleSearchSubmit(value: string) {
-    const needle = value.trim()
-    onNavigate(needle ? `/catalog?q=${encodeURIComponent(needle)}` : '/catalog')
+    const needle = value.trim();
+    onNavigate(
+      needle ? `/catalog?q=${encodeURIComponent(needle)}` : "/catalog",
+    );
   }
 
   function openAddAddress() {
-    setFormValues(NEW_ADDRESS)
-    setFormError(undefined)
-    setDialogOpen(true)
+    setFormValues(NEW_ADDRESS);
+    setFormError(undefined);
+    setDialogOpen(true);
   }
 
   function handleAddressChange(field: AddressField, value: string) {
-    setFormValues((current) => ({ ...current, [field]: value }))
+    setFormValues((current) => ({ ...current, [field]: value }));
   }
 
   function handleSaveAddress() {
-    if (!user) return
-    const problem = validateAddress(formValues)
+    if (!user) return;
+    const problem = validateAddress(formValues);
     if (problem) {
-      setFormError(problem)
-      return
+      setFormError(problem);
+      return;
     }
 
-    const saved = createAddress(user.id, formValues)
-    setAddresses((current) => [...current, saved])
-    setAddressId(saved.id)
-    setDialogOpen(false)
-    setFormError(undefined)
-    show('Address saved.', 'success')
+    const saved = createAddress(user.id, formValues);
+    setAddresses((current) => [...current, saved]);
+    setAddressId(saved.id);
+    setDialogOpen(false);
+    setFormError(undefined);
+    show("Address saved.", "success");
   }
 
   function handlePlaceOrder() {
-    setError(undefined)
+    setError(undefined);
     if (!user) {
-      onNavigate('/signin')
-      return
+      onNavigate("/signin");
+      return;
     }
     if (lines.length === 0) {
-      setError('Your cart is empty. Add a product before placing an order.')
-      return
+      setError("Your cart is empty. Add a product before placing an order.");
+      return;
     }
 
-    const address = addresses.find((item) => item.id === addressId)
+    const address = addresses.find((item) => item.id === addressId);
     if (!address) {
-      setError('Choose or add a delivery address first.')
-      return
+      setError("Choose or add a delivery address first.");
+      return;
     }
 
-    const method = PAYMENT_METHODS.find((item) => item.id === paymentId) ?? PAYMENT_METHODS[0]
+    const method =
+      PAYMENT_METHODS.find((item) => item.id === paymentId) ??
+      PAYMENT_METHODS[0];
 
     try {
       const order = submitOrder({
@@ -120,19 +125,23 @@ export function Checkout({ onNavigate }: CheckoutProps) {
         lines,
         address,
         paymentMethod: method.label,
-      })
-      clearCart()
-      show(`Order ${order.id} placed.`, 'success')
-      onNavigate(`/orders/${order.id}?placed=1`)
+      });
+      clearCart();
+      show(`Order ${order.id} placed.`, "success");
+      onNavigate(`/orders/${order.id}?placed=1`);
     } catch (caught) {
-      setError(caught instanceof Error ? caught.message : 'Unable to place the order right now.')
+      setError(
+        caught instanceof Error
+          ? caught.message
+          : "Unable to place the order right now.",
+      );
     }
   }
 
   function handleSignOut() {
-    signOut()
-    show('Signed out.', 'info')
-    onNavigate('/')
+    signOut();
+    show("Signed out.", "info");
+    onNavigate("/");
   }
 
   return (
@@ -151,13 +160,20 @@ export function Checkout({ onNavigate }: CheckoutProps) {
           searchSubmitLabel="Search"
           onSearch={setQuery}
           onSearchSubmit={handleSearchSubmit}
-          onOpenCart={() => onNavigate('/cart')}
-          onOpenAccount={() => onNavigate(user ? roleHomePath(user.role) : '/signin')}
+          onOpenCart={() => onNavigate("/cart")}
+          onOpenAccount={() =>
+            onNavigate(user ? roleHomePath(user.role) : "/signin")
+          }
           onSignOut={handleSignOut}
         />
       }
       footer={
-        <Footer brand={brand} tagline={tagline} columns={columns} legal={legal} />
+        <Footer
+          brand={brand}
+          tagline={tagline}
+          columns={columns}
+          legal={legal}
+        />
       }
     >
       <div className={styles.root}>
@@ -175,7 +191,7 @@ export function Checkout({ onNavigate }: CheckoutProps) {
             title="Your cart is empty"
             body="Add something to the cart before checking out."
             actionLabel="Browse the catalog"
-            onAction={() => onNavigate('/catalog')}
+            onAction={() => onNavigate("/catalog")}
           />
         ) : (
           <>
@@ -211,18 +227,22 @@ export function Checkout({ onNavigate }: CheckoutProps) {
                     tax={summary.tax}
                     total={summary.total}
                     labels={{
-                      title: 'Order summary',
-                      items: 'Items',
-                      discount: 'Discount',
-                      shipping: 'Shipping',
-                      tax: 'Tax',
-                      total: 'Total',
-                      checkout: 'Place order',
-                      freeShipping: 'Free',
+                      title: "Order summary",
+                      items: "Items",
+                      discount: "Discount",
+                      shipping: "Shipping",
+                      tax: "Tax",
+                      total: "Total",
+                      checkout: "Place order",
+                      freeShipping: "Free",
                     }}
                     onCheckout={handlePlaceOrder}
                   />
-                  <Button variant="ghost" size="sm" onClick={() => onNavigate('/cart')}>
+                  <Button
+                    variant="ghost"
+                    size="sm"
+                    onClick={() => onNavigate("/cart")}
+                  >
                     Back to cart
                   </Button>
                 </div>
@@ -251,5 +271,5 @@ export function Checkout({ onNavigate }: CheckoutProps) {
         </Dialog>
       </div>
     </MainLayout>
-  )
+  );
 }

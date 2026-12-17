@@ -1,2 +1,2 @@
-export { LocationPicker } from './LocationPicker.Component'
-export type { LocationPickerProps } from './LocationPicker.Types'
+export { LocationPicker } from "./LocationPicker.Component";
+export type { LocationPickerProps } from "./LocationPicker.Types";

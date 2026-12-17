@@ -98,7 +98,11 @@
   width: var(--space-5);
   height: var(--space-5);
   border-radius: var(--radius-pill);
-  background: color-mix(in srgb, var(--color-brand) 10%, var(--color-background));
+  background: color-mix(
+    in srgb,
+    var(--color-brand) 10%,
+    var(--color-background)
+  );
   color: var(--color-brand);
 }
 
@@ -391,12 +395,20 @@
 }
 
 .primaryList .primaryLink:hover {
-  background: color-mix(in srgb, var(--color-brand) 8%, var(--color-background));
+  background: color-mix(
+    in srgb,
+    var(--color-brand) 8%,
+    var(--color-background)
+  );
   color: var(--color-brand);
 }
 
 .primaryList .primaryActive {
-  background: color-mix(in srgb, var(--color-brand) 12%, var(--color-background));
+  background: color-mix(
+    in srgb,
+    var(--color-brand) 12%,
+    var(--color-background)
+  );
   color: var(--color-brand);
   font-weight: var(--weight-bold);
 }

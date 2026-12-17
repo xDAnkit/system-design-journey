@@ -70,7 +70,7 @@
   --z-toast: 60;
 }
 
-[data-theme='dark'] {
+[data-theme="dark"] {
   color-scheme: dark;
 
   --color-text: #f2f8f3;

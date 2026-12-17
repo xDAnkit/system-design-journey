@@ -23,12 +23,18 @@
 }
 
 .compact {
-  grid-template-columns: repeat(auto-fit, minmax(calc(var(--space-8) * 3.5), 1fr));
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(calc(var(--space-8) * 3.5), 1fr)
+  );
   gap: var(--space-3);
 }
 
 .overlay {
-  grid-template-columns: repeat(auto-fit, minmax(calc(var(--space-8) * 4), 1fr));
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(calc(var(--space-8) * 4), 1fr)
+  );
   gap: var(--space-4);
 }
 

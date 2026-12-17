@@ -4,50 +4,53 @@
  * Used by: App
  */
 
-import { useState } from 'react'
-import { Badge, Button, Heading, Text } from '@/components/atoms'
-import { DataTable, KpiRow, Sidebar } from '@/components/organisms'
-import { AdminLayout } from '@/components/templates'
-import { useAuth, useToast } from '@/context'
-import { formatCurrency, formatDay } from '@/utils'
-import type { OrderStatus } from '@/types'
-import type { DashboardProps } from './Dashboard.Types'
-import { loadDashboard } from './Dashboard.Services'
-import styles from './Dashboard.Styles.module.css'
+import { useState } from "react";
+import { Badge, Button, Heading, Text } from "@/components/atoms";
+import { DataTable, KpiRow, Sidebar } from "@/components/organisms";
+import { AdminLayout } from "@/components/templates";
+import { useAuth, useToast } from "@/context";
+import { formatCurrency, formatDay } from "@/utils";
+import type { OrderStatus } from "@/types";
+import type { DashboardProps } from "./Dashboard.Types";
+import { loadDashboard } from "./Dashboard.Services";
+import styles from "./Dashboard.Styles.module.css";
 
 const NAV_LINKS = [
-  { label: 'Dashboard', href: '/admin', active: true },
-  { label: 'Products', href: '/admin/products' },
-  { label: 'Orders', href: '/admin/orders' },
-  { label: 'Customers', href: '/admin/customers' },
-]
+  { label: "Dashboard", href: "/admin", active: true },
+  { label: "Products", href: "/admin/products" },
+  { label: "Orders", href: "/admin/orders" },
+  { label: "Customers", href: "/admin/customers" },
+];
 
-const STATUS_TONE: Record<OrderStatus, 'neutral' | 'brand' | 'success' | 'warning' | 'danger'> = {
-  placed: 'warning',
-  packed: 'warning',
-  shipped: 'brand',
-  delivered: 'success',
-  cancelled: 'danger',
-}
+const STATUS_TONE: Record<
+  OrderStatus,
+  "neutral" | "brand" | "success" | "warning" | "danger"
+> = {
+  placed: "warning",
+  packed: "warning",
+  shipped: "brand",
+  delivered: "success",
+  cancelled: "danger",
+};
 
 const COLUMNS = [
-  { key: 'order', label: 'Order' },
-  { key: 'customer', label: 'Customer' },
-  { key: 'status', label: 'Status' },
-  { key: 'total', label: 'Total', align: 'right' as const },
-  { key: 'placed', label: 'Placed', align: 'right' as const },
-]
+  { key: "order", label: "Order" },
+  { key: "customer", label: "Customer" },
+  { key: "status", label: "Status" },
+  { key: "total", label: "Total", align: "right" as const },
+  { key: "placed", label: "Placed", align: "right" as const },
+];
 
 export function Dashboard({ onNavigate }: DashboardProps) {
-  const { signOut } = useAuth()
-  const { show } = useToast()
-  const [page, setPage] = useState(1)
-  const { stats, orders } = loadDashboard()
+  const { signOut } = useAuth();
+  const { show } = useToast();
+  const [page, setPage] = useState(1);
+  const { stats, orders } = loadDashboard();
 
   function handleSignOut() {
-    signOut()
-    show('Signed out.', 'info')
-    onNavigate('/')
+    signOut();
+    show("Signed out.", "info");
+    onNavigate("/");
   }
 
   const rows = orders.map((order) => ({
@@ -71,7 +74,7 @@ export function Dashboard({ onNavigate }: DashboardProps) {
         </Text>
       ),
     },
-  }))
+  }));
 
   return (
     <AdminLayout
@@ -92,10 +95,14 @@ export function Dashboard({ onNavigate }: DashboardProps) {
       }
       actions={
         <div className={styles.actions}>
-          <Button variant="secondary" size="sm" onClick={() => onNavigate('/admin/orders')}>
+          <Button
+            variant="secondary"
+            size="sm"
+            onClick={() => onNavigate("/admin/orders")}
+          >
             Manage orders
           </Button>
-          <Button variant="secondary" size="sm" onClick={() => onNavigate('/')}>
+          <Button variant="secondary" size="sm" onClick={() => onNavigate("/")}>
             View store
           </Button>
         </div>
@@ -135,5 +142,5 @@ export function Dashboard({ onNavigate }: DashboardProps) {
         </section>
       </div>
     </AdminLayout>
-  )
+  );
 }

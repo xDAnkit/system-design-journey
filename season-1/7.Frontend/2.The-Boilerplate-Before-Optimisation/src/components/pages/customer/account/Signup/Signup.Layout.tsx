@@ -4,37 +4,43 @@
  * Used by: App
  */
 
-import { useState } from 'react'
-import { Link, Text } from '@/components/atoms'
-import { AuthForm } from '@/components/organisms'
-import { AuthLayout } from '@/components/templates'
-import type { SignupProps } from './Signup.Types'
-import { beginSignup, loadSignup, validateSignup } from './Signup.Services'
-import styles from './Signup.Styles.module.css'
+import { useState } from "react";
+import { Link, Text } from "@/components/atoms";
+import { AuthForm } from "@/components/organisms";
+import { AuthLayout } from "@/components/templates";
+import type { SignupProps } from "./Signup.Types";
+import { beginSignup, loadSignup, validateSignup } from "./Signup.Services";
+import styles from "./Signup.Styles.module.css";
 
 export function Signup({ onNavigate }: SignupProps) {
-  const { brand } = loadSignup()
-  const [name, setName] = useState('')
-  const [email, setEmail] = useState('')
-  const [password, setPassword] = useState('')
-  const [error, setError] = useState<string | undefined>(undefined)
-  const [loading, setLoading] = useState(false)
+  const { brand } = loadSignup();
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [error, setError] = useState<string | undefined>(undefined);
+  const [loading, setLoading] = useState(false);
 
   async function handleSubmit() {
-    const problem = validateSignup(name, email, password)
+    const problem = validateSignup(name, email, password);
     if (problem) {
-      setError(problem)
-      return
+      setError(problem);
+      return;
     }
 
-    setError(undefined)
-    setLoading(true)
+    setError(undefined);
+    setLoading(true);
     try {
-      const started = await beginSignup(name, email, password)
-      onNavigate(`/verify-otp?flow=signup&email=${encodeURIComponent(started.email)}`)
+      const started = await beginSignup(name, email, password);
+      onNavigate(
+        `/verify-otp?flow=signup&email=${encodeURIComponent(started.email)}`,
+      );
     } catch (caught) {
-      setError(caught instanceof Error ? caught.message : 'Unable to create the account right now.')
-      setLoading(false)
+      setError(
+        caught instanceof Error
+          ? caught.message
+          : "Unable to create the account right now.",
+      );
+      setLoading(false);
     }
   }
 
@@ -72,12 +78,12 @@ export function Signup({ onNavigate }: SignupProps) {
           onChangeEmail={setEmail}
           onChangePassword={setPassword}
           onSubmit={handleSubmit}
-          onSwitch={() => onNavigate('/signin')}
+          onSwitch={() => onNavigate("/signin")}
         />
         <Text size="xs" tone="muted">
           Password needs at least 8 characters.
         </Text>
       </div>
     </AuthLayout>
-  )
+  );
 }

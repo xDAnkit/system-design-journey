@@ -4,28 +4,28 @@ There is no backend yet. Mocks are the first data source, and they are a real da
 
 ## Rules
 
-| Rule | Why |
-|---|---|
-| One file per domain in `src/mocks` | easy to find and easy to delete |
-| Typed with a real interface | a shape change breaks the build, not the screen |
-| No mock import inside `services/http` | the network module stays honest |
-| A page reads a mock through `X.Services.ts` | the swap to the real call touches one file |
-| The mock is deleted in the same change as the real call | no dead files |
+| Rule                                                    | Why                                             |
+| ------------------------------------------------------- | ----------------------------------------------- |
+| One file per domain in `src/mocks`                      | easy to find and easy to delete                 |
+| Typed with a real interface                             | a shape change breaks the build, not the screen |
+| No mock import inside `services/http`                   | the network module stays honest                 |
+| A page reads a mock through `X.Services.ts`             | the swap to the real call touches one file      |
+| The mock is deleted in the same change as the real call | no dead files                                   |
 
 ## Files
 
-| File | Data |
-|---|---|
-| `products.mock.ts` | product list rows |
-| `categories.mock.ts` | category rows |
-| `cart.mock.ts` | cart lines |
-| `orders.mock.ts` | customer orders |
-| `orders-admin.mock.ts` | admin order table rows |
-| `users.mock.ts` | users and roles |
-| `search.mock.ts` | type ahead suggestions |
-| `stats.mock.ts` | dashboard metrics for admin, seller and customer |
-| `site.mock.ts` | brand, footer columns and demo nav links |
-| `home.mock.ts` | home hero slides, popular searches, trust items, category copy and customer testimonials |
+| File                   | Data                                                                                     |
+| ---------------------- | ---------------------------------------------------------------------------------------- |
+| `products.mock.ts`     | product list rows                                                                        |
+| `categories.mock.ts`   | category rows                                                                            |
+| `cart.mock.ts`         | cart lines                                                                               |
+| `orders.mock.ts`       | customer orders                                                                          |
+| `orders-admin.mock.ts` | admin order table rows                                                                   |
+| `users.mock.ts`        | users and roles                                                                          |
+| `search.mock.ts`       | type ahead suggestions                                                                   |
+| `stats.mock.ts`        | dashboard metrics for admin, seller and customer                                         |
+| `site.mock.ts`         | brand, footer columns and demo nav links                                                 |
+| `home.mock.ts`         | home hero slides, popular searches, trust items, category copy and customer testimonials |
 
 ## Flow while there is no backend
 
@@ -49,8 +49,8 @@ Only the middle of the chain changes. The page and its components do not change.
 
 ## Never do
 
-| Wrong | Why |
-|---|---|
-| a mock object inside a component | the swap is hidden in JSX |
-| a mock inside a slice | state and data get mixed |
-| a mock with `any` | the real shape is never checked |
+| Wrong                            | Why                             |
+| -------------------------------- | ------------------------------- |
+| a mock object inside a component | the swap is hidden in JSX       |
+| a mock inside a slice            | state and data get mixed        |
+| a mock with `any`                | the real shape is never checked |

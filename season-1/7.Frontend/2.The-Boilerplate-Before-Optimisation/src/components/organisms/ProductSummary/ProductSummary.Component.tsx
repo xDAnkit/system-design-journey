@@ -5,10 +5,16 @@
  * TODO: delivery estimate, size selector, wishlist
  */
 
-import { Badge, Button, Divider, Heading, Text } from '@/components/atoms'
-import { ButtonGroup, ColorSwatch, PriceTag, QuantityStepper, Rating } from '@/components/molecules'
-import type { ProductSummaryProps } from './ProductSummary.Types'
-import styles from './ProductSummary.Styles.module.css'
+import { Badge, Button, Divider, Heading, Text } from "@/components/atoms";
+import {
+  ButtonGroup,
+  ColorSwatch,
+  PriceTag,
+  QuantityStepper,
+  Rating,
+} from "@/components/molecules";
+import type { ProductSummaryProps } from "./ProductSummary.Types";
+import styles from "./ProductSummary.Styles.module.css";
 
 export function ProductSummary({
   product,
@@ -38,8 +44,16 @@ export function ProductSummary({
         {product.name}
       </Heading>
 
-      <Rating value={product.rating} count={product.reviewCount} label={ratingLabel} />
-      <PriceTag amount={product.price} compareAt={product.compareAt} size="lg" />
+      <Rating
+        value={product.rating}
+        count={product.reviewCount}
+        label={ratingLabel}
+      />
+      <PriceTag
+        amount={product.price}
+        compareAt={product.compareAt}
+        size="lg"
+      />
 
       {product.inStock ? (
         <Badge tone="success">{inStockLabel}</Badge>
@@ -51,7 +65,9 @@ export function ProductSummary({
         <span className={styles.deliveryBadge}>10 min</span>
         <div className={styles.deliveryCopy}>
           <p className={styles.deliveryTitle}>Delivery in 10 minutes</p>
-          <p className={styles.deliveryDetail}>From a Jaldi-The Late store near you</p>
+          <p className={styles.deliveryDetail}>
+            From a Jaldi-The Late store near you
+          </p>
         </div>
       </div>
 
@@ -83,5 +99,5 @@ export function ProductSummary({
         </Button>
       </ButtonGroup>
     </section>
-  )
+  );
 }

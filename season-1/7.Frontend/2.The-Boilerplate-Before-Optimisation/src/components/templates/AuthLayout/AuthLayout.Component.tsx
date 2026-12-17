@@ -5,11 +5,16 @@
  * TODO: split panel with a marketing image on wide screens
  */
 
-import { Heading, Text } from '@/components/atoms'
-import type { AuthLayoutProps } from './AuthLayout.Types'
-import styles from './AuthLayout.Styles.module.css'
+import { Heading, Text } from "@/components/atoms";
+import type { AuthLayoutProps } from "./AuthLayout.Types";
+import styles from "./AuthLayout.Styles.module.css";
 
-export function AuthLayout({ brand, tagline, footer, children }: AuthLayoutProps) {
+export function AuthLayout({
+  brand,
+  tagline,
+  footer,
+  children,
+}: AuthLayoutProps) {
   return (
     <div className={styles.root}>
       <section className={styles.card} aria-label={brand}>
@@ -30,5 +35,5 @@ export function AuthLayout({ brand, tagline, footer, children }: AuthLayoutProps
         {footer}
       </section>
     </div>
-  )
+  );
 }

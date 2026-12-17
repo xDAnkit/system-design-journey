@@ -4,15 +4,15 @@
  * Used by: App
  */
 
-import { useMemo, useState } from 'react'
-import { Button, Text } from '@/components/atoms'
-import { Alert, FormField, Input, Select } from '@/components/molecules'
-import { DataTable, Sidebar } from '@/components/organisms'
-import { AdminLayout } from '@/components/templates'
-import { useAuth, useToast } from '@/context'
-import { formatCurrency, formatDay } from '@/utils'
-import type { OrderStatus } from '@/types'
-import type { OrdersProps } from './Orders.Types'
+import { useMemo, useState } from "react";
+import { Button, Text } from "@/components/atoms";
+import { Alert, FormField, Input, Select } from "@/components/molecules";
+import { DataTable, Sidebar } from "@/components/organisms";
+import { AdminLayout } from "@/components/templates";
+import { useAuth, useToast } from "@/context";
+import { formatCurrency, formatDay } from "@/utils";
+import type { OrderStatus } from "@/types";
+import type { OrdersProps } from "./Orders.Types";
 import {
   filterOrders,
   loadAdminOrders,
@@ -20,72 +20,80 @@ import {
   STATUS_FILTER_OPTIONS,
   STATUS_LABEL,
   STATUS_OPTIONS,
-} from './Orders.Services'
-import styles from './Orders.Styles.module.css'
+} from "./Orders.Services";
+import styles from "./Orders.Styles.module.css";
 
-const PAGE_SIZE = 5
+const PAGE_SIZE = 5;
 
 const NAV_LINKS = [
-  { label: 'Dashboard', href: '/admin' },
-  { label: 'Products', href: '/admin/products' },
-  { label: 'Orders', href: '/admin/orders', active: true },
-  { label: 'Customers', href: '/admin/customers' },
-]
+  { label: "Dashboard", href: "/admin" },
+  { label: "Products", href: "/admin/products" },
+  { label: "Orders", href: "/admin/orders", active: true },
+  { label: "Customers", href: "/admin/customers" },
+];
 
 const COLUMNS = [
-  { key: 'order', label: 'Order' },
-  { key: 'customer', label: 'Customer' },
-  { key: 'items', label: 'Items' },
-  { key: 'status', label: 'Status' },
-  { key: 'total', label: 'Total', align: 'right' as const },
-  { key: 'placed', label: 'Placed', align: 'right' as const },
-]
+  { key: "order", label: "Order" },
+  { key: "customer", label: "Customer" },
+  { key: "items", label: "Items" },
+  { key: "status", label: "Status" },
+  { key: "total", label: "Total", align: "right" as const },
+  { key: "placed", label: "Placed", align: "right" as const },
+];
 
 export function Orders({ onNavigate }: OrdersProps) {
-  const { signOut } = useAuth()
-  const { show } = useToast()
-  const [orders, setOrders] = useState(() => loadAdminOrders().orders)
-  const [query, setQuery] = useState('')
-  const [status, setStatus] = useState<OrderStatus | 'all'>('all')
-  const [page, setPage] = useState(1)
-  const [error, setError] = useState<string | undefined>(undefined)
+  const { signOut } = useAuth();
+  const { show } = useToast();
+  const [orders, setOrders] = useState(() => loadAdminOrders().orders);
+  const [query, setQuery] = useState("");
+  const [status, setStatus] = useState<OrderStatus | "all">("all");
+  const [page, setPage] = useState(1);
+  const [error, setError] = useState<string | undefined>(undefined);
 
   const filtered = useMemo(
     () => filterOrders(orders, query, status),
     [orders, query, status],
-  )
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE))
-  const safePage = Math.min(page, totalPages)
-  const visible = filtered.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE)
+  );
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const safePage = Math.min(page, totalPages);
+  const visible = filtered.slice(
+    (safePage - 1) * PAGE_SIZE,
+    safePage * PAGE_SIZE,
+  );
 
   function handleSearch(value: string) {
-    setQuery(value)
-    setPage(1)
+    setQuery(value);
+    setPage(1);
   }
 
   function handleStatusFilter(value: string) {
-    setStatus(value as OrderStatus | 'all')
-    setPage(1)
+    setStatus(value as OrderStatus | "all");
+    setPage(1);
   }
 
   function handleStatusChange(orderId: string, next: string) {
-    const nextStatus = next as OrderStatus
+    const nextStatus = next as OrderStatus;
     try {
-      setOrders(setOrderStatus(orderId, nextStatus))
-      setError(undefined)
-      show(`${orderId} marked as ${STATUS_LABEL[nextStatus].toLowerCase()}.`, 'success')
+      setOrders(setOrderStatus(orderId, nextStatus));
+      setError(undefined);
+      show(
+        `${orderId} marked as ${STATUS_LABEL[nextStatus].toLowerCase()}.`,
+        "success",
+      );
     } catch (caught) {
       const message =
-        caught instanceof Error ? caught.message : 'Unable to update this order.'
-      setError(message)
-      show(message, 'danger')
+        caught instanceof Error
+          ? caught.message
+          : "Unable to update this order.";
+      setError(message);
+      show(message, "danger");
     }
   }
 
   function handleSignOut() {
-    signOut()
-    show('Signed out.', 'info')
-    onNavigate('/')
+    signOut();
+    show("Signed out.", "info");
+    onNavigate("/");
   }
 
   const rows = visible.map((order) => ({
@@ -99,7 +107,7 @@ export function Orders({ onNavigate }: OrdersProps) {
       customer: <Text size="sm">{order.customer}</Text>,
       items: (
         <Text size="sm" tone="muted">
-          {order.itemCount} {order.itemCount === 1 ? 'item' : 'items'}
+          {order.itemCount} {order.itemCount === 1 ? "item" : "items"}
         </Text>
       ),
       status: (
@@ -122,7 +130,7 @@ export function Orders({ onNavigate }: OrdersProps) {
         </Text>
       ),
     },
-  }))
+  }));
 
   return (
     <AdminLayout
@@ -142,7 +150,7 @@ export function Orders({ onNavigate }: OrdersProps) {
         />
       }
       actions={
-        <Button variant="secondary" size="sm" onClick={() => onNavigate('/')}>
+        <Button variant="secondary" size="sm" onClick={() => onNavigate("/")}>
           View store
         </Button>
       }
@@ -178,8 +186,8 @@ export function Orders({ onNavigate }: OrdersProps) {
         ) : null}
 
         <Text size="sm" tone="muted">
-          Showing {visible.length} of {filtered.length} matching orders. Changing status
-          updates the order for the customer too.
+          Showing {visible.length} of {filtered.length} matching orders.
+          Changing status updates the order for the customer too.
         </Text>
 
         <DataTable
@@ -196,5 +204,5 @@ export function Orders({ onNavigate }: OrdersProps) {
         />
       </div>
     </AdminLayout>
-  )
+  );
 }

@@ -5,10 +5,10 @@
  * TODO: newsletter slot, social icon row
  */
 
-import { Text } from '@/components/atoms'
-import { Menu } from '@/components/molecules'
-import type { FooterProps } from './Footer.Types'
-import styles from './Footer.Styles.module.css'
+import { Text } from "@/components/atoms";
+import { Menu } from "@/components/molecules";
+import type { FooterProps } from "./Footer.Types";
+import styles from "./Footer.Styles.module.css";
 
 export function Footer({ brand, tagline, columns, legal }: FooterProps) {
   return (
@@ -43,5 +43,5 @@ export function Footer({ brand, tagline, columns, legal }: FooterProps) {
         </Text>
       </div>
     </footer>
-  )
+  );
 }

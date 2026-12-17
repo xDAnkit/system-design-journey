@@ -5,20 +5,23 @@
  * TODO: per slide countdown timer
  */
 
-import { useEffect, useState } from 'react'
-import { Button, Heading, Text } from '@/components/atoms'
-import { cx } from '@/utils/ClassNames'
-import type { HeroBannerProps, HeroIllustrationProps } from './HeroBanner.Types'
-import styles from './HeroBanner.Styles.module.css'
+import { useEffect, useState } from "react";
+import { Button, Heading, Text } from "@/components/atoms";
+import { cx } from "@/utils/ClassNames";
+import type {
+  HeroBannerProps,
+  HeroIllustrationProps,
+} from "./HeroBanner.Types";
+import styles from "./HeroBanner.Styles.module.css";
 
-const SLIDE_DURATION_MS = 6000
+const SLIDE_DURATION_MS = 6000;
 
-const HERO_IMAGE: Record<HeroIllustrationProps['variant'], string> = {
-  electronics: '/hero/electronics.png',
-  fashion: '/hero/fashion.png',
-  home: '/hero/home.png',
-  beauty: '/hero/beauty.png',
-}
+const HERO_IMAGE: Record<HeroIllustrationProps["variant"], string> = {
+  electronics: "/hero/electronics.png",
+  fashion: "/hero/fashion.png",
+  home: "/hero/home.png",
+  beauty: "/hero/beauty.png",
+};
 
 function HeroIllustration({ variant, label }: HeroIllustrationProps) {
   return (
@@ -30,7 +33,7 @@ function HeroIllustration({ variant, label }: HeroIllustrationProps) {
       height="1024"
       decoding="async"
     />
-  )
+  );
 }
 
 export function HeroBanner({
@@ -43,28 +46,28 @@ export function HeroBanner({
   playLabel,
   onNavigate,
 }: HeroBannerProps) {
-  const [activeIndex, setActiveIndex] = useState(0)
-  const [paused, setPaused] = useState(false)
-  const [hovered, setHovered] = useState(false)
-  const count = slides.length
-  const activeSlide = slides[activeIndex] ?? slides[0]
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [paused, setPaused] = useState(false);
+  const [hovered, setHovered] = useState(false);
+  const count = slides.length;
+  const activeSlide = slides[activeIndex] ?? slides[0];
 
   useEffect(() => {
-    if (count <= 1 || paused || hovered) return undefined
+    if (count <= 1 || paused || hovered) return undefined;
     const timer = window.setTimeout(() => {
-      setActiveIndex((current) => (current + 1) % count)
-    }, SLIDE_DURATION_MS)
-    return () => window.clearTimeout(timer)
-  }, [activeIndex, count, hovered, paused])
+      setActiveIndex((current) => (current + 1) % count);
+    }, SLIDE_DURATION_MS);
+    return () => window.clearTimeout(timer);
+  }, [activeIndex, count, hovered, paused]);
 
-  if (!activeSlide) return null
+  if (!activeSlide) return null;
 
   function showPrevious() {
-    setActiveIndex((current) => (current - 1 + count) % count)
+    setActiveIndex((current) => (current - 1 + count) % count);
   }
 
   function showNext() {
-    setActiveIndex((current) => (current + 1) % count)
+    setActiveIndex((current) => (current + 1) % count);
   }
 
   return (
@@ -76,7 +79,10 @@ export function HeroBanner({
       onMouseLeave={() => setHovered(false)}
     >
       <div key={activeSlide.id} className={styles.slide}>
-        <HeroIllustration variant={activeSlide.art} label={activeSlide.artLabel} />
+        <HeroIllustration
+          variant={activeSlide.art}
+          label={activeSlide.artLabel}
+        />
         <span className={styles.scrim} aria-hidden="true" />
 
         <div className={styles.copy}>
@@ -88,7 +94,10 @@ export function HeroBanner({
             {activeSlide.body}
           </Text>
           <div className={styles.actions}>
-            <Button className={styles.primary} onClick={() => onNavigate(activeSlide.primaryHref)}>
+            <Button
+              className={styles.primary}
+              onClick={() => onNavigate(activeSlide.primaryHref)}
+            >
               {activeSlide.primaryLabel}
             </Button>
             <Button
@@ -107,9 +116,16 @@ export function HeroBanner({
         </div>
       </div>
 
-      <span key={`${activeSlide.id}-progress`} className={styles.progress} aria-hidden="true">
+      <span
+        key={`${activeSlide.id}-progress`}
+        className={styles.progress}
+        aria-hidden="true"
+      >
         <span
-          className={cx(styles.progressBar, (paused || hovered) && styles.progressPaused)}
+          className={cx(
+            styles.progressBar,
+            (paused || hovered) && styles.progressPaused,
+          )}
         />
       </span>
 
@@ -120,8 +136,18 @@ export function HeroBanner({
           aria-label={previousLabel}
           onClick={showPrevious}
         >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-            <path d="M15 5l-7 7 7 7" strokeLinecap="round" strokeLinejoin="round" />
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            aria-hidden="true"
+          >
+            <path
+              d="M15 5l-7 7 7 7"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
           </svg>
         </button>
 
@@ -130,17 +156,35 @@ export function HeroBanner({
             <button
               key={slide.id}
               type="button"
-              className={cx(styles.dot, index === activeIndex && styles.dotActive)}
+              className={cx(
+                styles.dot,
+                index === activeIndex && styles.dotActive,
+              )}
               aria-label={`${dotsLabel} ${index + 1}`}
-              aria-current={index === activeIndex ? 'true' : undefined}
+              aria-current={index === activeIndex ? "true" : undefined}
               onClick={() => setActiveIndex(index)}
             />
           ))}
         </div>
 
-        <button type="button" className={styles.arrow} aria-label={nextLabel} onClick={showNext}>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-            <path d="M9 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round" />
+        <button
+          type="button"
+          className={styles.arrow}
+          aria-label={nextLabel}
+          onClick={showNext}
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            aria-hidden="true"
+          >
+            <path
+              d="M9 5l7 7-7 7"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
           </svg>
         </button>
       </div>
@@ -163,5 +207,5 @@ export function HeroBanner({
         )}
       </button>
     </section>
-  )
+  );
 }

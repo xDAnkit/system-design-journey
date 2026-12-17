@@ -5,29 +5,29 @@
  * TODO: jump to page input for very large page counts
  */
 
-import { Button } from '@/components/atoms'
-import { cx } from '@/utils/ClassNames'
-import type { ChangeEvent } from 'react'
-import type { PaginationProps } from './Pagination.Types'
-import styles from './Pagination.Styles.module.css'
+import { Button } from "@/components/atoms";
+import { cx } from "@/utils/ClassNames";
+import type { ChangeEvent } from "react";
+import type { PaginationProps } from "./Pagination.Types";
+import styles from "./Pagination.Styles.module.css";
 
-type PageToken = number | 'start' | 'end'
+type PageToken = number | "start" | "end";
 
 function buildPageTokens(page: number, totalPages: number): PageToken[] {
   if (totalPages <= 7) {
-    return Array.from({ length: totalPages }, (_, index) => index + 1)
+    return Array.from({ length: totalPages }, (_, index) => index + 1);
   }
 
-  const tokens: PageToken[] = [1]
-  const start = Math.max(2, page - 1)
-  const end = Math.min(totalPages - 1, page + 1)
+  const tokens: PageToken[] = [1];
+  const start = Math.max(2, page - 1);
+  const end = Math.min(totalPages - 1, page + 1);
 
-  if (start > 2) tokens.push('start')
-  for (let value = start; value <= end; value += 1) tokens.push(value)
-  if (end < totalPages - 1) tokens.push('end')
-  tokens.push(totalPages)
+  if (start > 2) tokens.push("start");
+  for (let value = start; value <= end; value += 1) tokens.push(value);
+  if (end < totalPages - 1) tokens.push("end");
+  tokens.push(totalPages);
 
-  return tokens
+  return tokens;
 }
 
 export function Pagination({
@@ -40,18 +40,18 @@ export function Pagination({
   className,
   pageSize,
   pageSizeOptions,
-  pageSizeLabel = 'Per page',
+  pageSizeLabel = "Per page",
   onPageSizeChange,
 }: PaginationProps) {
-  const tokens = buildPageTokens(page, totalPages)
+  const tokens = buildPageTokens(page, totalPages);
   const showSizeSelect =
     pageSize !== undefined &&
     pageSizeOptions !== undefined &&
     pageSizeOptions.length > 0 &&
-    onPageSizeChange !== undefined
+    onPageSizeChange !== undefined;
 
   function handleSizeChange(event: ChangeEvent<HTMLSelectElement>) {
-    onPageSizeChange?.(Number(event.target.value))
+    onPageSizeChange?.(Number(event.target.value));
   }
 
   return (
@@ -68,21 +68,25 @@ export function Pagination({
         </Button>
 
         {tokens.map((token, index) =>
-          typeof token === 'number' ? (
+          typeof token === "number" ? (
             <button
               key={token}
               type="button"
               className={cx(styles.page, token === page && styles.current)}
               aria-label={`Page ${token}`}
-              aria-current={token === page ? 'page' : undefined}
+              aria-current={token === page ? "page" : undefined}
               onClick={() => {
-                if (token !== page) onChange(token)
+                if (token !== page) onChange(token);
               }}
             >
               {token}
             </button>
           ) : (
-            <span key={`${token}-${index}`} className={styles.ellipsis} aria-hidden="true">
+            <span
+              key={`${token}-${index}`}
+              className={styles.ellipsis}
+              aria-hidden="true"
+            >
               …
             </span>
           ),
@@ -123,5 +127,5 @@ export function Pagination({
         ) : null}
       </div>
     </nav>
-  )
+  );
 }

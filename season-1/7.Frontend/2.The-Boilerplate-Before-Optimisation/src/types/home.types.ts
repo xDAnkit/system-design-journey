@@ -1,15 +1,15 @@
-export type HeroArtVariant = 'electronics' | 'fashion' | 'home' | 'beauty'
+export type HeroArtVariant = "electronics" | "fashion" | "home" | "beauty";
 
 export interface HeroSlide {
-  id: string
-  eyebrow: string
-  title: string
-  body: string
-  primaryLabel: string
-  primaryHref: string
-  secondaryLabel: string
-  secondaryHref: string
-  badge: string
-  art: HeroArtVariant
-  artLabel: string
+  id: string;
+  eyebrow: string;
+  title: string;
+  body: string;
+  primaryLabel: string;
+  primaryHref: string;
+  secondaryLabel: string;
+  secondaryHref: string;
+  badge: string;
+  art: HeroArtVariant;
+  artLabel: string;
 }

@@ -1,1 +1,1 @@
-export { accountLabel, roleHomePath } from './Route.Utils'
+export { accountLabel, roleHomePath } from "./Route.Utils";

@@ -1,1 +1,1 @@
-export type { LocationOption } from '@/types'
+export type { LocationOption } from "@/types";

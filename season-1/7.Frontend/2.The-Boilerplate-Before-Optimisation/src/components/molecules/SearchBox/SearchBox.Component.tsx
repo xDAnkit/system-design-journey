@@ -6,18 +6,18 @@
  * field keeps its own input styles until an atom level input exists.
  */
 
-import { useRef } from 'react'
-import { Button } from '@/components/atoms'
-import { cx } from '@/utils/ClassNames'
-import type { SearchBoxProps } from './SearchBox.Types'
-import styles from './SearchBox.Styles.module.css'
+import { useRef } from "react";
+import { Button } from "@/components/atoms";
+import { cx } from "@/utils/ClassNames";
+import type { SearchBoxProps } from "./SearchBox.Types";
+import styles from "./SearchBox.Styles.module.css";
 
 export function SearchBox({
   value,
   label,
   placeholder,
   submitLabel,
-  clearLabel = 'Clear search',
+  clearLabel = "Clear search",
   onChange,
   onSubmit,
   onClear,
@@ -25,12 +25,12 @@ export function SearchBox({
   onKeyDown,
   className,
 }: SearchBoxProps) {
-  const inputRef = useRef<HTMLInputElement | null>(null)
+  const inputRef = useRef<HTMLInputElement | null>(null);
 
   function handleClear() {
-    if (onClear) onClear()
-    else onChange('')
-    inputRef.current?.focus()
+    if (onClear) onClear();
+    else onChange("");
+    inputRef.current?.focus();
   }
 
   return (
@@ -39,9 +39,9 @@ export function SearchBox({
       aria-label={label}
       className={cx(styles.root, className)}
       onSubmit={(event) => {
-        event.preventDefault()
-        inputRef.current?.blur()
-        onSubmit(value)
+        event.preventDefault();
+        inputRef.current?.blur();
+        onSubmit(value);
       }}
     >
       <div className={styles.field}>
@@ -84,5 +84,5 @@ export function SearchBox({
         {submitLabel}
       </Button>
     </form>
-  )
+  );
 }

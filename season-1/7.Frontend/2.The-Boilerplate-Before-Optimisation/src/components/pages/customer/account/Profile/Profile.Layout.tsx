@@ -4,17 +4,17 @@
  * Used by: App
  */
 
-import { useState } from 'react'
-import { Avatar, Badge, Button, Heading, Text } from '@/components/atoms'
-import { Alert, FormField, Input } from '@/components/molecules'
-import { AddressForm, Dialog, Footer, Header } from '@/components/organisms'
-import { ConfirmDialog, MainLayout } from '@/components/templates'
-import { useAuth, useCart, useToast } from '@/context'
-import { accountLabel, roleHomePath } from '@/utils'
-import type { BadgeTone } from '@/components/atoms'
-import type { AddressField, AddressFormValues } from '@/components/organisms'
-import type { AddressSummary, UserRole } from '@/types'
-import type { ProfileProps } from './Profile.Types'
+import { useState } from "react";
+import { Avatar, Badge, Button, Heading, Text } from "@/components/atoms";
+import { Alert, FormField, Input } from "@/components/molecules";
+import { AddressForm, Dialog, Footer, Header } from "@/components/organisms";
+import { ConfirmDialog, MainLayout } from "@/components/templates";
+import { useAuth, useCart, useToast } from "@/context";
+import { accountLabel, roleHomePath } from "@/utils";
+import type { BadgeTone } from "@/components/atoms";
+import type { AddressField, AddressFormValues } from "@/components/organisms";
+import type { AddressSummary, UserRole } from "@/types";
+import type { ProfileProps } from "./Profile.Types";
 import {
   createAddress,
   deleteAddress,
@@ -22,108 +22,116 @@ import {
   loadProfileChrome,
   validateAddress,
   validateProfile,
-} from './Profile.Services'
-import styles from './Profile.Styles.module.css'
+} from "./Profile.Services";
+import styles from "./Profile.Styles.module.css";
 
 const ROLE_LABEL: Record<UserRole, string> = {
-  customer: 'Customer',
-  admin: 'Admin',
-  seller: 'Seller',
-}
+  customer: "Customer",
+  admin: "Admin",
+  seller: "Seller",
+};
 
 const ROLE_TONE: Record<UserRole, BadgeTone> = {
-  customer: 'brand',
-  admin: 'success',
-  seller: 'warning',
-}
+  customer: "brand",
+  admin: "success",
+  seller: "warning",
+};
 
 const NEW_ADDRESS: AddressFormValues = {
-  label: '',
-  line1: '',
-  city: '',
-  state: '',
-  pincode: '',
-  phone: '',
-}
+  label: "",
+  line1: "",
+  city: "",
+  state: "",
+  pincode: "",
+  phone: "",
+};
 
 export function Profile({ onNavigate }: ProfileProps) {
-  const { user, updateProfile, signOut } = useAuth()
-  const { itemCount } = useCart()
-  const { show } = useToast()
-  const [query, setQuery] = useState('')
-  const { brand, tagline, legal, columns } = loadProfileChrome()
-  const [name, setName] = useState(user?.name ?? '')
-  const [phone, setPhone] = useState(user?.phone ?? '')
-  const [profileError, setProfileError] = useState<string | undefined>(undefined)
+  const { user, updateProfile, signOut } = useAuth();
+  const { itemCount } = useCart();
+  const { show } = useToast();
+  const [query, setQuery] = useState("");
+  const { brand, tagline, legal, columns } = loadProfileChrome();
+  const [name, setName] = useState(user?.name ?? "");
+  const [phone, setPhone] = useState(user?.phone ?? "");
+  const [profileError, setProfileError] = useState<string | undefined>(
+    undefined,
+  );
   const [addresses, setAddresses] = useState<AddressSummary[]>(() =>
     user ? loadAddresses(user.id) : [],
-  )
-  const [dialogOpen, setDialogOpen] = useState(false)
-  const [formValues, setFormValues] = useState<AddressFormValues>(NEW_ADDRESS)
-  const [formError, setFormError] = useState<string | undefined>(undefined)
-  const [removeId, setRemoveId] = useState<string | null>(null)
+  );
+  const [dialogOpen, setDialogOpen] = useState(false);
+  const [formValues, setFormValues] = useState<AddressFormValues>(NEW_ADDRESS);
+  const [formError, setFormError] = useState<string | undefined>(undefined);
+  const [removeId, setRemoveId] = useState<string | null>(null);
 
-  if (!user) return null
+  if (!user) return null;
 
-  const userId = user.id
+  const userId = user.id;
 
   function handleSearchSubmit(value: string) {
-    const needle = value.trim()
-    onNavigate(needle ? `/catalog?q=${encodeURIComponent(needle)}` : '/catalog')
+    const needle = value.trim();
+    onNavigate(
+      needle ? `/catalog?q=${encodeURIComponent(needle)}` : "/catalog",
+    );
   }
 
   function handleSaveProfile() {
-    const problem = validateProfile(name, phone)
+    const problem = validateProfile(name, phone);
     if (problem) {
-      setProfileError(problem)
-      return
+      setProfileError(problem);
+      return;
     }
 
     try {
-      updateProfile({ name, phone })
-      setProfileError(undefined)
-      show('Profile updated.', 'success')
+      updateProfile({ name, phone });
+      setProfileError(undefined);
+      show("Profile updated.", "success");
     } catch (caught) {
-      setProfileError(caught instanceof Error ? caught.message : 'Unable to update the profile.')
+      setProfileError(
+        caught instanceof Error
+          ? caught.message
+          : "Unable to update the profile.",
+      );
     }
   }
 
   function openAddAddress() {
-    setFormValues(NEW_ADDRESS)
-    setFormError(undefined)
-    setDialogOpen(true)
+    setFormValues(NEW_ADDRESS);
+    setFormError(undefined);
+    setDialogOpen(true);
   }
 
   function handleAddressChange(field: AddressField, value: string) {
-    setFormValues((current) => ({ ...current, [field]: value }))
+    setFormValues((current) => ({ ...current, [field]: value }));
   }
 
   function handleSaveAddress() {
-    const problem = validateAddress(formValues)
+    const problem = validateAddress(formValues);
     if (problem) {
-      setFormError(problem)
-      return
+      setFormError(problem);
+      return;
     }
 
-    const saved = createAddress(userId, formValues)
-    setAddresses((current) => [...current, saved])
-    setDialogOpen(false)
-    setFormError(undefined)
-    show('Address saved.', 'success')
+    const saved = createAddress(userId, formValues);
+    setAddresses((current) => [...current, saved]);
+    setDialogOpen(false);
+    setFormError(undefined);
+    show("Address saved.", "success");
   }
 
   function handleRemoveAddress() {
-    if (!removeId) return
-    const next = deleteAddress(userId, removeId)
-    setAddresses(next)
-    setRemoveId(null)
-    show('Address removed.', 'info')
+    if (!removeId) return;
+    const next = deleteAddress(userId, removeId);
+    setAddresses(next);
+    setRemoveId(null);
+    show("Address removed.", "info");
   }
 
   function handleSignOut() {
-    signOut()
-    show('Signed out.', 'info')
-    onNavigate('/')
+    signOut();
+    show("Signed out.", "info");
+    onNavigate("/");
   }
 
   return (
@@ -142,13 +150,18 @@ export function Profile({ onNavigate }: ProfileProps) {
           searchSubmitLabel="Search"
           onSearch={setQuery}
           onSearchSubmit={handleSearchSubmit}
-          onOpenCart={() => onNavigate('/cart')}
+          onOpenCart={() => onNavigate("/cart")}
           onOpenAccount={() => onNavigate(roleHomePath(user.role))}
           onSignOut={handleSignOut}
         />
       }
       footer={
-        <Footer brand={brand} tagline={tagline} columns={columns} legal={legal} />
+        <Footer
+          brand={brand}
+          tagline={tagline}
+          columns={columns}
+          legal={legal}
+        />
       }
     >
       <div className={styles.root}>
@@ -180,10 +193,18 @@ export function Profile({ onNavigate }: ProfileProps) {
             ) : null}
           </div>
           <div className={styles.identityActions}>
-            <Button variant="secondary" size="sm" onClick={() => onNavigate('/dashboard')}>
+            <Button
+              variant="secondary"
+              size="sm"
+              onClick={() => onNavigate("/dashboard")}
+            >
               Dashboard
             </Button>
-            <Button variant="secondary" size="sm" onClick={() => onNavigate('/orders')}>
+            <Button
+              variant="secondary"
+              size="sm"
+              onClick={() => onNavigate("/orders")}
+            >
               Orders
             </Button>
           </div>
@@ -199,14 +220,16 @@ export function Profile({ onNavigate }: ProfileProps) {
                 Signed in as {user.email}
               </Text>
 
-              {profileError ? <Alert tone="danger" title={profileError} /> : null}
+              {profileError ? (
+                <Alert tone="danger" title={profileError} />
+              ) : null}
 
               <form
                 className={styles.form}
                 aria-label="Profile details"
                 onSubmit={(event) => {
-                  event.preventDefault()
-                  handleSaveProfile()
+                  event.preventDefault();
+                  handleSaveProfile();
                 }}
               >
                 <FormField id="profile-name" label="Full name" required>
@@ -220,7 +243,11 @@ export function Profile({ onNavigate }: ProfileProps) {
                   />
                 </FormField>
 
-                <FormField id="profile-phone" label="Phone" hint="Used for delivery updates.">
+                <FormField
+                  id="profile-phone"
+                  label="Phone"
+                  hint="Used for delivery updates."
+                >
                   <Input
                     id="profile-phone"
                     type="tel"
@@ -242,8 +269,8 @@ export function Profile({ onNavigate }: ProfileProps) {
                 Session
               </Heading>
               <Text size="sm" tone="muted">
-                You are signed in on this device as {user.email}. Signing out clears the session
-                and returns you to the store.
+                You are signed in on this device as {user.email}. Signing out
+                clears the session and returns you to the store.
               </Text>
               <div className={styles.actions}>
                 <Button type="button" variant="danger" onClick={handleSignOut}>
@@ -276,13 +303,18 @@ export function Profile({ onNavigate }: ProfileProps) {
                         {address.label}
                       </Text>
                       <Text size="sm" tone="muted">
-                        {address.line1}, {address.city}, {address.state} {address.pincode}
+                        {address.line1}, {address.city}, {address.state}{" "}
+                        {address.pincode}
                       </Text>
                       <Text size="sm" tone="muted">
                         {address.phone}
                       </Text>
                     </div>
-                    <Button variant="ghost" size="sm" onClick={() => setRemoveId(address.id)}>
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      onClick={() => setRemoveId(address.id)}
+                    >
                       Remove
                     </Button>
                   </li>
@@ -323,5 +355,5 @@ export function Profile({ onNavigate }: ProfileProps) {
         />
       </div>
     </MainLayout>
-  )
+  );
 }

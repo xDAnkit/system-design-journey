@@ -5,13 +5,13 @@
  * TODO: infinite scroll hook
  */
 
-import { Skeleton, Text } from '@/components/atoms'
-import { cx } from '@/utils/ClassNames'
-import { ProductCard } from '../ProductCard/ProductCard.Component'
-import type { ProductGridProps } from './ProductGrid.Types'
-import styles from './ProductGrid.Styles.module.css'
+import { Skeleton, Text } from "@/components/atoms";
+import { cx } from "@/utils/ClassNames";
+import { ProductCard } from "../ProductCard/ProductCard.Component";
+import type { ProductGridProps } from "./ProductGrid.Types";
+import styles from "./ProductGrid.Styles.module.css";
 
-const SKELETON_COUNT = 8
+const SKELETON_COUNT = 8;
 
 export function ProductGrid({
   products,
@@ -23,21 +23,21 @@ export function ProductGrid({
   quantities,
   decreaseLabel,
   increaseLabel,
-  variant = 'standard',
+  variant = "standard",
   showRank = false,
   viewLabel,
   loading = false,
-  loadingLabel = 'Loading products',
+  loadingLabel = "Loading products",
   onOpen,
   onAdd,
   onQuantityChange,
 }: ProductGridProps) {
   const gridClass = cx(
     styles.root,
-    variant === 'horizontal' && styles.horizontal,
-    variant === 'compact' && styles.compact,
-    variant === 'overlay' && styles.overlay,
-  )
+    variant === "horizontal" && styles.horizontal,
+    variant === "compact" && styles.compact,
+    variant === "overlay" && styles.overlay,
+  );
 
   if (loading) {
     return (
@@ -57,7 +57,7 @@ export function ProductGrid({
           </li>
         ))}
       </ul>
-    )
+    );
   }
 
   if (products.length === 0) {
@@ -65,13 +65,13 @@ export function ProductGrid({
       <p className={styles.empty} role="status">
         <Text tone="muted">{emptyLabel}</Text>
       </p>
-    )
+    );
   }
 
   return (
     <ul className={gridClass} aria-label={label}>
       {products.map((product, index) => {
-        const cartItem = quantities[product.id]
+        const cartItem = quantities[product.id];
 
         return (
           <li key={product.id} className={styles.item}>
@@ -92,8 +92,8 @@ export function ProductGrid({
               onQuantityChange={onQuantityChange}
             />
           </li>
-        )
+        );
       })}
     </ul>
-  )
+  );
 }

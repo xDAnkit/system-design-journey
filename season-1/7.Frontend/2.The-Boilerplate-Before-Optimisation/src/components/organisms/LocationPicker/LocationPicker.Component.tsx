@@ -5,18 +5,18 @@
  * TODO: replace mock detection with the browser geolocation API
  */
 
-import { useEffect, useState } from 'react'
-import { createPortal } from 'react-dom'
-import { Heading, Text } from '@/components/atoms'
-import { cx } from '@/utils/ClassNames'
-import type { LocationPickerProps } from './LocationPicker.Types'
-import styles from './LocationPicker.Styles.module.css'
+import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
+import { Heading, Text } from "@/components/atoms";
+import { cx } from "@/utils/ClassNames";
+import type { LocationPickerProps } from "./LocationPicker.Types";
+import styles from "./LocationPicker.Styles.module.css";
 
-const ALL_CITIES = 'All'
+const ALL_CITIES = "All";
 
 export function LocationPicker(props: LocationPickerProps) {
-  if (!props.open) return null
-  return <LocationPickerDialog {...props} />
+  if (!props.open) return null;
+  return <LocationPickerDialog {...props} />;
 }
 
 function LocationPickerDialog({
@@ -26,52 +26,60 @@ function LocationPickerDialog({
   onDetect,
   onClose,
 }: LocationPickerProps) {
-  const [query, setQuery] = useState('')
-  const [cityFilter, setCityFilter] = useState(ALL_CITIES)
-  const [detecting, setDetecting] = useState(false)
+  const [query, setQuery] = useState("");
+  const [cityFilter, setCityFilter] = useState(ALL_CITIES);
+  const [detecting, setDetecting] = useState(false);
   const [autoFocusSearch] = useState(
-    () => typeof window !== 'undefined' && window.matchMedia('(hover: hover) and (pointer: fine)').matches,
-  )
+    () =>
+      typeof window !== "undefined" &&
+      window.matchMedia("(hover: hover) and (pointer: fine)").matches,
+  );
 
   useEffect(() => {
     function handleKeyDown(event: KeyboardEvent) {
-      if (event.key === 'Escape') onClose()
+      if (event.key === "Escape") onClose();
     }
 
-    const previousOverflow = document.body.style.overflow
-    document.body.style.overflow = 'hidden'
-    document.addEventListener('keydown', handleKeyDown)
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.addEventListener("keydown", handleKeyDown);
     return () => {
-      document.body.style.overflow = previousOverflow
-      document.removeEventListener('keydown', handleKeyDown)
-    }
-  }, [onClose])
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [onClose]);
 
-  const cities = [ALL_CITIES, ...Array.from(new Set(locations.map((location) => location.city)))]
-  const needle = query.trim().toLowerCase()
-  const selectedLocation = locations.find((location) => location.id === selectedId)
+  const cities = [
+    ALL_CITIES,
+    ...Array.from(new Set(locations.map((location) => location.city))),
+  ];
+  const needle = query.trim().toLowerCase();
+  const selectedLocation = locations.find(
+    (location) => location.id === selectedId,
+  );
 
   const visibleLocations = locations.filter((location) => {
-    const inCity = cityFilter === ALL_CITIES || location.city === cityFilter
-    if (!inCity) return false
-    if (!needle) return true
-    const haystack = `${location.area} ${location.city} ${location.state} ${location.pincode}`.toLowerCase()
-    return haystack.includes(needle)
-  })
+    const inCity = cityFilter === ALL_CITIES || location.city === cityFilter;
+    if (!inCity) return false;
+    if (!needle) return true;
+    const haystack =
+      `${location.area} ${location.city} ${location.state} ${location.pincode}`.toLowerCase();
+    return haystack.includes(needle);
+  });
 
   async function handleDetect() {
-    if (detecting) return
-    setDetecting(true)
-    const detected = await onDetect()
-    setDetecting(false)
-    if (detected) onClose()
+    if (detecting) return;
+    setDetecting(true);
+    const detected = await onDetect();
+    setDetecting(false);
+    if (detected) onClose();
   }
 
   function handlePick(locationId: string) {
-    const match = locations.find((location) => location.id === locationId)
-    if (!match) return
-    onSelect(match)
-    onClose()
+    const match = locations.find((location) => location.id === locationId);
+    if (!match) return;
+    onSelect(match);
+    onClose();
   }
 
   return createPortal(
@@ -92,7 +100,8 @@ function LocationPickerDialog({
               Where should we deliver?
             </Heading>
             <Text size="sm" tone="muted" className={styles.subtitle}>
-              Pick an area near you. We deliver in 10 minutes from the closest dark store.
+              Pick an area near you. We deliver in 10 minutes from the closest
+              dark store.
             </Text>
           </div>
           <button
@@ -126,16 +135,18 @@ function LocationPickerDialog({
           </span>
           <span className={styles.detectText}>
             <span className={styles.detectTitle}>
-              {detecting ? 'Detecting your location...' : 'Use my current location'}
+              {detecting
+                ? "Detecting your location..."
+                : "Use my current location"}
             </span>
             <span className={styles.detectMeta}>
               {detecting
-                ? 'Finding the nearest Jaldi store'
-                : 'Use GPS for a faster, more accurate delivery estimate'}
+                ? "Finding the nearest Jaldi store"
+                : "Use GPS for a faster, more accurate delivery estimate"}
             </span>
           </span>
           <span className={styles.detectArrow} aria-hidden="true">
-            {detecting ? '…' : '→'}
+            {detecting ? "…" : "→"}
           </span>
         </button>
 
@@ -166,19 +177,26 @@ function LocationPickerDialog({
               type="button"
               className={styles.clear}
               aria-label="Clear location search"
-              onClick={() => setQuery('')}
+              onClick={() => setQuery("")}
             >
               ✕
             </button>
           ) : null}
         </div>
 
-        <div className={styles.cities} role="group" aria-label="Filter locations by city">
+        <div
+          className={styles.cities}
+          role="group"
+          aria-label="Filter locations by city"
+        >
           {cities.map((city) => (
             <button
               key={city}
               type="button"
-              className={cx(styles.cityChip, cityFilter === city && styles.cityChipActive)}
+              className={cx(
+                styles.cityChip,
+                cityFilter === city && styles.cityChipActive,
+              )}
               onClick={() => setCityFilter(city)}
             >
               {city}
@@ -188,7 +206,8 @@ function LocationPickerDialog({
 
         <div className={styles.resultHead}>
           <span>
-            {visibleLocations.length} {visibleLocations.length === 1 ? 'area' : 'areas'} available
+            {visibleLocations.length}{" "}
+            {visibleLocations.length === 1 ? "area" : "areas"} available
           </span>
           {selectedLocation ? (
             <span className={styles.current}>
@@ -200,7 +219,7 @@ function LocationPickerDialog({
         {visibleLocations.length > 0 ? (
           <ul className={styles.list}>
             {visibleLocations.map((location) => {
-              const selected = location.id === selectedId
+              const selected = location.id === selectedId;
               return (
                 <li key={location.id}>
                   <button
@@ -225,7 +244,9 @@ function LocationPickerDialog({
                     <span className={styles.itemBody}>
                       <span className={styles.itemTop}>
                         <span className={styles.itemArea}>{location.area}</span>
-                        <span className={styles.itemTime}>{location.deliveryMinutes} min</span>
+                        <span className={styles.itemTime}>
+                          {location.deliveryMinutes} min
+                        </span>
                       </span>
                       <span className={styles.itemMeta}>
                         {location.city}, {location.state} · {location.pincode}
@@ -239,7 +260,7 @@ function LocationPickerDialog({
                     ) : null}
                   </button>
                 </li>
-              )
+              );
             })}
           </ul>
         ) : (
@@ -254,8 +275,8 @@ function LocationPickerDialog({
               type="button"
               className={styles.emptyAction}
               onClick={() => {
-                setQuery('')
-                setCityFilter(ALL_CITIES)
+                setQuery("");
+                setCityFilter(ALL_CITIES);
               }}
             >
               Show all locations
@@ -265,5 +286,5 @@ function LocationPickerDialog({
       </section>
     </div>,
     document.body,
-  )
+  );
 }

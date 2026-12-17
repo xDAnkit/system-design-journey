@@ -4,67 +4,71 @@
  * Used by: App
  */
 
-import { useState } from 'react'
-import { Button, Heading, Link, Text } from '@/components/atoms'
-import { Alert, FormField, Input } from '@/components/molecules'
-import { AuthLayout } from '@/components/templates'
-import { useAuth } from '@/context'
-import type { OtpFlow } from '@/services/auth'
-import type { VerifyOtpProps } from './VerifyOtp.Types'
+import { useState } from "react";
+import { Button, Heading, Link, Text } from "@/components/atoms";
+import { Alert, FormField, Input } from "@/components/molecules";
+import { AuthLayout } from "@/components/templates";
+import { useAuth } from "@/context";
+import type { OtpFlow } from "@/services/auth";
+import type { VerifyOtpProps } from "./VerifyOtp.Types";
 import {
   currentDemoCode,
   loadVerifyOtp,
   resendDemoCode,
   submitOtp,
-} from './VerifyOtp.Services'
-import styles from './VerifyOtp.Styles.module.css'
+} from "./VerifyOtp.Services";
+import styles from "./VerifyOtp.Styles.module.css";
 
 export function VerifyOtp({ onNavigate, search }: VerifyOtpProps) {
-  const { refreshSession } = useAuth()
-  const { brand, flow, email } = loadVerifyOtp(search)
-  const valid = Boolean(flow && email)
-  const [code, setCode] = useState('')
+  const { refreshSession } = useAuth();
+  const { brand, flow, email } = loadVerifyOtp(search);
+  const valid = Boolean(flow && email);
+  const [code, setCode] = useState("");
   const [demoCode, setDemoCode] = useState<string | null>(() =>
     flow && email ? currentDemoCode(flow, email) : null,
-  )
-  const [error, setError] = useState<string | undefined>(undefined)
-  const [notice, setNotice] = useState<string | undefined>(undefined)
-  const [loading, setLoading] = useState(false)
+  );
+  const [error, setError] = useState<string | undefined>(undefined);
+  const [notice, setNotice] = useState<string | undefined>(undefined);
+  const [loading, setLoading] = useState(false);
 
   async function handleSubmit() {
-    if (!flow || !email) return
+    if (!flow || !email) return;
     if (code.trim().length !== 6) {
-      setError('Enter the 6 digit code.')
-      return
+      setError("Enter the 6 digit code.");
+      return;
     }
 
-    setError(undefined)
-    setNotice(undefined)
-    setLoading(true)
+    setError(undefined);
+    setNotice(undefined);
+    setLoading(true);
     try {
-      const next = await submitOtp(flow as OtpFlow, email, code)
-      if (flow === 'signup') refreshSession()
-      onNavigate(next)
+      const next = await submitOtp(flow as OtpFlow, email, code);
+      if (flow === "signup") refreshSession();
+      onNavigate(next);
     } catch (caught) {
-      setError(caught instanceof Error ? caught.message : 'Unable to verify the code.')
-      setLoading(false)
+      setError(
+        caught instanceof Error ? caught.message : "Unable to verify the code.",
+      );
+      setLoading(false);
     }
   }
 
   function handleResend() {
-    if (!flow || !email) return
+    if (!flow || !email) return;
     try {
-      const next = resendDemoCode(flow, email)
-      setDemoCode(next)
-      setError(undefined)
-      setNotice('A new demo code is ready below.')
+      const next = resendDemoCode(flow, email);
+      setDemoCode(next);
+      setError(undefined);
+      setNotice("A new demo code is ready below.");
     } catch (caught) {
-      setError(caught instanceof Error ? caught.message : 'Unable to resend the code.')
+      setError(
+        caught instanceof Error ? caught.message : "Unable to resend the code.",
+      );
     }
   }
 
   const tagline =
-    flow === 'reset' ? 'Verify your reset code' : 'Confirm the email address'
+    flow === "reset" ? "Verify your reset code" : "Confirm the email address";
 
   return (
     <AuthLayout
@@ -85,8 +89,11 @@ export function VerifyOtp({ onNavigate, search }: VerifyOtpProps) {
               Start signup or password reset again to get a fresh code.
             </Alert>
             <div className={styles.actions}>
-              <Button onClick={() => onNavigate('/signup')}>Sign up</Button>
-              <Button variant="secondary" onClick={() => onNavigate('/forgot-password')}>
+              <Button onClick={() => onNavigate("/signup")}>Sign up</Button>
+              <Button
+                variant="secondary"
+                onClick={() => onNavigate("/forgot-password")}
+              >
                 Reset password
               </Button>
             </div>
@@ -96,8 +103,8 @@ export function VerifyOtp({ onNavigate, search }: VerifyOtpProps) {
             className={styles.form}
             aria-label="Verify one time code"
             onSubmit={(event) => {
-              event.preventDefault()
-              handleSubmit()
+              event.preventDefault();
+              handleSubmit();
             }}
           >
             <Heading level={1} size="lg">
@@ -124,19 +131,26 @@ export function VerifyOtp({ onNavigate, search }: VerifyOtpProps) {
                 placeholder="123456"
                 autoComplete="one-time-code"
                 required
-                onChange={(value) => setCode(value.replace(/\D/g, '').slice(0, 6))}
+                onChange={(value) =>
+                  setCode(value.replace(/\D/g, "").slice(0, 6))
+                }
               />
             </FormField>
 
             <Button type="submit" fullWidth loading={loading}>
               Verify code
             </Button>
-            <Button type="button" variant="ghost" size="sm" onClick={handleResend}>
+            <Button
+              type="button"
+              variant="ghost"
+              size="sm"
+              onClick={handleResend}
+            >
               Resend code
             </Button>
           </form>
         )}
       </div>
     </AuthLayout>
-  )
+  );
 }

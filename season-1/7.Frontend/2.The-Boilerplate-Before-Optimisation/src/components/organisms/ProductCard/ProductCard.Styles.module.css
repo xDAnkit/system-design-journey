@@ -181,9 +181,14 @@
   width: 100%;
   margin-top: auto;
   padding: var(--space-1);
-  border: 1px solid color-mix(in srgb, var(--color-brand) 38%, var(--color-border));
+  border: 1px solid
+    color-mix(in srgb, var(--color-brand) 38%, var(--color-border));
   border-radius: var(--radius-md);
-  background: color-mix(in srgb, var(--color-brand) 8%, var(--color-background));
+  background: color-mix(
+    in srgb,
+    var(--color-brand) 8%,
+    var(--color-background)
+  );
 }
 
 .stepper output {
@@ -209,7 +214,11 @@
 }
 
 .horizontalTop {
-  border-color: color-mix(in srgb, var(--color-warning) 38%, var(--color-border));
+  border-color: color-mix(
+    in srgb,
+    var(--color-warning) 38%,
+    var(--color-border)
+  );
   background: linear-gradient(
     135deg,
     color-mix(in srgb, var(--color-warning) 9%, var(--color-background)),

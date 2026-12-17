@@ -1,6 +1,6 @@
-export { AddressForm } from './AddressForm.Component'
+export { AddressForm } from "./AddressForm.Component";
 export type {
   AddressField,
   AddressFormProps,
   AddressFormValues,
-} from './AddressForm.Types'
+} from "./AddressForm.Types";

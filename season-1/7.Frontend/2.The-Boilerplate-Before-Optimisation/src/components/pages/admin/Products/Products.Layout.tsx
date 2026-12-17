@@ -4,55 +4,58 @@
  * Used by: App
  */
 
-import { useMemo, useState } from 'react'
-import { Badge, Button, Text } from '@/components/atoms'
-import { FormField, Input, Select } from '@/components/molecules'
-import { DataTable, Sidebar } from '@/components/organisms'
-import { AdminLayout } from '@/components/templates'
-import { useAuth, useToast } from '@/context'
-import { formatCurrency } from '@/utils'
-import type { ProductCategory } from '@/types'
-import type { ProductsProps } from './Products.Types'
+import { useMemo, useState } from "react";
+import { Badge, Button, Text } from "@/components/atoms";
+import { FormField, Input, Select } from "@/components/molecules";
+import { DataTable, Sidebar } from "@/components/organisms";
+import { AdminLayout } from "@/components/templates";
+import { useAuth, useToast } from "@/context";
+import { formatCurrency } from "@/utils";
+import type { ProductCategory } from "@/types";
+import type { ProductsProps } from "./Products.Types";
 import {
   CATEGORY_LABEL,
   CATEGORY_OPTIONS,
   filterProducts,
   loadAdminProducts,
-} from './Products.Services'
-import styles from './Products.Styles.module.css'
+} from "./Products.Services";
+import styles from "./Products.Styles.module.css";
 
-const PAGE_SIZE = 5
+const PAGE_SIZE = 5;
 
 const NAV_LINKS = [
-  { label: 'Dashboard', href: '/admin' },
-  { label: 'Products', href: '/admin/products', active: true },
-  { label: 'Orders', href: '/admin/orders' },
-  { label: 'Customers', href: '/admin/customers' },
-]
+  { label: "Dashboard", href: "/admin" },
+  { label: "Products", href: "/admin/products", active: true },
+  { label: "Orders", href: "/admin/orders" },
+  { label: "Customers", href: "/admin/customers" },
+];
 
 const COLUMNS = [
-  { key: 'product', label: 'Product' },
-  { key: 'brand', label: 'Brand' },
-  { key: 'category', label: 'Category' },
-  { key: 'price', label: 'Price', align: 'right' as const },
-  { key: 'stock', label: 'Stock' },
-]
+  { key: "product", label: "Product" },
+  { key: "brand", label: "Brand" },
+  { key: "category", label: "Category" },
+  { key: "price", label: "Price", align: "right" as const },
+  { key: "stock", label: "Stock" },
+];
 
 export function Products({ onNavigate }: ProductsProps) {
-  const { signOut } = useAuth()
-  const { show } = useToast()
-  const [query, setQuery] = useState('')
-  const [category, setCategory] = useState<ProductCategory | 'all'>('all')
-  const [page, setPage] = useState(1)
-  const { items, totalCount } = loadAdminProducts()
+  const { signOut } = useAuth();
+  const { show } = useToast();
+  const [query, setQuery] = useState("");
+  const [category, setCategory] = useState<ProductCategory | "all">("all");
+  const [page, setPage] = useState(1);
+  const { items, totalCount } = loadAdminProducts();
 
   const filtered = useMemo(
     () => filterProducts(items, query, category),
     [items, query, category],
-  )
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE))
-  const safePage = Math.min(page, totalPages)
-  const visible = filtered.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE)
+  );
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const safePage = Math.min(page, totalPages);
+  const visible = filtered.slice(
+    (safePage - 1) * PAGE_SIZE,
+    safePage * PAGE_SIZE,
+  );
 
   const rows = visible.map((product) => ({
     id: product.id,
@@ -75,27 +78,27 @@ export function Products({ onNavigate }: ProductsProps) {
         </Text>
       ),
       stock: (
-        <Badge tone={product.inStock ? 'success' : 'danger'}>
-          {product.inStock ? 'In stock' : 'Sold out'}
+        <Badge tone={product.inStock ? "success" : "danger"}>
+          {product.inStock ? "In stock" : "Sold out"}
         </Badge>
       ),
     },
-  }))
+  }));
 
   function handleSearch(value: string) {
-    setQuery(value)
-    setPage(1)
+    setQuery(value);
+    setPage(1);
   }
 
   function handleCategory(value: string) {
-    setCategory(value as ProductCategory | 'all')
-    setPage(1)
+    setCategory(value as ProductCategory | "all");
+    setPage(1);
   }
 
   function handleSignOut() {
-    signOut()
-    show('Signed out.', 'info')
-    onNavigate('/')
+    signOut();
+    show("Signed out.", "info");
+    onNavigate("/");
   }
 
   return (
@@ -116,7 +119,7 @@ export function Products({ onNavigate }: ProductsProps) {
         />
       }
       actions={
-        <Button variant="secondary" size="sm" onClick={() => onNavigate('/')}>
+        <Button variant="secondary" size="sm" onClick={() => onNavigate("/")}>
           View store
         </Button>
       }
@@ -163,5 +166,5 @@ export function Products({ onNavigate }: ProductsProps) {
         />
       </div>
     </AdminLayout>
-  )
+  );
 }

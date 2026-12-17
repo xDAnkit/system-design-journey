@@ -4,44 +4,44 @@
  * Used by: VerifyOtp.Layout
  */
 
-import { brandName } from '@/mocks'
+import { brandName } from "@/mocks";
 import {
   getOtpCode,
   resendSignupOtp,
   startPasswordReset,
   verifyResetCode,
   verifySignup,
-} from '@/services/auth'
-import type { OtpFlow } from '@/services/auth'
-import type { VerifyOtpData } from './VerifyOtp.Types'
+} from "@/services/auth";
+import type { OtpFlow } from "@/services/auth";
+import type { VerifyOtpData } from "./VerifyOtp.Types";
 
 function wait(ms: number) {
   return new Promise<void>((resolve) => {
-    setTimeout(resolve, ms)
-  })
+    setTimeout(resolve, ms);
+  });
 }
 
 export function loadVerifyOtp(search?: string): VerifyOtpData {
-  const params = new URLSearchParams(search ?? '')
-  const flowParam = params.get('flow')
+  const params = new URLSearchParams(search ?? "");
+  const flowParam = params.get("flow");
   const flow: OtpFlow | null =
-    flowParam === 'signup' || flowParam === 'reset' ? flowParam : null
-  const email = params.get('email')
+    flowParam === "signup" || flowParam === "reset" ? flowParam : null;
+  const email = params.get("email");
 
   return {
     brand: brandName,
     flow,
-    email: email && email.includes('@') ? email : null,
-  }
+    email: email && email.includes("@") ? email : null,
+  };
 }
 
 export function currentDemoCode(flow: OtpFlow, email: string): string | null {
-  return getOtpCode(flow, email)
+  return getOtpCode(flow, email);
 }
 
 export function resendDemoCode(flow: OtpFlow, email: string): string {
-  if (flow === 'signup') return resendSignupOtp(email).code
-  return startPasswordReset(email).code
+  if (flow === "signup") return resendSignupOtp(email).code;
+  return startPasswordReset(email).code;
 }
 
 export async function submitOtp(
@@ -49,13 +49,13 @@ export async function submitOtp(
   email: string,
   code: string,
 ): Promise<string> {
-  await wait(300)
+  await wait(300);
 
-  if (flow === 'signup') {
-    verifySignup(email, code)
-    return '/dashboard'
+  if (flow === "signup") {
+    verifySignup(email, code);
+    return "/dashboard";
   }
 
-  verifyResetCode(email, code)
-  return `/reset-password?email=${encodeURIComponent(email)}&code=${encodeURIComponent(code.trim())}`
+  verifyResetCode(email, code);
+  return `/reset-password?email=${encodeURIComponent(email)}&code=${encodeURIComponent(code.trim())}`;
 }

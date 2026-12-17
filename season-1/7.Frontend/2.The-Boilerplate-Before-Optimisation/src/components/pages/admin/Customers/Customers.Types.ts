@@ -1,17 +1,17 @@
-import type { UserRole, UserSummary } from '@/types'
+import type { UserRole, UserSummary } from "@/types";
 
 export interface CustomersProps {
-  onNavigate: (href: string) => void
+  onNavigate: (href: string) => void;
 }
 
 export interface CustomerRow extends UserSummary {
-  orderCount: number
-  totalSpent: number
-  lastOrder?: string
+  orderCount: number;
+  totalSpent: number;
+  lastOrder?: string;
 }
 
 export interface AdminCustomersData {
-  customers: CustomerRow[]
+  customers: CustomerRow[];
 }
 
-export type CustomerRole = UserRole
+export type CustomerRole = UserRole;

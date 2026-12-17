@@ -5,11 +5,11 @@
  * TODO: highlight the matched part
  */
 
-import { Image, Text } from '@/components/atoms'
-import { PriceTag } from '@/components/molecules'
-import { cx } from '@/utils/ClassNames'
-import type { AutoCompleteProps } from './AutoComplete.Types'
-import styles from './AutoComplete.Styles.module.css'
+import { Image, Text } from "@/components/atoms";
+import { PriceTag } from "@/components/molecules";
+import { cx } from "@/utils/ClassNames";
+import type { AutoCompleteProps } from "./AutoComplete.Types";
+import styles from "./AutoComplete.Styles.module.css";
 
 export function AutoComplete({
   items,
@@ -46,7 +46,10 @@ export function AutoComplete({
                 type="button"
                 role="option"
                 aria-selected={index === activeIndex}
-                className={cx(styles.option, index === activeIndex && styles.active)}
+                className={cx(
+                  styles.option,
+                  index === activeIndex && styles.active,
+                )}
                 onMouseEnter={() => onHighlight?.(index)}
                 onClick={() => onPick(item)}
               >
@@ -87,5 +90,5 @@ export function AutoComplete({
         </button>
       ) : null}
     </div>
-  )
+  );
 }

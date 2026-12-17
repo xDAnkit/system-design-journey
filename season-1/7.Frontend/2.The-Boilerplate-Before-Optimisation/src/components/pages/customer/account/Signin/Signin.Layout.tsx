@@ -4,50 +4,54 @@
  * Used by: App
  */
 
-import { useEffect, useState } from 'react'
-import { Button, Link, Text } from '@/components/atoms'
-import { AuthForm } from '@/components/organisms'
-import { AuthLayout } from '@/components/templates'
-import { useAuth } from '@/context'
-import { roleHomePath } from '@/utils'
-import type { DemoAccount } from '@/services/auth'
-import type { SigninProps } from './Signin.Types'
-import { loadSignin, validateSignin } from './Signin.Services'
-import styles from './Signin.Styles.module.css'
+import { useEffect, useState } from "react";
+import { Button, Link, Text } from "@/components/atoms";
+import { AuthForm } from "@/components/organisms";
+import { AuthLayout } from "@/components/templates";
+import { useAuth } from "@/context";
+import { roleHomePath } from "@/utils";
+import type { DemoAccount } from "@/services/auth";
+import type { SigninProps } from "./Signin.Types";
+import { loadSignin, validateSignin } from "./Signin.Services";
+import styles from "./Signin.Styles.module.css";
 
 export function Signin({ onNavigate, redirectTo }: SigninProps) {
-  const { user, signIn } = useAuth()
-  const { brand, demoAccounts, demoPasswordHint } = loadSignin()
-  const [email, setEmail] = useState('')
-  const [password, setPassword] = useState('')
-  const [error, setError] = useState<string | undefined>(undefined)
-  const [loading, setLoading] = useState(false)
+  const { user, signIn } = useAuth();
+  const { brand, demoAccounts, demoPasswordHint } = loadSignin();
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [error, setError] = useState<string | undefined>(undefined);
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
-    if (!user) return
-    onNavigate(redirectTo || roleHomePath(user.role))
-  }, [onNavigate, redirectTo, user])
+    if (!user) return;
+    onNavigate(redirectTo || roleHomePath(user.role));
+  }, [onNavigate, redirectTo, user]);
 
   function fillDemo(account: DemoAccount) {
-    setEmail(account.email)
-    setPassword(account.password)
-    setError(undefined)
+    setEmail(account.email);
+    setPassword(account.password);
+    setError(undefined);
   }
 
   async function handleSubmit() {
-    const problem = validateSignin(email, password)
+    const problem = validateSignin(email, password);
     if (problem) {
-      setError(problem)
-      return
+      setError(problem);
+      return;
     }
 
-    setError(undefined)
-    setLoading(true)
+    setError(undefined);
+    setLoading(true);
     try {
-      await signIn(email.trim(), password)
+      await signIn(email.trim(), password);
     } catch (caught) {
-      setError(caught instanceof Error ? caught.message : 'Unable to sign in right now.')
-      setLoading(false)
+      setError(
+        caught instanceof Error
+          ? caught.message
+          : "Unable to sign in right now.",
+      );
+      setLoading(false);
     }
   }
 
@@ -85,7 +89,7 @@ export function Signin({ onNavigate, redirectTo }: SigninProps) {
           onChangeEmail={setEmail}
           onChangePassword={setPassword}
           onSubmit={handleSubmit}
-          onSwitch={() => onNavigate('/signup')}
+          onSwitch={() => onNavigate("/signup")}
         />
 
         <div className={styles.demo}>
@@ -113,12 +117,12 @@ export function Signin({ onNavigate, redirectTo }: SigninProps) {
           <button
             type="button"
             className={styles.linkButton}
-            onClick={() => onNavigate('/forgot-password')}
+            onClick={() => onNavigate("/forgot-password")}
           >
             Forgot password?
           </button>
         </div>
       </div>
     </AuthLayout>
-  )
+  );
 }

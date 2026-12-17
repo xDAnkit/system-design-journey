@@ -4,57 +4,63 @@
  * Used by: App
  */
 
-import { useMemo, useState } from 'react'
-import { Badge, Button, Text } from '@/components/atoms'
-import { FormField, Input } from '@/components/molecules'
-import { DataTable, Sidebar } from '@/components/organisms'
-import { AdminLayout } from '@/components/templates'
-import { useAuth, useToast } from '@/context'
-import { formatCurrency, formatDay } from '@/utils'
-import type { UserRole } from '@/types'
-import type { CustomersProps } from './Customers.Types'
+import { useMemo, useState } from "react";
+import { Badge, Button, Text } from "@/components/atoms";
+import { FormField, Input } from "@/components/molecules";
+import { DataTable, Sidebar } from "@/components/organisms";
+import { AdminLayout } from "@/components/templates";
+import { useAuth, useToast } from "@/context";
+import { formatCurrency, formatDay } from "@/utils";
+import type { UserRole } from "@/types";
+import type { CustomersProps } from "./Customers.Types";
 import {
   filterCustomers,
   loadAdminCustomers,
   ROLE_LABEL,
-} from './Customers.Services'
-import styles from './Customers.Styles.module.css'
+} from "./Customers.Services";
+import styles from "./Customers.Styles.module.css";
 
-const PAGE_SIZE = 5
+const PAGE_SIZE = 5;
 
 const NAV_LINKS = [
-  { label: 'Dashboard', href: '/admin' },
-  { label: 'Products', href: '/admin/products' },
-  { label: 'Orders', href: '/admin/orders' },
-  { label: 'Customers', href: '/admin/customers', active: true },
-]
+  { label: "Dashboard", href: "/admin" },
+  { label: "Products", href: "/admin/products" },
+  { label: "Orders", href: "/admin/orders" },
+  { label: "Customers", href: "/admin/customers", active: true },
+];
 
-const ROLE_TONE: Record<UserRole, 'neutral' | 'brand' | 'warning'> = {
-  customer: 'neutral',
-  admin: 'brand',
-  seller: 'warning',
-}
+const ROLE_TONE: Record<UserRole, "neutral" | "brand" | "warning"> = {
+  customer: "neutral",
+  admin: "brand",
+  seller: "warning",
+};
 
 const COLUMNS = [
-  { key: 'name', label: 'Name' },
-  { key: 'email', label: 'Email' },
-  { key: 'role', label: 'Role' },
-  { key: 'orders', label: 'Orders', align: 'right' as const },
-  { key: 'spent', label: 'Spent', align: 'right' as const },
-  { key: 'last', label: 'Last order', align: 'right' as const },
-]
+  { key: "name", label: "Name" },
+  { key: "email", label: "Email" },
+  { key: "role", label: "Role" },
+  { key: "orders", label: "Orders", align: "right" as const },
+  { key: "spent", label: "Spent", align: "right" as const },
+  { key: "last", label: "Last order", align: "right" as const },
+];
 
 export function Customers({ onNavigate }: CustomersProps) {
-  const { signOut } = useAuth()
-  const { show } = useToast()
-  const [query, setQuery] = useState('')
-  const [page, setPage] = useState(1)
-  const { customers } = loadAdminCustomers()
+  const { signOut } = useAuth();
+  const { show } = useToast();
+  const [query, setQuery] = useState("");
+  const [page, setPage] = useState(1);
+  const { customers } = loadAdminCustomers();
 
-  const filtered = useMemo(() => filterCustomers(customers, query), [customers, query])
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE))
-  const safePage = Math.min(page, totalPages)
-  const visible = filtered.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE)
+  const filtered = useMemo(
+    () => filterCustomers(customers, query),
+    [customers, query],
+  );
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const safePage = Math.min(page, totalPages);
+  const visible = filtered.slice(
+    (safePage - 1) * PAGE_SIZE,
+    safePage * PAGE_SIZE,
+  );
 
   const rows = visible.map((customer) => ({
     id: customer.id,
@@ -72,7 +78,11 @@ export function Customers({ onNavigate }: CustomersProps) {
         </div>
       ),
       email: <Text size="sm">{customer.email}</Text>,
-      role: <Badge tone={ROLE_TONE[customer.role]}>{ROLE_LABEL[customer.role]}</Badge>,
+      role: (
+        <Badge tone={ROLE_TONE[customer.role]}>
+          {ROLE_LABEL[customer.role]}
+        </Badge>
+      ),
       orders: <Text size="sm">{customer.orderCount}</Text>,
       spent: (
         <Text size="sm" weight="medium">
@@ -81,21 +91,21 @@ export function Customers({ onNavigate }: CustomersProps) {
       ),
       last: (
         <Text size="sm" tone="muted">
-          {customer.lastOrder ? formatDay(customer.lastOrder) : 'No orders yet'}
+          {customer.lastOrder ? formatDay(customer.lastOrder) : "No orders yet"}
         </Text>
       ),
     },
-  }))
+  }));
 
   function handleSearch(value: string) {
-    setQuery(value)
-    setPage(1)
+    setQuery(value);
+    setPage(1);
   }
 
   function handleSignOut() {
-    signOut()
-    show('Signed out.', 'info')
-    onNavigate('/')
+    signOut();
+    show("Signed out.", "info");
+    onNavigate("/");
   }
 
   return (
@@ -116,7 +126,7 @@ export function Customers({ onNavigate }: CustomersProps) {
         />
       }
       actions={
-        <Button variant="secondary" size="sm" onClick={() => onNavigate('/')}>
+        <Button variant="secondary" size="sm" onClick={() => onNavigate("/")}>
           View store
         </Button>
       }
@@ -153,5 +163,5 @@ export function Customers({ onNavigate }: CustomersProps) {
         />
       </div>
     </AdminLayout>
-  )
+  );
 }

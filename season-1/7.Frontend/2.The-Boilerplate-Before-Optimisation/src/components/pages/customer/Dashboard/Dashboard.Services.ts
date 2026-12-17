@@ -4,21 +4,23 @@
  * Used by: Dashboard.Layout
  */
 
-import { brandName, brandTagline, footerColumns, footerLegal } from '@/mocks'
-import { listOrdersForCustomer } from '@/services/order'
-import { formatCurrency } from '@/utils'
-import type { DashboardData } from './Dashboard.Types'
+import { brandName, brandTagline, footerColumns, footerLegal } from "@/mocks";
+import { listOrdersForCustomer } from "@/services/order";
+import { formatCurrency } from "@/utils";
+import type { DashboardData } from "./Dashboard.Types";
 
 export function loadCustomerDashboard(customerId: string): DashboardData {
-  const orders = listOrdersForCustomer(customerId)
+  const orders = listOrdersForCustomer(customerId);
   const active = orders.filter(
     (order) =>
-      order.status === 'placed' || order.status === 'packed' || order.status === 'shipped',
-  )
-  const delivered = orders.filter((order) => order.status === 'delivered')
+      order.status === "placed" ||
+      order.status === "packed" ||
+      order.status === "shipped",
+  );
+  const delivered = orders.filter((order) => order.status === "delivered");
   const spent = orders
-    .filter((order) => order.status !== 'cancelled')
-    .reduce((sum, order) => sum + order.total, 0)
+    .filter((order) => order.status !== "cancelled")
+    .reduce((sum, order) => sum + order.total, 0);
 
   return {
     brand: brandName,
@@ -27,35 +29,35 @@ export function loadCustomerDashboard(customerId: string): DashboardData {
     columns: footerColumns,
     stats: [
       {
-        id: 'orders',
-        label: 'Orders placed',
+        id: "orders",
+        label: "Orders placed",
         value: String(orders.length),
         delta: 0,
-        hint: 'lifetime',
+        hint: "lifetime",
       },
       {
-        id: 'transit',
-        label: 'In transit',
+        id: "transit",
+        label: "In transit",
         value: String(active.length),
         delta: 0,
-        hint: 'on the way',
+        hint: "on the way",
       },
       {
-        id: 'delivered',
-        label: 'Delivered',
+        id: "delivered",
+        label: "Delivered",
         value: String(delivered.length),
         delta: 0,
-        hint: 'completed',
+        hint: "completed",
       },
       {
-        id: 'spent',
-        label: 'Total spent',
+        id: "spent",
+        label: "Total spent",
         value: formatCurrency(spent),
         delta: 0,
-        hint: 'excluding cancelled',
+        hint: "excluding cancelled",
       },
     ],
     recentOrders: orders.slice(0, 3),
     totalOrders: orders.length,
-  }
+  };
 }

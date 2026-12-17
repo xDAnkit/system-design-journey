@@ -4,46 +4,54 @@
  * Used by: App
  */
 
-import { useState } from 'react'
-import { Button, Heading, Text } from '@/components/atoms'
-import { EmptyStateBlock, Footer, Header, KpiRow, OrderCard } from '@/components/organisms'
-import { MainLayout } from '@/components/templates'
-import { useAuth, useCart, useToast } from '@/context'
-import { accountLabel, roleHomePath } from '@/utils'
-import type { OrderStatus } from '@/types'
-import type { DashboardProps } from './Dashboard.Types'
-import { loadCustomerDashboard } from './Dashboard.Services'
-import styles from './Dashboard.Styles.module.css'
+import { useState } from "react";
+import { Button, Heading, Text } from "@/components/atoms";
+import {
+  EmptyStateBlock,
+  Footer,
+  Header,
+  KpiRow,
+  OrderCard,
+} from "@/components/organisms";
+import { MainLayout } from "@/components/templates";
+import { useAuth, useCart, useToast } from "@/context";
+import { accountLabel, roleHomePath } from "@/utils";
+import type { OrderStatus } from "@/types";
+import type { DashboardProps } from "./Dashboard.Types";
+import { loadCustomerDashboard } from "./Dashboard.Services";
+import styles from "./Dashboard.Styles.module.css";
 
 const STATUS_LABEL: Record<OrderStatus, string> = {
-  placed: 'Placed',
-  packed: 'Packed',
-  shipped: 'Shipped',
-  delivered: 'Delivered',
-  cancelled: 'Cancelled',
-}
+  placed: "Placed",
+  packed: "Packed",
+  shipped: "Shipped",
+  delivered: "Delivered",
+  cancelled: "Cancelled",
+};
 
 export function Dashboard({ onNavigate }: DashboardProps) {
-  const { user, signOut } = useAuth()
-  const { itemCount } = useCart()
-  const { show } = useToast()
-  const [query, setQuery] = useState('')
+  const { user, signOut } = useAuth();
+  const { itemCount } = useCart();
+  const { show } = useToast();
+  const [query, setQuery] = useState("");
 
-  if (!user) return null
+  if (!user) return null;
 
   const { brand, tagline, legal, columns, stats, recentOrders, totalOrders } =
-    loadCustomerDashboard(user.id)
-  const firstName = user.name.trim().split(/\s+/)[0] || user.name
+    loadCustomerDashboard(user.id);
+  const firstName = user.name.trim().split(/\s+/)[0] || user.name;
 
   function handleSearchSubmit(value: string) {
-    const needle = value.trim()
-    onNavigate(needle ? `/catalog?q=${encodeURIComponent(needle)}` : '/catalog')
+    const needle = value.trim();
+    onNavigate(
+      needle ? `/catalog?q=${encodeURIComponent(needle)}` : "/catalog",
+    );
   }
 
   function handleSignOut() {
-    signOut()
-    show('Signed out.', 'info')
-    onNavigate('/')
+    signOut();
+    show("Signed out.", "info");
+    onNavigate("/");
   }
 
   return (
@@ -62,13 +70,18 @@ export function Dashboard({ onNavigate }: DashboardProps) {
           searchSubmitLabel="Search"
           onSearch={setQuery}
           onSearchSubmit={handleSearchSubmit}
-          onOpenCart={() => onNavigate('/cart')}
+          onOpenCart={() => onNavigate("/cart")}
           onOpenAccount={() => onNavigate(roleHomePath(user.role))}
           onSignOut={handleSignOut}
         />
       }
       footer={
-        <Footer brand={brand} tagline={tagline} columns={columns} legal={legal} />
+        <Footer
+          brand={brand}
+          tagline={tagline}
+          columns={columns}
+          legal={legal}
+        />
       }
     >
       <div className={styles.root}>
@@ -90,11 +103,16 @@ export function Dashboard({ onNavigate }: DashboardProps) {
         />
 
         <div className={styles.quick}>
-          <Button onClick={() => onNavigate('/catalog')}>Continue shopping</Button>
-          <Button variant="secondary" onClick={() => onNavigate('/orders')}>
+          <Button onClick={() => onNavigate("/catalog")}>
+            Continue shopping
+          </Button>
+          <Button variant="secondary" onClick={() => onNavigate("/orders")}>
             All orders
           </Button>
-          <Button variant="secondary" onClick={() => onNavigate('/account/profile')}>
+          <Button
+            variant="secondary"
+            onClick={() => onNavigate("/account/profile")}
+          >
             Profile and addresses
           </Button>
           <Button variant="ghost" onClick={handleSignOut}>
@@ -110,7 +128,7 @@ export function Dashboard({ onNavigate }: DashboardProps) {
             <Text size="sm" tone="muted">
               {totalOrders > 0
                 ? `Your latest ${recentOrders.length} of ${totalOrders} orders.`
-                : 'Orders you place will show up here.'}
+                : "Orders you place will show up here."}
             </Text>
           </div>
 
@@ -120,7 +138,7 @@ export function Dashboard({ onNavigate }: DashboardProps) {
               body="Your first order will appear here with live delivery status."
               actionLabel="Browse the catalog"
               hint="Delivery in 10 minutes. Free delivery on orders over Rs 199"
-              onAction={() => onNavigate('/catalog')}
+              onAction={() => onNavigate("/catalog")}
             />
           ) : (
             <div className={styles.orders}>
@@ -140,5 +158,5 @@ export function Dashboard({ onNavigate }: DashboardProps) {
         </section>
       </div>
     </MainLayout>
-  )
+  );
 }

@@ -8,29 +8,29 @@ One page folder per route. One row per route in `src/routes/routes.config.ts`.
 { path: '/cart', role: 'customer', element: Cart }
 ```
 
-| Field | Meaning |
-|---|---|
-| `path` | URL path, lowercase, kebab-case |
-| `role` | who may open it: `public`, `customer`, `admin`, `seller` |
-| `element` | the page component, imported eagerly |
+| Field     | Meaning                                                  |
+| --------- | -------------------------------------------------------- |
+| `path`    | URL path, lowercase, kebab-case                          |
+| `role`    | who may open it: `public`, `customer`, `admin`, `seller` |
+| `element` | the page component, imported eagerly                     |
 
 ## Guards
 
-| Guard | Job |
-|---|---|
-| `ProtectedRoute` | signed out user goes to `/signin` |
-| `RoleRoute` | a role that may not open the page goes to `/forbidden` |
+| Guard            | Job                                                    |
+| ---------------- | ------------------------------------------------------ |
+| `ProtectedRoute` | signed out user goes to `/signin`                      |
+| `RoleRoute`      | a role that may not open the page goes to `/forbidden` |
 
 Guards wrap a route. A page never checks the role itself, and never redirects on its own.
 
 ## Path map
 
-| Area | Prefix | Example |
-|---|---|---|
-| public | `/` | `/`, `/not-found` |
-| customer | `/` | `/cart`, `/orders`, `/account/profile` |
-| admin | `/admin` | `/admin/products` |
-| seller | `/seller` | `/seller/payouts` |
+| Area     | Prefix    | Example                                |
+| -------- | --------- | -------------------------------------- |
+| public   | `/`       | `/`, `/not-found`                      |
+| customer | `/`       | `/cart`, `/orders`, `/account/profile` |
+| admin    | `/admin`  | `/admin/products`                      |
+| seller   | `/seller` | `/seller/payouts`                      |
 
 ## Adding a route
 
@@ -52,8 +52,8 @@ Guards wrap a route. A page never checks the role itself, and never redirects on
 
 ## Hard rules
 
-| Rule | Why |
-|---|---|
-| A page never imports another page | pages stay independent |
-| A page never reads the URL for role | the guard does it |
-| One page per file | a route must be loadable alone |
+| Rule                                | Why                            |
+| ----------------------------------- | ------------------------------ |
+| A page never imports another page   | pages stay independent         |
+| A page never reads the URL for role | the guard does it              |
+| One page per file                   | a route must be loadable alone |

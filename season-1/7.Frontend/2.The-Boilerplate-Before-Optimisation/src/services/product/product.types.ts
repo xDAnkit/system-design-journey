@@ -1,8 +1,8 @@
-import type { ProductSummary } from '@/types'
+import type { ProductSummary } from "@/types";
 
-export type Product = ProductSummary
+export type Product = ProductSummary;
 
 export interface ProductPage {
-  items: ProductSummary[]
-  totalCount: number
+  items: ProductSummary[];
+  totalCount: number;
 }

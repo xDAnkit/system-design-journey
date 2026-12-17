@@ -15,7 +15,7 @@
 }
 
 .root::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   right: 0;
@@ -29,9 +29,14 @@
   align-items: center;
   gap: var(--space-3);
   padding: var(--space-3);
-  border: 1px solid color-mix(in srgb, var(--color-accent) 35%, var(--color-border));
+  border: 1px solid
+    color-mix(in srgb, var(--color-accent) 35%, var(--color-border));
   border-radius: var(--radius-md);
-  background: color-mix(in srgb, var(--color-accent) 10%, var(--color-background));
+  background: color-mix(
+    in srgb,
+    var(--color-accent) 10%,
+    var(--color-background)
+  );
 }
 
 .deliveryBadge {

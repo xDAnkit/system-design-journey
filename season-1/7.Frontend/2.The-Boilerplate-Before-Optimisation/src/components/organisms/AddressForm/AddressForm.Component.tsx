@@ -5,10 +5,10 @@
  * TODO: pincode lookup, default address switch
  */
 
-import { Button, Heading } from '@/components/atoms'
-import { Alert, FormField, Input } from '@/components/molecules'
-import type { AddressFormProps } from './AddressForm.Types'
-import styles from './AddressForm.Styles.module.css'
+import { Button, Heading } from "@/components/atoms";
+import { Alert, FormField, Input } from "@/components/molecules";
+import type { AddressFormProps } from "./AddressForm.Types";
+import styles from "./AddressForm.Styles.module.css";
 
 export function AddressForm({
   values,
@@ -25,8 +25,8 @@ export function AddressForm({
       className={styles.root}
       aria-label={title}
       onSubmit={(event) => {
-        event.preventDefault()
-        onSubmit()
+        event.preventDefault();
+        onSubmit();
       }}
     >
       <Heading level={2} size="md">
@@ -43,7 +43,7 @@ export function AddressForm({
             value={values.label}
             placeholder="Home, Office"
             required
-            onChange={(value) => onChange('label', value)}
+            onChange={(value) => onChange("label", value)}
           />
         </FormField>
 
@@ -55,7 +55,7 @@ export function AddressForm({
             placeholder="+91 90000 11111"
             autoComplete="tel"
             required
-            onChange={(value) => onChange('phone', value)}
+            onChange={(value) => onChange("phone", value)}
           />
         </FormField>
 
@@ -67,7 +67,7 @@ export function AddressForm({
             placeholder="Flat, building, street"
             autoComplete="address-line1"
             required
-            onChange={(value) => onChange('line1', value)}
+            onChange={(value) => onChange("line1", value)}
           />
         </FormField>
 
@@ -79,7 +79,7 @@ export function AddressForm({
             placeholder="Bengaluru"
             autoComplete="address-level2"
             required
-            onChange={(value) => onChange('city', value)}
+            onChange={(value) => onChange("city", value)}
           />
         </FormField>
 
@@ -91,7 +91,7 @@ export function AddressForm({
             placeholder="Karnataka"
             autoComplete="address-level1"
             required
-            onChange={(value) => onChange('state', value)}
+            onChange={(value) => onChange("state", value)}
           />
         </FormField>
 
@@ -103,7 +103,7 @@ export function AddressForm({
             placeholder="560038"
             autoComplete="postal-code"
             required
-            onChange={(value) => onChange('pincode', value)}
+            onChange={(value) => onChange("pincode", value)}
           />
         </FormField>
       </div>
@@ -117,5 +117,5 @@ export function AddressForm({
         ) : null}
       </div>
     </form>
-  )
+  );
 }

@@ -4,14 +4,14 @@
  * Used by: App
  */
 
-import { useMemo, useState } from 'react'
-import { Badge, Button, Text } from '@/components/atoms'
-import { FormField, Input, Select } from '@/components/molecules'
-import { DataTable, Sidebar } from '@/components/organisms'
-import { AdminLayout } from '@/components/templates'
-import { useAuth, useToast } from '@/context'
-import { formatCurrency } from '@/utils'
-import type { ProductsProps } from './Products.Types'
+import { useMemo, useState } from "react";
+import { Badge, Button, Text } from "@/components/atoms";
+import { FormField, Input, Select } from "@/components/molecules";
+import { DataTable, Sidebar } from "@/components/organisms";
+import { AdminLayout } from "@/components/templates";
+import { useAuth, useToast } from "@/context";
+import { formatCurrency } from "@/utils";
+import type { ProductsProps } from "./Products.Types";
 import {
   CATEGORY_LABEL,
   filterSellerProducts,
@@ -19,43 +19,49 @@ import {
   STOCK_OPTIONS,
   TAG_LABEL,
   type StockFilter,
-} from './Products.Services'
-import styles from './Products.Styles.module.css'
+} from "./Products.Services";
+import styles from "./Products.Styles.module.css";
 
-const PAGE_SIZE = 5
+const PAGE_SIZE = 5;
 
 const NAV_LINKS = [
-  { label: 'Overview', href: '/seller' },
-  { label: 'Products', href: '/seller/products', active: true },
-]
+  { label: "Overview", href: "/seller" },
+  { label: "Products", href: "/seller/products", active: true },
+];
 
 const COLUMNS = [
-  { key: 'product', label: 'Product' },
-  { key: 'category', label: 'Category' },
-  { key: 'price', label: 'Price', align: 'right' as const },
-  { key: 'stock', label: 'Stock' },
-  { key: 'tag', label: 'Label' },
-]
+  { key: "product", label: "Product" },
+  { key: "category", label: "Category" },
+  { key: "price", label: "Price", align: "right" as const },
+  { key: "stock", label: "Stock" },
+  { key: "tag", label: "Label" },
+];
 
 export function Products({ onNavigate }: ProductsProps) {
-  const { user, signOut } = useAuth()
-  const { show } = useToast()
-  const [query, setQuery] = useState('')
-  const [stock, setStock] = useState<StockFilter>('all')
-  const [page, setPage] = useState(1)
+  const { user, signOut } = useAuth();
+  const { show } = useToast();
+  const [query, setQuery] = useState("");
+  const [stock, setStock] = useState<StockFilter>("all");
+  const [page, setPage] = useState(1);
 
-  const sellerName = user?.name ?? ''
-  const products = useMemo(() => loadSellerProducts(sellerName).products, [sellerName])
+  const sellerName = user?.name ?? "";
+  const products = useMemo(
+    () => loadSellerProducts(sellerName).products,
+    [sellerName],
+  );
 
   const filtered = useMemo(
     () => filterSellerProducts(products, query, stock),
     [products, query, stock],
-  )
+  );
 
-  if (!user) return null
-  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE))
-  const safePage = Math.min(page, totalPages)
-  const visible = filtered.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE)
+  if (!user) return null;
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const safePage = Math.min(page, totalPages);
+  const visible = filtered.slice(
+    (safePage - 1) * PAGE_SIZE,
+    safePage * PAGE_SIZE,
+  );
 
   const rows = visible.map((product) => ({
     id: product.id,
@@ -77,8 +83,8 @@ export function Products({ onNavigate }: ProductsProps) {
         </Text>
       ),
       stock: (
-        <Badge tone={product.inStock ? 'success' : 'danger'}>
-          {product.inStock ? 'In stock' : 'Sold out'}
+        <Badge tone={product.inStock ? "success" : "danger"}>
+          {product.inStock ? "In stock" : "Sold out"}
         </Badge>
       ),
       tag: product.tag ? (
@@ -89,22 +95,22 @@ export function Products({ onNavigate }: ProductsProps) {
         </Text>
       ),
     },
-  }))
+  }));
 
   function handleSearch(value: string) {
-    setQuery(value)
-    setPage(1)
+    setQuery(value);
+    setPage(1);
   }
 
   function handleStock(value: string) {
-    setStock(value as StockFilter)
-    setPage(1)
+    setStock(value as StockFilter);
+    setPage(1);
   }
 
   function handleSignOut() {
-    signOut()
-    show('Signed out.', 'info')
-    onNavigate('/')
+    signOut();
+    show("Signed out.", "info");
+    onNavigate("/");
   }
 
   return (
@@ -125,7 +131,11 @@ export function Products({ onNavigate }: ProductsProps) {
         />
       }
       actions={
-        <Button variant="secondary" size="sm" onClick={() => onNavigate('/seller')}>
+        <Button
+          variant="secondary"
+          size="sm"
+          onClick={() => onNavigate("/seller")}
+        >
           Back to overview
         </Button>
       }
@@ -155,8 +165,8 @@ export function Products({ onNavigate }: ProductsProps) {
         </div>
 
         <Text size="sm" tone="muted">
-          Showing {visible.length} of {filtered.length} matching products. The catalog
-          is read only in this demo store.
+          Showing {visible.length} of {filtered.length} matching products. The
+          catalog is read only in this demo store.
         </Text>
 
         <DataTable
@@ -173,5 +183,5 @@ export function Products({ onNavigate }: ProductsProps) {
         />
       </div>
     </AdminLayout>
-  )
+  );
 }

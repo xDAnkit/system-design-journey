@@ -4,65 +4,73 @@
  * Used by: App
  */
 
-import { useState } from 'react'
-import { Button, Heading, Link, Text } from '@/components/atoms'
-import { Alert, FormField, Input } from '@/components/molecules'
-import { AuthLayout } from '@/components/templates'
-import type { ResetPasswordProps } from './ResetPassword.Types'
+import { useState } from "react";
+import { Button, Heading, Link, Text } from "@/components/atoms";
+import { Alert, FormField, Input } from "@/components/molecules";
+import { AuthLayout } from "@/components/templates";
+import type { ResetPasswordProps } from "./ResetPassword.Types";
 import {
   changePassword,
   loadResetPassword,
   requestResetCode,
   validateNewPassword,
   validateResetEmail,
-} from './ResetPassword.Services'
-import styles from './ResetPassword.Styles.module.css'
+} from "./ResetPassword.Services";
+import styles from "./ResetPassword.Styles.module.css";
 
 export function ResetPassword({ onNavigate, search }: ResetPasswordProps) {
-  const { brand, email, code } = loadResetPassword(search)
-  const settingPassword = Boolean(email && code)
-  const [requestEmail, setRequestEmail] = useState('')
-  const [password, setPassword] = useState('')
-  const [confirm, setConfirm] = useState('')
-  const [error, setError] = useState<string | undefined>(undefined)
-  const [loading, setLoading] = useState(false)
-  const [done, setDone] = useState(false)
+  const { brand, email, code } = loadResetPassword(search);
+  const settingPassword = Boolean(email && code);
+  const [requestEmail, setRequestEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [confirm, setConfirm] = useState("");
+  const [error, setError] = useState<string | undefined>(undefined);
+  const [loading, setLoading] = useState(false);
+  const [done, setDone] = useState(false);
 
   async function handleRequest() {
-    const problem = validateResetEmail(requestEmail)
+    const problem = validateResetEmail(requestEmail);
     if (problem) {
-      setError(problem)
-      return
+      setError(problem);
+      return;
     }
 
-    setError(undefined)
-    setLoading(true)
+    setError(undefined);
+    setLoading(true);
     try {
-      const sentTo = await requestResetCode(requestEmail)
-      onNavigate(`/verify-otp?flow=reset&email=${encodeURIComponent(sentTo)}`)
+      const sentTo = await requestResetCode(requestEmail);
+      onNavigate(`/verify-otp?flow=reset&email=${encodeURIComponent(sentTo)}`);
     } catch (caught) {
-      setError(caught instanceof Error ? caught.message : 'Unable to send the reset code.')
-      setLoading(false)
+      setError(
+        caught instanceof Error
+          ? caught.message
+          : "Unable to send the reset code.",
+      );
+      setLoading(false);
     }
   }
 
   async function handleSetPassword() {
-    if (!email || !code) return
-    const problem = validateNewPassword(password, confirm)
+    if (!email || !code) return;
+    const problem = validateNewPassword(password, confirm);
     if (problem) {
-      setError(problem)
-      return
+      setError(problem);
+      return;
     }
 
-    setError(undefined)
-    setLoading(true)
+    setError(undefined);
+    setLoading(true);
     try {
-      await changePassword(email, code, password)
-      setDone(true)
-      setLoading(false)
+      await changePassword(email, code, password);
+      setDone(true);
+      setLoading(false);
     } catch (caught) {
-      setError(caught instanceof Error ? caught.message : 'Unable to update the password.')
-      setLoading(false)
+      setError(
+        caught instanceof Error
+          ? caught.message
+          : "Unable to update the password.",
+      );
+      setLoading(false);
     }
   }
 
@@ -76,12 +84,12 @@ export function ResetPassword({ onNavigate, search }: ResetPasswordProps) {
           <Alert tone="success" title="Your password was updated">
             Sign in with the new password to continue shopping.
           </Alert>
-          <Button fullWidth onClick={() => onNavigate('/signin')}>
+          <Button fullWidth onClick={() => onNavigate("/signin")}>
             Go to sign in
           </Button>
         </div>
       </AuthLayout>
-    )
+    );
   }
 
   if (settingPassword && email && code) {
@@ -99,8 +107,8 @@ export function ResetPassword({ onNavigate, search }: ResetPasswordProps) {
           className={styles.root}
           aria-label="Set a new password"
           onSubmit={(event) => {
-            event.preventDefault()
-            handleSetPassword()
+            event.preventDefault();
+            handleSetPassword();
           }}
         >
           <Heading level={1} size="lg">
@@ -139,7 +147,7 @@ export function ResetPassword({ onNavigate, search }: ResetPasswordProps) {
           </Button>
         </form>
       </AuthLayout>
-    )
+    );
   }
 
   return (
@@ -158,8 +166,8 @@ export function ResetPassword({ onNavigate, search }: ResetPasswordProps) {
         className={styles.root}
         aria-label="Forgot password"
         onSubmit={(event) => {
-          event.preventDefault()
-          handleRequest()
+          event.preventDefault();
+          handleRequest();
         }}
       >
         <Heading level={1} size="lg">
@@ -188,5 +196,5 @@ export function ResetPassword({ onNavigate, search }: ResetPasswordProps) {
         </Button>
       </form>
     </AuthLayout>
-  )
+  );
 }

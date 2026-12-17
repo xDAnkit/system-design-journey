@@ -1,5 +1,5 @@
-import type { AddressSummary } from '@/types'
+import type { AddressSummary } from "@/types";
 
-export type Address = AddressSummary
+export type Address = AddressSummary;
 
-export type NewAddressInput = Omit<AddressSummary, 'id'>
+export type NewAddressInput = Omit<AddressSummary, "id">;

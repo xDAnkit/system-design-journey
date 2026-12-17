@@ -4,87 +4,88 @@
  * Used by: App
  */
 
-import { useEffect, useState } from 'react'
-import { Heading, Text } from '@/components/atoms'
-import { Breadcrumb } from '@/components/molecules'
+import { useEffect, useState } from "react";
+import { Heading, Text } from "@/components/atoms";
+import { Breadcrumb } from "@/components/molecules";
 import {
   Footer,
   Header,
   ProductGallery,
   ProductGrid,
   ProductSummary,
-} from '@/components/organisms'
-import type { GalleryImage } from '@/components/organisms'
-import { EmptyState, MainLayout } from '@/components/templates'
-import { useAuth, useCart, useToast } from '@/context'
-import { accountLabel, roleHomePath } from '@/utils'
-import type { ProductDetailsProps } from './ProductDetails.Types'
-import { loadProductDetails } from './ProductDetails.Services'
-import styles from './ProductDetails.Styles.module.css'
+} from "@/components/organisms";
+import type { GalleryImage } from "@/components/organisms";
+import { EmptyState, MainLayout } from "@/components/templates";
+import { useAuth, useCart, useToast } from "@/context";
+import { accountLabel, roleHomePath } from "@/utils";
+import type { ProductDetailsProps } from "./ProductDetails.Types";
+import { loadProductDetails } from "./ProductDetails.Services";
+import styles from "./ProductDetails.Styles.module.css";
 
 export function ProductDetails({ onNavigate, params }: ProductDetailsProps) {
-  const { user, signOut } = useAuth()
-  const { lines, itemCount, addLine, changeQuantity, removeLine } = useCart()
-  const { show } = useToast()
-  const [query, setQuery] = useState('')
-  const [quantity, setQuantity] = useState(1)
-  const [selectedColor, setSelectedColor] = useState('mist')
-  const [activeImageId, setActiveImageId] = useState('full')
-  const { brand, tagline, legal, columns, product, related, colors } = loadProductDetails(
-    params?.productId,
-  )
+  const { user, signOut } = useAuth();
+  const { lines, itemCount, addLine, changeQuantity, removeLine } = useCart();
+  const { show } = useToast();
+  const [query, setQuery] = useState("");
+  const [quantity, setQuantity] = useState(1);
+  const [selectedColor, setSelectedColor] = useState("mist");
+  const [activeImageId, setActiveImageId] = useState("full");
+  const { brand, tagline, legal, columns, product, related, colors } =
+    loadProductDetails(params?.productId);
   const quantities = Object.fromEntries(
     lines.map((line) => [
       line.product.id,
       { quantity: line.quantity, maxQuantity: line.maxQuantity },
     ]),
-  )
+  );
 
   useEffect(() => {
-    setQuantity(1)
-    setSelectedColor('mist')
-    setActiveImageId('full')
-  }, [product?.id])
+    setQuantity(1);
+    setSelectedColor("mist");
+    setActiveImageId("full");
+  }, [product?.id]);
 
   function handleSearchSubmit(value: string) {
-    const needle = value.trim()
-    onNavigate(needle ? `/catalog?q=${encodeURIComponent(needle)}` : '/catalog')
+    const needle = value.trim();
+    onNavigate(
+      needle ? `/catalog?q=${encodeURIComponent(needle)}` : "/catalog",
+    );
   }
 
   function handleSignOut() {
-    signOut()
-    show('Signed out.', 'info')
-    onNavigate('/')
+    signOut();
+    show("Signed out.", "info");
+    onNavigate("/");
   }
 
   function handleAdd() {
-    if (!product) return
-    addLine(product, quantity)
-    show(`${product.name} added to cart.`, 'success')
+    if (!product) return;
+    addLine(product, quantity);
+    show(`${product.name} added to cart.`, "success");
   }
 
   function handleBuy() {
-    if (!product) return
-    addLine(product, quantity)
-    onNavigate('/checkout')
+    if (!product) return;
+    addLine(product, quantity);
+    onNavigate("/checkout");
   }
 
   function handleAddRelated(productId: string) {
-    const hit = related.find((item) => item.id === productId)
-    if (!hit) return
-    addLine(hit)
-    show(`${hit.name} added to cart.`, 'success')
+    const hit = related.find((item) => item.id === productId);
+    if (!hit) return;
+    addLine(hit);
+    show(`${hit.name} added to cart.`, "success");
   }
 
   function handleQuantityChange(productId: string, nextQuantity: number) {
-    const line = lines.find((item) => item.product.id === productId)
-    if (!line) return
+    const line = lines.find((item) => item.product.id === productId);
+    if (!line) return;
     if (nextQuantity <= 0) {
-      removeLine(line.id)
-      show(`${line.product.name} removed from cart.`, 'info')
-      return
+      removeLine(line.id);
+      show(`${line.product.name} removed from cart.`, "info");
+      return;
     }
-    changeQuantity(line.id, nextQuantity)
+    changeQuantity(line.id, nextQuantity);
   }
 
   const header = (
@@ -101,13 +102,17 @@ export function ProductDetails({ onNavigate, params }: ProductDetailsProps) {
       searchSubmitLabel="Search"
       onSearch={setQuery}
       onSearchSubmit={handleSearchSubmit}
-      onOpenCart={() => onNavigate('/cart')}
-      onOpenAccount={() => onNavigate(user ? roleHomePath(user.role) : '/signin')}
+      onOpenCart={() => onNavigate("/cart")}
+      onOpenAccount={() =>
+        onNavigate(user ? roleHomePath(user.role) : "/signin")
+      }
       onSignOut={handleSignOut}
     />
-  )
+  );
 
-  const footer = <Footer brand={brand} tagline={tagline} columns={columns} legal={legal} />
+  const footer = (
+    <Footer brand={brand} tagline={tagline} columns={columns} legal={legal} />
+  );
 
   if (!product) {
     return (
@@ -117,26 +122,37 @@ export function ProductDetails({ onNavigate, params }: ProductDetailsProps) {
             title="Product not found"
             body="This product may have moved or is no longer listed."
             actionLabel="Back to catalog"
-            onAction={() => onNavigate('/catalog')}
+            onAction={() => onNavigate("/catalog")}
           />
         </div>
       </MainLayout>
-    )
+    );
   }
 
   const images: GalleryImage[] = [
-    { id: 'full', src: product.image, alt: product.name, focus: 'full' },
-    { id: 'detail', src: product.image, alt: `${product.name} detail view`, focus: 'detail' },
-    { id: 'close', src: product.image, alt: `${product.name} close-up`, focus: 'close' },
-  ]
+    { id: "full", src: product.image, alt: product.name, focus: "full" },
+    {
+      id: "detail",
+      src: product.image,
+      alt: `${product.name} detail view`,
+      focus: "detail",
+    },
+    {
+      id: "close",
+      src: product.image,
+      alt: `${product.name} close-up`,
+      focus: "close",
+    },
+  ];
   const activeImageIndex = Math.max(
     images.findIndex((image) => image.id === activeImageId),
     0,
-  )
+  );
 
   function handleStepImage(direction: number) {
-    const nextIndex = (activeImageIndex + direction + images.length) % images.length
-    setActiveImageId(images[nextIndex].id)
+    const nextIndex =
+      (activeImageIndex + direction + images.length) % images.length;
+    setActiveImageId(images[nextIndex].id);
   }
 
   return (
@@ -145,8 +161,8 @@ export function ProductDetails({ onNavigate, params }: ProductDetailsProps) {
         <Breadcrumb
           label="Breadcrumb"
           items={[
-            { label: 'Home', href: '/' },
-            { label: 'Catalog', href: '/catalog' },
+            { label: "Home", href: "/" },
+            { label: "Catalog", href: "/catalog" },
             { label: product.name },
           ]}
         />
@@ -183,13 +199,16 @@ export function ProductDetails({ onNavigate, params }: ProductDetailsProps) {
               onBuy={handleBuy}
             />
 
-            <section className={styles.assurance} aria-label="Delivery and returns">
+            <section
+              className={styles.assurance}
+              aria-label="Delivery and returns"
+            >
               <Heading level={2} size="sm">
                 Delivery in 10 minutes
               </Heading>
               <Text size="sm" tone="muted">
-                Delivered from a Jaldi-The Late store near you. Free delivery on orders over Rs 199.
-                Easy 7 day returns on unused items.
+                Delivered from a Jaldi-The Late store near you. Free delivery on
+                orders over Rs 199. Easy 7 day returns on unused items.
               </Text>
               <Text size="sm" tone="muted">
                 {product.reviewCount} customer reviews in {product.category}.
@@ -227,5 +246,5 @@ export function ProductDetails({ onNavigate, params }: ProductDetailsProps) {
         ) : null}
       </div>
     </MainLayout>
-  )
+  );
 }

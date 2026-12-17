@@ -5,21 +5,25 @@
  * TODO: keyboard arrows
  */
 
-import { useState } from 'react'
-import { Image, Text } from '@/components/atoms'
-import { Carousel } from '@/components/molecules'
-import { cx } from '@/utils/ClassNames'
-import type { MouseEvent as ReactMouseEvent } from 'react'
-import type { GalleryFocus, GalleryLensState, ProductGalleryProps } from './ProductGallery.Types'
-import styles from './ProductGallery.Styles.module.css'
+import { useState } from "react";
+import { Image, Text } from "@/components/atoms";
+import { Carousel } from "@/components/molecules";
+import { cx } from "@/utils/ClassNames";
+import type { MouseEvent as ReactMouseEvent } from "react";
+import type {
+  GalleryFocus,
+  GalleryLensState,
+  ProductGalleryProps,
+} from "./ProductGallery.Types";
+import styles from "./ProductGallery.Styles.module.css";
 
-const ZOOM_SCALE = 3.2
-const LENS_RATIO = 0.58
+const ZOOM_SCALE = 3.2;
+const LENS_RATIO = 0.58;
 
 function focusClass(focus?: GalleryFocus) {
-  if (focus === 'detail') return styles.focusDetail
-  if (focus === 'close') return styles.focusClose
-  return undefined
+  if (focus === "detail") return styles.focusDetail;
+  if (focus === "close") return styles.focusClose;
+  return undefined;
 }
 
 export function ProductGallery({
@@ -31,33 +35,39 @@ export function ProductGallery({
   onPrevious,
   onNext,
 }: ProductGalleryProps) {
-  const [lens, setLens] = useState<GalleryLensState | null>(null)
-  const active = images.find((image) => image.id === activeId) ?? images[0]
+  const [lens, setLens] = useState<GalleryLensState | null>(null);
+  const active = images.find((image) => image.id === activeId) ?? images[0];
 
   if (!active) {
     return (
       <Text tone="muted" size="sm">
         {label}
       </Text>
-    )
+    );
   }
 
-  const lensSize = lens ? Math.min(lens.width, lens.height) * LENS_RATIO : 0
+  const lensSize = lens ? Math.min(lens.width, lens.height) * LENS_RATIO : 0;
   const lensX = lens
-    ? Math.min(Math.max(lens.x - lensSize / 2, 0), Math.max(lens.width - lensSize, 0))
-    : 0
+    ? Math.min(
+        Math.max(lens.x - lensSize / 2, 0),
+        Math.max(lens.width - lensSize, 0),
+      )
+    : 0;
   const lensY = lens
-    ? Math.min(Math.max(lens.y - lensSize / 2, 0), Math.max(lens.height - lensSize, 0))
-    : 0
+    ? Math.min(
+        Math.max(lens.y - lensSize / 2, 0),
+        Math.max(lens.height - lensSize, 0),
+      )
+    : 0;
 
   function handleMouseMove(event: ReactMouseEvent<HTMLDivElement>) {
-    const rect = event.currentTarget.getBoundingClientRect()
+    const rect = event.currentTarget.getBoundingClientRect();
     setLens({
       x: event.clientX - rect.left,
       y: event.clientY - rect.top,
       width: rect.width,
       height: rect.height,
-    })
+    });
   }
 
   return (
@@ -116,7 +126,10 @@ export function ProductGallery({
           <button
             key={image.id}
             type="button"
-            className={cx(styles.thumb, image.id === active.id && styles.active)}
+            className={cx(
+              styles.thumb,
+              image.id === active.id && styles.active,
+            )}
             aria-pressed={image.id === active.id}
             aria-label={image.alt}
             onClick={() => onSelect(image.id)}
@@ -132,5 +145,5 @@ export function ProductGallery({
         ))}
       </Carousel>
     </section>
-  )
+  );
 }

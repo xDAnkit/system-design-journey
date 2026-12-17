@@ -1,2 +1,2 @@
-export * from './location.service'
-export type * from './location.types'
+export * from "./location.service";
+export type * from "./location.types";

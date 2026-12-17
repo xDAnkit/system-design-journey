@@ -5,10 +5,10 @@
  * TODO: debounce the query in the parent, keyboard list navigation
  */
 
-import { SearchBox } from '@/components/molecules'
-import { AutoComplete } from '../AutoComplete/AutoComplete.Component'
-import type { SearchBarProps } from './SearchBar.Types'
-import styles from './SearchBar.Styles.module.css'
+import { SearchBox } from "@/components/molecules";
+import { AutoComplete } from "../AutoComplete/AutoComplete.Component";
+import type { SearchBarProps } from "./SearchBar.Types";
+import styles from "./SearchBar.Styles.module.css";
 
 export function SearchBar({
   value,
@@ -21,7 +21,7 @@ export function SearchBar({
   onChange,
   onSubmit,
 }: SearchBarProps) {
-  const typing = value.trim().length > 0
+  const typing = value.trim().length > 0;
 
   return (
     <div className={styles.root}>
@@ -45,5 +45,5 @@ export function SearchBar({
         </div>
       ) : null}
     </div>
-  )
+  );
 }

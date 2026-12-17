@@ -5,25 +5,25 @@
  * TODO: quick view button, wishlist heart, hover second image
  */
 
-import { Badge, Button, Image, Text } from '@/components/atoms'
-import { PriceTag, QuantityStepper, Rating } from '@/components/molecules'
-import { cx } from '@/utils/ClassNames'
-import type { ProductCardProps } from './ProductCard.Types'
-import styles from './ProductCard.Styles.module.css'
+import { Badge, Button, Image, Text } from "@/components/atoms";
+import { PriceTag, QuantityStepper, Rating } from "@/components/molecules";
+import { cx } from "@/utils/ClassNames";
+import type { ProductCardProps } from "./ProductCard.Types";
+import styles from "./ProductCard.Styles.module.css";
 
 const tagTone = {
-  new: 'brand',
-  bestseller: 'success',
-  limited: 'warning',
-} as const
+  new: "brand",
+  bestseller: "success",
+  limited: "warning",
+} as const;
 
 export function ProductCard({
   product,
   ratingLabel,
   addLabel,
   soldOutLabel,
-  viewLabel = 'View details',
-  variant = 'standard',
+  viewLabel = "View details",
+  variant = "standard",
   rank,
   quantity,
   maxQuantity,
@@ -36,16 +36,16 @@ export function ProductCard({
   const discount =
     product.compareAt && product.compareAt > product.price
       ? Math.round((1 - product.price / product.compareAt) * 100)
-      : 0
-  const available = product.inStock
-  const inCart = available && quantity > 0
+      : 0;
+  const available = product.inStock;
+  const inCart = available && quantity > 0;
   const tagBadge = product.tag ? (
     <span className={styles.tag}>
       <Badge tone={tagTone[product.tag]}>{product.tag}</Badge>
     </span>
-  ) : null
+  ) : null;
 
-  if (variant === 'horizontal') {
+  if (variant === "horizontal") {
     return (
       <article
         className={cx(
@@ -61,12 +61,21 @@ export function ProductCard({
           aria-label={product.name}
           onClick={() => onOpen(product.id)}
         >
-          <Image src={product.image} alt={product.name} ratio="square" rounded />
+          <Image
+            src={product.image}
+            alt={product.name}
+            ratio="square"
+            rounded
+          />
           {rank ? (
-            <span className={cx(styles.rank, rank <= 3 && styles.rankTop)}>#{rank}</span>
+            <span className={cx(styles.rank, rank <= 3 && styles.rankTop)}>
+              #{rank}
+            </span>
           ) : null}
           {rank ? null : tagBadge}
-          {!available ? <span className={styles.soldOutBadge}>{soldOutLabel}</span> : null}
+          {!available ? (
+            <span className={styles.soldOutBadge}>{soldOutLabel}</span>
+          ) : null}
         </button>
 
         <div className={cx(styles.body, styles.horizontalBody)}>
@@ -82,7 +91,11 @@ export function ProductCard({
             </Text>
           </div>
 
-          <Rating value={product.rating} count={product.reviewCount} label={ratingLabel} />
+          <Rating
+            value={product.rating}
+            count={product.reviewCount}
+            label={ratingLabel}
+          />
           <span className={styles.delivery}>10 min delivery</span>
 
           <div className={styles.horizontalFooter}>
@@ -126,21 +139,34 @@ export function ProductCard({
           </div>
         </div>
       </article>
-    )
+    );
   }
 
-  if (variant === 'compact') {
+  if (variant === "compact") {
     return (
-      <article className={cx(styles.root, styles.compact, !available && styles.soldOut)}>
+      <article
+        className={cx(
+          styles.root,
+          styles.compact,
+          !available && styles.soldOut,
+        )}
+      >
         <button
           type="button"
           className={cx(styles.media, styles.compactMedia)}
           aria-label={product.name}
           onClick={() => onOpen(product.id)}
         >
-          <Image src={product.image} alt={product.name} ratio="square" rounded />
+          <Image
+            src={product.image}
+            alt={product.name}
+            ratio="square"
+            rounded
+          />
           {tagBadge}
-          {!available ? <span className={styles.soldOutBadge}>{soldOutLabel}</span> : null}
+          {!available ? (
+            <span className={styles.soldOutBadge}>{soldOutLabel}</span>
+          ) : null}
         </button>
 
         <div className={cx(styles.body, styles.compactBody)}>
@@ -156,7 +182,11 @@ export function ProductCard({
             </Text>
           </div>
 
-          <Rating value={product.rating} count={product.reviewCount} label={ratingLabel} />
+          <Rating
+            value={product.rating}
+            count={product.reviewCount}
+            label={ratingLabel}
+          />
           <span className={styles.delivery}>10 min</span>
 
           <div className={styles.compactFooter}>
@@ -195,12 +225,18 @@ export function ProductCard({
           </div>
         </div>
       </article>
-    )
+    );
   }
 
-  if (variant === 'overlay') {
+  if (variant === "overlay") {
     return (
-      <article className={cx(styles.root, styles.overlay, !available && styles.soldOut)}>
+      <article
+        className={cx(
+          styles.root,
+          styles.overlay,
+          !available && styles.soldOut,
+        )}
+      >
         <button
           type="button"
           className={styles.overlayMedia}
@@ -214,7 +250,9 @@ export function ProductCard({
               <Badge tone={tagTone[product.tag]}>{product.tag}</Badge>
             </span>
           ) : null}
-          {!available ? <span className={styles.soldOutBadge}>{soldOutLabel}</span> : null}
+          {!available ? (
+            <span className={styles.soldOutBadge}>{soldOutLabel}</span>
+          ) : null}
           <span className={styles.overlayCopy}>
             <span className={styles.overlayBrand}>{product.brand}</span>
             <Text
@@ -247,7 +285,7 @@ export function ProductCard({
           </Button>
         </div>
       </article>
-    )
+    );
   }
 
   return (
@@ -263,7 +301,9 @@ export function ProductCard({
         {discount > 0 && available ? (
           <span className={styles.discount}>{discount}% off</span>
         ) : null}
-        {!available ? <span className={styles.soldOutBadge}>{soldOutLabel}</span> : null}
+        {!available ? (
+          <span className={styles.soldOutBadge}>{soldOutLabel}</span>
+        ) : null}
       </button>
 
       <div className={styles.body}>
@@ -274,7 +314,11 @@ export function ProductCard({
           </Text>
         </div>
 
-        <Rating value={product.rating} count={product.reviewCount} label={ratingLabel} />
+        <Rating
+          value={product.rating}
+          count={product.reviewCount}
+          label={ratingLabel}
+        />
         <span className={styles.delivery}>10 min delivery</span>
         <PriceTag
           amount={product.price}
@@ -317,5 +361,5 @@ export function ProductCard({
         )}
       </div>
     </article>
-  )
+  );
 }

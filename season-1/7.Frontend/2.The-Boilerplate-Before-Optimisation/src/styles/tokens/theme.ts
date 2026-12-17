@@ -1,4 +1,4 @@
-import { colors } from './colors'
+import { colors } from "./colors";
 
 /**
  * Theme values are written to CSS variables in globals.css.
@@ -15,12 +15,12 @@ export const theme = {
     accent: colors.accent,
   },
   dark: {
-    text: '#f2f8f3',
-    textMuted: '#b4c6b8',
-    background: '#0d1711',
-    backgroundAlt: '#132218',
-    border: '#294233',
-    brand: '#4ade80',
-    accent: '#f8cb46',
+    text: "#f2f8f3",
+    textMuted: "#b4c6b8",
+    background: "#0d1711",
+    backgroundAlt: "#132218",
+    border: "#294233",
+    brand: "#4ade80",
+    accent: "#f8cb46",
   },
-} as const
+} as const;

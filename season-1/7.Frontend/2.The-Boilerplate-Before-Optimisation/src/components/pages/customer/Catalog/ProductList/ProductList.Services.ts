@@ -10,12 +10,12 @@ import {
   categories,
   footerColumns,
   footerLegal,
-} from '@/mocks'
-import { listProducts } from '@/services/product'
-import type { CatalogData } from './ProductList.Types'
+} from "@/mocks";
+import { listProducts } from "@/services/product";
+import type { CatalogData } from "./ProductList.Types";
 
 export function loadCatalog(): CatalogData {
-  const { items } = listProducts()
+  const { items } = listProducts();
 
   return {
     brand: brandName,
@@ -28,13 +28,13 @@ export function loadCatalog(): CatalogData {
       label: item.name,
       count: items.filter((product) => product.category === item.id).length,
     })),
-  }
+  };
 }
 
 export function readCatalogQuery(search?: string) {
-  const params = new URLSearchParams(search ?? '')
+  const params = new URLSearchParams(search ?? "");
   return {
-    query: params.get('q') ?? '',
-    category: params.get('category') ?? '',
-  }
+    query: params.get("q") ?? "",
+    category: params.get("category") ?? "",
+  };
 }

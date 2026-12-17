@@ -6,68 +6,68 @@
  */
 
 export interface ProductPalette {
-  bg: string
-  bgEnd: string
-  light: string
-  main: string
-  dark: string
-  accent: string
-  shadow: string
+  bg: string;
+  bgEnd: string;
+  light: string;
+  main: string;
+  dark: string;
+  accent: string;
+  shadow: string;
 }
 
 export type ProductArtShape =
-  | 'headphones'
-  | 'shirt'
-  | 'lamp'
-  | 'serum'
-  | 'smartwatch'
-  | 'blanket'
-  | 'sneaker'
-  | 'mug'
-  | 'speaker'
-  | 'keyboard'
-  | 'sunglasses'
-  | 'backpack'
-  | 'tote'
-  | 'cap'
-  | 'candle'
-  | 'plant'
-  | 'bottle'
-  | 'perfume'
-  | 'lipstick'
-  | 'cream'
-  | 'earbuds'
-  | 'powerbank'
-  | 'watch'
-  | 'cushion'
-  | 'notebook'
-  | 'milk'
-  | 'bread'
-  | 'fruit'
-  | 'pack'
+  | "headphones"
+  | "shirt"
+  | "lamp"
+  | "serum"
+  | "smartwatch"
+  | "blanket"
+  | "sneaker"
+  | "mug"
+  | "speaker"
+  | "keyboard"
+  | "sunglasses"
+  | "backpack"
+  | "tote"
+  | "cap"
+  | "candle"
+  | "plant"
+  | "bottle"
+  | "perfume"
+  | "lipstick"
+  | "cream"
+  | "earbuds"
+  | "powerbank"
+  | "watch"
+  | "cushion"
+  | "notebook"
+  | "milk"
+  | "bread"
+  | "fruit"
+  | "pack";
 
 function frame(p: ProductPalette, art: string) {
   return (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">' +
-    '<defs>' +
+    "<defs>" +
     '<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">' +
     `<stop offset="0" stop-color="${p.bg}"/>` +
     `<stop offset="1" stop-color="${p.bgEnd}"/>` +
-    '</linearGradient>' +
+    "</linearGradient>" +
     '<linearGradient id="body" x1="0" y1="0" x2="1" y2="1">' +
     `<stop offset="0" stop-color="${p.light}"/>` +
     `<stop offset="0.55" stop-color="${p.main}"/>` +
     `<stop offset="1" stop-color="${p.dark}"/>` +
-    '</linearGradient>' +
+    "</linearGradient>" +
     '<linearGradient id="soft" x1="0" y1="0" x2="0" y2="1">' +
     `<stop offset="0" stop-color="${p.light}"/>` +
     `<stop offset="1" stop-color="${p.main}"/>` +
-    '</linearGradient>' +
+    "</linearGradient>" +
     '<radialGradient id="glow" cx="50%" cy="34%" r="62%">' +
     '<stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>' +
     '<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>' +
-    '</radialGradient>' +
-    '</defs>' +
+    "</radialGradient>" +
+    "</defs>" +
     '<rect width="480" height="480" fill="url(#bg)"/>' +
     `<circle cx="240" cy="216" r="168" fill="${p.light}" opacity="0.45"/>` +
     '<circle cx="240" cy="216" r="168" fill="url(#glow)"/>' +
@@ -75,8 +75,8 @@ function frame(p: ProductPalette, art: string) {
     `<circle cx="88" cy="390" r="66" fill="${p.accent}" opacity="0.12"/>` +
     `<ellipse cx="240" cy="406" rx="126" ry="20" fill="${p.shadow}" opacity="0.18"/>` +
     art +
-    '</svg>'
-  )
+    "</svg>"
+  );
 }
 
 function headphones(p: ProductPalette) {
@@ -91,7 +91,7 @@ function headphones(p: ProductPalette) {
     `<rect x="304" y="250" width="8" height="80" rx="4" fill="${p.light}" opacity="0.4"/>` +
     `<circle cx="152" cy="248" r="9" fill="${p.accent}"/>` +
     `<circle cx="328" cy="248" r="9" fill="${p.accent}"/>`
-  )
+  );
 }
 
 function shirt(p: ProductPalette) {
@@ -104,7 +104,7 @@ function shirt(p: ProductPalette) {
     `<rect x="255" y="248" width="30" height="36" rx="6" fill="${p.accent}" opacity="0.7"/>` +
     `<path d="M140 206 L168 228" fill="none" stroke="${p.light}" stroke-width="5" stroke-linecap="round" opacity="0.35"/>` +
     `<path d="M194 326 C204 342 214 350 226 360" fill="none" stroke="${p.dark}" stroke-width="4" stroke-linecap="round" opacity="0.28"/>`
-  )
+  );
 }
 
 function lamp(p: ProductPalette) {
@@ -121,7 +121,7 @@ function lamp(p: ProductPalette) {
     `<circle cx="320" cy="244" r="17" fill="${p.accent}"/>` +
     `<circle cx="320" cy="244" r="8" fill="${p.light}" opacity="0.8"/>` +
     `<circle cx="286" cy="198" r="9" fill="${p.dark}"/>`
-  )
+  );
 }
 
 function serum(p: ProductPalette) {
@@ -136,7 +136,7 @@ function serum(p: ProductPalette) {
     `<rect x="218" y="284" width="44" height="7" rx="4" fill="${p.main}" opacity="0.75"/>` +
     `<rect x="218" y="300" width="30" height="5" rx="3" fill="${p.dark}" opacity="0.35"/>` +
     `<path d="M252 316 C252 306 262 300 272 300 C272 312 264 320 252 320 Z" fill="${p.accent}" opacity="0.85"/>`
-  )
+  );
 }
 
 function smartwatch(p: ProductPalette) {
@@ -151,7 +151,7 @@ function smartwatch(p: ProductPalette) {
     `<path d="M202 190 L296 190 L230 302 L194 302 Z" fill="${p.light}" opacity="0.14"/>` +
     `<rect x="310" y="214" width="13" height="30" rx="6" fill="${p.dark}"/>` +
     `<rect x="198" y="170" width="8" height="70" rx="4" fill="${p.light}" opacity="0.3"/>`
-  )
+  );
 }
 
 function blanket(p: ProductPalette) {
@@ -166,7 +166,7 @@ function blanket(p: ProductPalette) {
     `<path d="M134 238 H326" fill="none" stroke="${p.dark}" stroke-width="4" opacity="0.3"/>` +
     `<path d="M330 254 H354 M330 272 H356 M330 290 H352 M330 308 H350" fill="none" stroke="${p.dark}" stroke-width="5" stroke-linecap="round" opacity="0.65"/>` +
     `<rect x="146" y="184" width="10" height="60" rx="5" fill="${p.light}" opacity="0.28"/>`
-  )
+  );
 }
 
 function sneaker(p: ProductPalette) {
@@ -179,7 +179,7 @@ function sneaker(p: ProductPalette) {
     `<path d="M160 312 C192 296 222 270 252 246" fill="none" stroke="${p.accent}" stroke-width="10" stroke-linecap="round" opacity="0.9"/>` +
     `<path d="M228 252 L240 244 M240 264 L252 256 M252 276 L264 268 M264 288 L276 280" fill="none" stroke="${p.light}" stroke-width="5" stroke-linecap="round" opacity="0.75"/>` +
     `<path d="M246 238 C260 230 276 228 290 236" fill="none" stroke="${p.dark}" stroke-width="8" stroke-linecap="round" opacity="0.5"/>`
-  )
+  );
 }
 
 function mug(p: ProductPalette) {
@@ -192,7 +192,7 @@ function mug(p: ProductPalette) {
     `<ellipse cx="224" cy="202" rx="56" ry="9" fill="${p.dark}" opacity="0.35"/>` +
     `<path d="M160 262 Q224 286 288 262 L286 294 Q224 316 162 294 Z" fill="${p.accent}" opacity="0.8"/>` +
     `<rect x="176" y="220" width="11" height="98" rx="5" fill="${p.light}" opacity="0.35"/>`
-  )
+  );
 }
 
 function speaker(p: ProductPalette) {
@@ -208,19 +208,22 @@ function speaker(p: ProductPalette) {
     `<circle cx="240" cy="270" r="18" fill="${p.accent}" opacity="0.85"/>` +
     `<rect x="184" y="186" width="10" height="136" rx="5" fill="${p.light}" opacity="0.3"/>` +
     `<path d="M312 176 C334 186 334 314 312 324" fill="none" stroke="${p.dark}" stroke-width="10" stroke-linecap="round" opacity="0.4"/>`
-  )
+  );
 }
 
 function keyboard(p: ProductPalette) {
-  let keys = ''
+  let keys = "";
   for (let row = 0; row < 4; row += 1) {
     for (let col = 0; col < 9; col += 1) {
-      const x = 112 + col * 29
-      const y = 222 + row * 31
-      const accent = (row === 0 && col === 0) || (row === 0 && col === 8) || (row === 3 && col === 4)
+      const x = 112 + col * 29;
+      const y = 222 + row * 31;
+      const accent =
+        (row === 0 && col === 0) ||
+        (row === 0 && col === 8) ||
+        (row === 3 && col === 4);
       keys += `<rect x="${x}" y="${y}" width="23" height="22" rx="6" fill="${
         accent ? p.accent : p.light
-      }" opacity="${accent ? '0.9' : '0.85'}"/>`
+      }" opacity="${accent ? "0.9" : "0.85"}"/>`;
     }
   }
   return (
@@ -229,7 +232,7 @@ function keyboard(p: ProductPalette) {
     keys +
     `<rect x="108" y="356" width="264" height="10" rx="5" fill="${p.light}" opacity="0.22"/>` +
     `<path d="M96 230 C150 204 330 204 384 230" fill="none" stroke="${p.light}" stroke-width="7" stroke-linecap="round" opacity="0.35"/>`
-  )
+  );
 }
 
 function sunglasses(p: ProductPalette) {
@@ -244,7 +247,7 @@ function sunglasses(p: ProductPalette) {
     `<path d="M306 220 L342 262 M324 214 L366 266" fill="none" stroke="${p.light}" stroke-width="7" stroke-linecap="round" opacity="0.3"/>` +
     `<circle cx="104" cy="218" r="6" fill="${p.accent}"/>` +
     `<circle cx="376" cy="218" r="6" fill="${p.accent}"/>`
-  )
+  );
 }
 
 function backpack(p: ProductPalette) {
@@ -258,7 +261,7 @@ function backpack(p: ProductPalette) {
     `<rect x="196" y="204" width="20" height="26" rx="7" fill="${p.accent}"/>` +
     `<rect x="264" y="204" width="20" height="26" rx="7" fill="${p.accent}"/>` +
     `<rect x="162" y="176" width="11" height="170" rx="5" fill="${p.light}" opacity="0.25"/>`
-  )
+  );
 }
 
 function tote(p: ProductPalette) {
@@ -270,7 +273,7 @@ function tote(p: ProductPalette) {
     `<rect x="198" y="282" width="84" height="72" rx="14" fill="${p.accent}" opacity="0.75"/>` +
     `<circle cx="240" cy="318" r="14" fill="${p.light}" opacity="0.45"/>` +
     `<rect x="172" y="238" width="10" height="110" rx="5" fill="${p.light}" opacity="0.25"/>`
-  )
+  );
 }
 
 function cap(p: ProductPalette) {
@@ -282,7 +285,7 @@ function cap(p: ProductPalette) {
     `<path d="M252 168 C230 198 212 234 208 280 M252 168 C266 204 274 240 276 284" fill="none" stroke="${p.dark}" stroke-width="4" opacity="0.32"/>` +
     `<path d="M222 220 C240 208 264 208 282 220" fill="none" stroke="${p.accent}" stroke-width="8" stroke-linecap="round" opacity="0.85"/>` +
     `<path d="M184 230 C194 202 214 184 238 176" fill="none" stroke="${p.light}" stroke-width="7" stroke-linecap="round" opacity="0.3"/>`
-  )
+  );
 }
 
 function candle(p: ProductPalette) {
@@ -297,7 +300,7 @@ function candle(p: ProductPalette) {
     `<rect x="194" y="306" width="92" height="6" rx="3" fill="${p.main}" opacity="0.7"/>` +
     `<rect x="208" y="320" width="64" height="4" rx="2" fill="${p.dark}" opacity="0.35"/>` +
     `<rect x="184" y="256" width="9" height="92" rx="4" fill="${p.light}" opacity="0.3"/>`
-  )
+  );
 }
 
 function plant(p: ProductPalette) {
@@ -312,7 +315,7 @@ function plant(p: ProductPalette) {
     `<ellipse cx="240" cy="292" rx="74" ry="11" fill="${p.dark}" opacity="0.6"/>` +
     `<path d="M166 318 H314 L296 390 C294 398 288 402 280 402 H200 C192 402 186 398 184 390 Z" fill="url(#body)"/>` +
     `<rect x="184" y="334" width="10" height="48" rx="5" fill="${p.light}" opacity="0.25"/>`
-  )
+  );
 }
 
 function bottle(p: ProductPalette) {
@@ -325,7 +328,7 @@ function bottle(p: ProductPalette) {
     `<rect x="202" y="166" width="12" height="168" rx="6" fill="${p.light}" opacity="0.35"/>` +
     `<rect x="194" y="378" width="92" height="14" rx="7" fill="${p.dark}" opacity="0.35"/>` +
     `<path d="M274 194 H286 M274 212 H286 M274 314 H286" fill="none" stroke="${p.light}" stroke-width="4" stroke-linecap="round" opacity="0.45"/>`
-  )
+  );
 }
 
 function perfume(p: ProductPalette) {
@@ -341,7 +344,7 @@ function perfume(p: ProductPalette) {
     `<rect x="202" y="242" width="76" height="64" rx="14" fill="${p.light}" opacity="0.9"/>` +
     `<rect x="218" y="260" width="44" height="7" rx="4" fill="${p.main}" opacity="0.75"/>` +
     `<circle cx="240" cy="282" r="8" fill="${p.accent}" opacity="0.8"/>`
-  )
+  );
 }
 
 function lipstick(p: ProductPalette) {
@@ -353,7 +356,7 @@ function lipstick(p: ProductPalette) {
     `<path d="M226 210 V192 C226 176 232 162 240 154" fill="none" stroke="${p.light}" stroke-width="5" stroke-linecap="round" opacity="0.4"/>` +
     `<rect x="212" y="290" width="9" height="88" rx="4" fill="${p.light}" opacity="0.32"/>` +
     `<circle cx="312" cy="360" r="20" fill="${p.dark}" opacity="0.35"/>`
-  )
+  );
 }
 
 function cream(p: ProductPalette) {
@@ -366,7 +369,7 @@ function cream(p: ProductPalette) {
     `<rect x="196" y="292" width="88" height="7" rx="4" fill="${p.main}" opacity="0.72"/>` +
     `<rect x="210" y="306" width="60" height="5" rx="3" fill="${p.dark}" opacity="0.35"/>` +
     `<rect x="178" y="262" width="9" height="70" rx="4" fill="${p.light}" opacity="0.3"/>`
-  )
+  );
 }
 
 function earbuds(p: ProductPalette) {
@@ -383,7 +386,7 @@ function earbuds(p: ProductPalette) {
     `<path d="M150 270 H330" fill="none" stroke="${p.dark}" stroke-width="4" opacity="0.4"/>` +
     `<circle cx="240" cy="300" r="7" fill="${p.accent}"/>` +
     `<rect x="164" y="270" width="11" height="54" rx="5" fill="${p.light}" opacity="0.28"/>`
-  )
+  );
 }
 
 function powerbank(p: ProductPalette) {
@@ -397,19 +400,19 @@ function powerbank(p: ProductPalette) {
     `<rect x="258" y="202" width="16" height="8" rx="4" fill="${p.light}" opacity="0.4"/>` +
     `<path d="M250 244 L214 312 H242 L230 358 L274 286 H244 Z" fill="${p.accent}"/>` +
     `<rect x="170" y="190" width="10" height="144" rx="5" fill="${p.light}" opacity="0.28"/>`
-  )
+  );
 }
 
 function watch(p: ProductPalette) {
-  let ticks = ''
+  let ticks = "";
   for (let index = 0; index < 12; index += 1) {
-    const long = index % 3 === 0
+    const long = index % 3 === 0;
     ticks +=
       `<g transform="rotate(${index * 30} 240 240)">` +
       `<rect x="238" y="${long ? 180 : 186}" width="4" height="${long ? 16 : 9}" rx="2" fill="${p.dark}" opacity="${
-        long ? '0.75' : '0.4'
+        long ? "0.75" : "0.4"
       }"/>` +
-      '</g>'
+      "</g>";
   }
   return (
     `<rect x="202" y="96" width="76" height="112" rx="24" fill="${p.dark}"/>` +
@@ -422,7 +425,7 @@ function watch(p: ProductPalette) {
     `<circle cx="240" cy="240" r="8" fill="${p.accent}"/>` +
     `<rect x="324" y="226" width="15" height="28" rx="6" fill="${p.dark}"/>` +
     `<path d="M176 196 C188 172 212 160 238 158" fill="none" stroke="${p.light}" stroke-width="8" stroke-linecap="round" opacity="0.45"/>`
-  )
+  );
 }
 
 function cushion(p: ProductPalette) {
@@ -432,7 +435,7 @@ function cushion(p: ProductPalette) {
     `<circle cx="240" cy="248" r="11" fill="${p.dark}" opacity="0.5"/>` +
     `<path d="M240 248 L188 208 M240 248 L292 208 M240 248 L188 288 M240 248 L292 288" fill="none" stroke="${p.dark}" stroke-width="3" stroke-linecap="round" opacity="0.22"/>` +
     `<path d="M166 196 C168 230 168 266 166 300" fill="none" stroke="${p.light}" stroke-width="9" stroke-linecap="round" opacity="0.25"/>`
-  )
+  );
 }
 
 function notebook(p: ProductPalette) {
@@ -446,7 +449,7 @@ function notebook(p: ProductPalette) {
     `<rect x="190" y="182" width="86" height="56" rx="10" fill="${p.light}" opacity="0.28"/>` +
     `<rect x="204" y="198" width="58" height="6" rx="3" fill="${p.light}" opacity="0.7"/>` +
     `<rect x="172" y="156" width="8" height="150" rx="4" fill="${p.light}" opacity="0.25"/>`
-  )
+  );
 }
 
 function milk(p: ProductPalette) {
@@ -460,7 +463,7 @@ function milk(p: ProductPalette) {
     `<rect x="214" y="280" width="52" height="6" rx="3" fill="${p.dark}" opacity="0.35"/>` +
     `<circle cx="240" cy="308" r="11" fill="${p.accent}" opacity="0.85"/>` +
     `<rect x="180" y="200" width="9" height="168" rx="4" fill="${p.light}" opacity="0.35"/>`
-  )
+  );
 }
 
 function bread(p: ProductPalette) {
@@ -472,7 +475,7 @@ function bread(p: ProductPalette) {
     `<rect x="208" y="294" width="64" height="7" rx="4" fill="${p.light}" opacity="0.85"/>` +
     `<rect x="220" y="308" width="40" height="5" rx="3" fill="${p.dark}" opacity="0.35"/>` +
     `<path d="M146 316 C150 268 166 224 194 196" fill="none" stroke="${p.light}" stroke-width="8" stroke-linecap="round" opacity="0.3"/>`
-  )
+  );
 }
 
 function fruit(p: ProductPalette) {
@@ -485,7 +488,7 @@ function fruit(p: ProductPalette) {
     `<path d="M220 196 C240 178 264 182 276 196 C258 214 234 214 220 196 Z" fill="${p.accent}"/>` +
     `<path d="M154 276 C156 252 170 238 190 234" fill="none" stroke="${p.light}" stroke-width="8" stroke-linecap="round" opacity="0.4"/>` +
     `<circle cx="160" cy="316" r="8" fill="${p.light}" opacity="0.25"/>`
-  )
+  );
 }
 
 function pack(p: ProductPalette) {
@@ -498,99 +501,102 @@ function pack(p: ProductPalette) {
     `<rect x="194" y="276" width="92" height="7" rx="4" fill="${p.main}" opacity="0.72"/>` +
     `<rect x="208" y="290" width="64" height="5" rx="3" fill="${p.dark}" opacity="0.35"/>` +
     `<path d="M158 190 L160 334" fill="none" stroke="${p.light}" stroke-width="9" stroke-linecap="round" opacity="0.3"/>`
-  )
+  );
 }
 
-export function productArt(shape: ProductArtShape, palette: ProductPalette): string {
-  let art: string
+export function productArt(
+  shape: ProductArtShape,
+  palette: ProductPalette,
+): string {
+  let art: string;
   switch (shape) {
-    case 'headphones':
-      art = headphones(palette)
-      break
-    case 'shirt':
-      art = shirt(palette)
-      break
-    case 'lamp':
-      art = lamp(palette)
-      break
-    case 'serum':
-      art = serum(palette)
-      break
-    case 'smartwatch':
-      art = smartwatch(palette)
-      break
-    case 'blanket':
-      art = blanket(palette)
-      break
-    case 'sneaker':
-      art = sneaker(palette)
-      break
-    case 'mug':
-      art = mug(palette)
-      break
-    case 'speaker':
-      art = speaker(palette)
-      break
-    case 'keyboard':
-      art = keyboard(palette)
-      break
-    case 'sunglasses':
-      art = sunglasses(palette)
-      break
-    case 'backpack':
-      art = backpack(palette)
-      break
-    case 'tote':
-      art = tote(palette)
-      break
-    case 'cap':
-      art = cap(palette)
-      break
-    case 'candle':
-      art = candle(palette)
-      break
-    case 'plant':
-      art = plant(palette)
-      break
-    case 'bottle':
-      art = bottle(palette)
-      break
-    case 'perfume':
-      art = perfume(palette)
-      break
-    case 'lipstick':
-      art = lipstick(palette)
-      break
-    case 'cream':
-      art = cream(palette)
-      break
-    case 'earbuds':
-      art = earbuds(palette)
-      break
-    case 'powerbank':
-      art = powerbank(palette)
-      break
-    case 'watch':
-      art = watch(palette)
-      break
-    case 'cushion':
-      art = cushion(palette)
-      break
-    case 'milk':
-      art = milk(palette)
-      break
-    case 'bread':
-      art = bread(palette)
-      break
-    case 'fruit':
-      art = fruit(palette)
-      break
-    case 'pack':
-      art = pack(palette)
-      break
+    case "headphones":
+      art = headphones(palette);
+      break;
+    case "shirt":
+      art = shirt(palette);
+      break;
+    case "lamp":
+      art = lamp(palette);
+      break;
+    case "serum":
+      art = serum(palette);
+      break;
+    case "smartwatch":
+      art = smartwatch(palette);
+      break;
+    case "blanket":
+      art = blanket(palette);
+      break;
+    case "sneaker":
+      art = sneaker(palette);
+      break;
+    case "mug":
+      art = mug(palette);
+      break;
+    case "speaker":
+      art = speaker(palette);
+      break;
+    case "keyboard":
+      art = keyboard(palette);
+      break;
+    case "sunglasses":
+      art = sunglasses(palette);
+      break;
+    case "backpack":
+      art = backpack(palette);
+      break;
+    case "tote":
+      art = tote(palette);
+      break;
+    case "cap":
+      art = cap(palette);
+      break;
+    case "candle":
+      art = candle(palette);
+      break;
+    case "plant":
+      art = plant(palette);
+      break;
+    case "bottle":
+      art = bottle(palette);
+      break;
+    case "perfume":
+      art = perfume(palette);
+      break;
+    case "lipstick":
+      art = lipstick(palette);
+      break;
+    case "cream":
+      art = cream(palette);
+      break;
+    case "earbuds":
+      art = earbuds(palette);
+      break;
+    case "powerbank":
+      art = powerbank(palette);
+      break;
+    case "watch":
+      art = watch(palette);
+      break;
+    case "cushion":
+      art = cushion(palette);
+      break;
+    case "milk":
+      art = milk(palette);
+      break;
+    case "bread":
+      art = bread(palette);
+      break;
+    case "fruit":
+      art = fruit(palette);
+      break;
+    case "pack":
+      art = pack(palette);
+      break;
     default:
-      art = notebook(palette)
+      art = notebook(palette);
   }
 
-  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(frame(palette, art))}`
+  return `data:image/svg+xml;charset=utf-8,${encodeURIComponent(frame(palette, art))}`;
 }

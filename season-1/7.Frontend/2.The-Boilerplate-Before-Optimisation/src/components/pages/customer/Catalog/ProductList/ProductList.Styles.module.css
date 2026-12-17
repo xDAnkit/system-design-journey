@@ -22,7 +22,7 @@
 }
 
 .hero::after {
-  content: '';
+  content: "";
   position: absolute;
   top: calc(var(--space-8) * -2);
   right: calc(var(--space-8) * -2);
@@ -80,7 +80,7 @@
 }
 
 .heroPoints li::before {
-  content: '✓';
+  content: "✓";
   color: var(--color-success);
   font-weight: var(--weight-bold);
 }
