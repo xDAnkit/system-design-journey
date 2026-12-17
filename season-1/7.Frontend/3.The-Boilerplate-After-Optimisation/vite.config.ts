@@ -7,7 +7,8 @@ import { defineConfig, type Plugin } from "vite";
 
 const COMPRESSIBLE =
   /^(text\/|application\/(javascript|json|xml|wasm)|image\/svg\+xml)/i;
-const BINARY_FILE = /\.(webp|png|jpe?g|gif|ico|woff2?|ttf|otf|mp4|webm|pdf|zip)$/i;
+const BINARY_FILE =
+  /\.(webp|png|jpe?g|gif|ico|woff2?|ttf|otf|mp4|webm|pdf|zip)$/i;
 
 function lowerCaseKeys(headers: OutgoingHttpHeaders): OutgoingHttpHeaders {
   const result: OutgoingHttpHeaders = {};
@@ -72,7 +73,11 @@ function gzipDevPlugin(): Plugin {
           return res;
         }) as typeof res.writeHead;
 
-        res.write = ((chunk: unknown, encoding?: unknown, callback?: unknown) => {
+        res.write = ((
+          chunk: unknown,
+          encoding?: unknown,
+          callback?: unknown,
+        ) => {
           const buffer = toBuffer(chunk, encoding);
           if (buffer) chunks.push(buffer);
           if (typeof encoding === "function") {
@@ -83,7 +88,11 @@ function gzipDevPlugin(): Plugin {
           return true;
         }) as typeof res.write;
 
-        res.end = ((chunk?: unknown, encoding?: unknown, callback?: unknown) => {
+        res.end = ((
+          chunk?: unknown,
+          encoding?: unknown,
+          callback?: unknown,
+        ) => {
           let done: (() => void) | undefined;
           if (typeof chunk === "function") {
             done = chunk as () => void;
@@ -115,7 +124,9 @@ function gzipDevPlugin(): Plugin {
             headers["content-length"] = String(body.length);
             const vary = String(headers.vary ?? "");
             if (!/\baccept-encoding\b/i.test(vary)) {
-              headers.vary = vary ? `${vary}, Accept-Encoding` : "Accept-Encoding";
+              headers.vary = vary
+                ? `${vary}, Accept-Encoding`
+                : "Accept-Encoding";
             }
           }
 
@@ -160,8 +171,9 @@ function minifyHtml(html: string): string {
     .replace(/<!--[\s\S]*?-->/g, "")
     .replace(/\s+/g, " ")
     .replace(/>\s+</g, "><")
-    .replace(/@@HTML_BLOCK_(\d+)@@/g, (_, index: string) =>
-      blocks[Number(index)],
+    .replace(
+      /@@HTML_BLOCK_(\d+)@@/g,
+      (_, index: string) => blocks[Number(index)],
     )
     .trim();
 }

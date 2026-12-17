@@ -4,19 +4,19 @@ The step list every feature follows, human or agent.
 
 ## Where does my code go
 
-| I am adding | Layer | Folder |
-|---|---|---|
-| a small visual unit | atom | `components/atoms/X/` |
-| two or three atoms together | molecule | `components/molecules/X/` |
-| a page section, maybe with data | organism | `components/organisms/X/` |
-| a page skeleton with slots | template | `components/templates/X/` |
-| a screen with a URL | page | `components/pages/<area>/X/` |
-| an API call | service | `services/<domain>/` |
-| shared state | context | `context/X/` |
-| reusable stateful logic | hook | `hooks/useX/` |
-| a pure function | util | `utils/<domain>/` |
-| fake data | mock | `mocks/<domain>.mock.ts` |
-| a shared type | type | `types/<name>.types.ts` |
+| I am adding                     | Layer    | Folder                       |
+| ------------------------------- | -------- | ---------------------------- |
+| a small visual unit             | atom     | `components/atoms/X/`        |
+| two or three atoms together     | molecule | `components/molecules/X/`    |
+| a page section, maybe with data | organism | `components/organisms/X/`    |
+| a page skeleton with slots      | template | `components/templates/X/`    |
+| a screen with a URL             | page     | `components/pages/<area>/X/` |
+| an API call                     | service  | `services/<domain>/`         |
+| shared state                    | context  | `context/X/`                 |
+| reusable stateful logic         | hook     | `hooks/useX/`                |
+| a pure function                 | util     | `utils/<domain>/`            |
+| fake data                       | mock     | `mocks/<domain>.mock.ts`     |
+| a shared type                   | type     | `types/<name>.types.ts`      |
 
 ## The ten steps
 
@@ -33,18 +33,18 @@ The step list every feature follows, human or agent.
 
 ## Worked example: coupon code box
 
-| Step | File | Change |
-|---|---|---|
-| 1 | `docs/04-components.md` | check for an existing coupon field, none |
-| 2 | layer | molecule for the field, page for the result |
-| 3 | `docs/templates/molecule.md` | copy |
-| 4 | `components/molecules/CouponField/` | five files |
-| 5 | `CouponField.Types.ts` | `code`, `onApply`, `status` |
-| 6 | `services/coupon/` plus `mocks/coupons.mock.ts` | `validateCoupon` |
-| 7 | `pages/customer/Cart/Cart.Slice.ts` | store the result |
-| 8 | route | none, `/cart` exists |
-| 9 | `docs/04-components.md` | new row, status `skeleton` |
-| 10 | checks | all four commands |
+| Step | File                                            | Change                                      |
+| ---- | ----------------------------------------------- | ------------------------------------------- |
+| 1    | `docs/04-components.md`                         | check for an existing coupon field, none    |
+| 2    | layer                                           | molecule for the field, page for the result |
+| 3    | `docs/templates/molecule.md`                    | copy                                        |
+| 4    | `components/molecules/CouponField/`             | five files                                  |
+| 5    | `CouponField.Types.ts`                          | `code`, `onApply`, `status`                 |
+| 6    | `services/coupon/` plus `mocks/coupons.mock.ts` | `validateCoupon`                            |
+| 7    | `pages/customer/Cart/Cart.Slice.ts`             | store the result                            |
+| 8    | route                                           | none, `/cart` exists                        |
+| 9    | `docs/04-components.md`                         | new row, status `skeleton`                  |
+| 10   | checks                                          | all four commands                           |
 
 ## Build output
 
@@ -54,15 +54,15 @@ The step list every feature follows, human or agent.
 
 ## Do not
 
-| Do not | Why |
-|---|---|
-| call `axios` in a component | one interceptor, one refresh path |
-| read `localStorage` in a component | one storage contract |
-| import a page from a page | duplicated state, broken lazy load |
-| skip a layer for speed | next feature copies the shortcut |
-| hardcode a color | dark mode breaks |
-| add a folder without a barrel | imports get deep and brittle |
-| add a component without a registry row | the next person builds it again |
+| Do not                                 | Why                                |
+| -------------------------------------- | ---------------------------------- |
+| call `axios` in a component            | one interceptor, one refresh path  |
+| read `localStorage` in a component     | one storage contract               |
+| import a page from a page              | duplicated state, broken lazy load |
+| skip a layer for speed                 | next feature copies the shortcut   |
+| hardcode a color                       | dark mode breaks                   |
+| add a folder without a barrel          | imports get deep and brittle       |
+| add a component without a registry row | the next person builds it again    |
 
 ## Definition of done
 

@@ -88,7 +88,8 @@ function imageAsset(sourceUrl: string): ApiImage {
   const fileName = sourceUrl.split("/").pop();
   if (!fileName) return defaultImage();
 
-  const found: { tier: string; url: string; width: number; height: number }[] = [];
+  const found: { tier: string; url: string; width: number; height: number }[] =
+    [];
   for (const tier of TIERS) {
     const url = `${IMAGE_ROOT}/${tier}/${fileName}`;
     const abs = join(PUBLIC_DIR, url);
@@ -100,7 +101,8 @@ function imageAsset(sourceUrl: string): ApiImage {
   if (found.length === 0) return defaultImage();
 
   found.sort((a, b) => a.width - b.width);
-  const fallback = found.find((item) => item.tier === "compressed") ?? found[found.length - 1];
+  const fallback =
+    found.find((item) => item.tier === "compressed") ?? found[found.length - 1];
   return {
     src: fallback.url,
     width: fallback.width,
@@ -175,7 +177,9 @@ writeJson("products.json", {
 
 for (const product of apiProducts) {
   const related = apiProducts
-    .filter((item) => item.category === product.category && item.id !== product.id)
+    .filter(
+      (item) => item.category === product.category && item.id !== product.id,
+    )
     .slice(0, 4);
   writeJson(`products/${product.id}.json`, { product, related });
 }

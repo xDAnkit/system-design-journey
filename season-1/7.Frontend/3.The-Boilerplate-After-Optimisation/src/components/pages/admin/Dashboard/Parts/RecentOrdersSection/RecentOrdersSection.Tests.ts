@@ -5,4 +5,4 @@
  * TODO: enable when vitest is installed
  */
 
-export {}
+export {};

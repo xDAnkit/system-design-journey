@@ -89,10 +89,7 @@ export function TestimonialsSection({ load }: TestimonialsSectionProps) {
           <div className={styles.testimonialScore}>
             <span className={styles.testimonialScoreValue}>4.8</span>
             <span className={styles.testimonialScoreMeta}>
-              <span
-                className={styles.testimonialScoreStars}
-                aria-hidden="true"
-              >
+              <span className={styles.testimonialScoreStars} aria-hidden="true">
                 ★★★★★
               </span>
               <span>Verified buyer rating</span>

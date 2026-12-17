@@ -24,9 +24,7 @@ export function LazyVisible<P extends object>({
     rootMargin: "0px",
     threshold: 0.01,
   });
-  const [Loaded, setLoaded] = useState<ComponentType<P> | null>(() =>
-    cached(),
-  );
+  const [Loaded, setLoaded] = useState<ComponentType<P> | null>(() => cached());
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {

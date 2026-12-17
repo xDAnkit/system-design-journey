@@ -54,8 +54,7 @@ for (const file of files) {
   const gzip = gzipSync(raw, { level: zlibConstants.Z_BEST_COMPRESSION });
   const brotli = brotliCompressSync(raw, {
     params: {
-      [zlibConstants.BROTLI_PARAM_QUALITY]:
-        zlibConstants.BROTLI_MAX_QUALITY,
+      [zlibConstants.BROTLI_PARAM_QUALITY]: zlibConstants.BROTLI_MAX_QUALITY,
       [zlibConstants.BROTLI_PARAM_MODE]: zlibConstants.BROTLI_MODE_TEXT,
     },
   });
@@ -87,9 +86,7 @@ for (const row of rows.slice(0, 10)) {
 }
 
 const gzipPct = rawTotal ? Math.round((1 - gzipTotal / rawTotal) * 100) : 0;
-const brotliPct = rawTotal
-  ? Math.round((1 - brotliTotal / rawTotal) * 100)
-  : 0;
+const brotliPct = rawTotal ? Math.round((1 - brotliTotal / rawTotal) * 100) : 0;
 
 console.log(
   `Compressed ${files.length} files: raw ${rawTotal} B -> gzip ${gzipTotal} B (-${gzipPct}%), br ${brotliTotal} B (-${brotliPct}%)`,
