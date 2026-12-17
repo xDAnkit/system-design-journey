@@ -1,0 +1,15 @@
+export const colors = {
+  brand: "#0c831f",
+  brandStrong: "#086b19",
+  accent: "#f8cb46",
+  accentStrong: "#a16207",
+  success: "#0c831f",
+  warning: "#b45309",
+  danger: "#dc2626",
+  ink: "#1c2a1f",
+  inkMuted: "#5b6b60",
+  line: "#e1e8e1",
+  surface: "#ffffff",
+  surfaceAlt: "#f4f7f3",
+  onAccent: "#16241b",
+} as const;

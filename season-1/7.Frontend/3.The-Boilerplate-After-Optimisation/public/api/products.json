@@ -1,0 +1,7571 @@
+{
+  "items": [
+    {
+      "id": "p1",
+      "name": "Aurora Wireless Headphones",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 4999,
+      "compareAt": 7999,
+      "rating": 4.6,
+      "reviewCount": 1284,
+      "image": {
+        "src": "/compressed-images/compressed/headphones.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/headphones.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/headphones.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "wireless",
+        "bluetooth",
+        "over ear",
+        "audio",
+        "music"
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Terra Cotton Shirt",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1299,
+      "compareAt": 1899,
+      "rating": 4.3,
+      "reviewCount": 342,
+      "image": {
+        "src": "/compressed-images/compressed/shirt.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/shirt.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/shirt.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "cotton",
+        "shirt",
+        "clothing",
+        "top",
+        "casual"
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "Halo Desk Lamp",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 2450,
+      "rating": 4.7,
+      "reviewCount": 210,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "desk",
+        "lamp",
+        "light",
+        "study",
+        "table"
+      ]
+    },
+    {
+      "id": "p4",
+      "name": "Glow Serum 30ml",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 899,
+      "compareAt": 1199,
+      "rating": 4.1,
+      "reviewCount": 876,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "serum",
+        "skincare",
+        "face",
+        "glow",
+        "vitamin"
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "Pulse Smart Watch",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 8999,
+      "rating": 4.5,
+      "reviewCount": 2310,
+      "image": {
+        "src": "/compressed-images/compressed/watch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/watch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/watch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "smartwatch",
+        "watch",
+        "fitness",
+        "tracker",
+        "wearable"
+      ]
+    },
+    {
+      "id": "p6",
+      "name": "Weave Throw Blanket",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 1750,
+      "rating": 4.4,
+      "reviewCount": 98,
+      "image": {
+        "src": "/compressed-images/compressed/bedding.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bedding.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bedding.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "blanket",
+        "throw",
+        "bed",
+        "sofa",
+        "warm"
+      ]
+    },
+    {
+      "id": "p7",
+      "name": "Daily Canvas Sneakers",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 2999,
+      "compareAt": 3999,
+      "rating": 4.2,
+      "reviewCount": 560,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "shoes",
+        "sneakers",
+        "canvas",
+        "footwear",
+        "casual"
+      ]
+    },
+    {
+      "id": "p8",
+      "name": "Clay Mug Set of 2",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 749,
+      "rating": 4.8,
+      "reviewCount": 64,
+      "image": {
+        "src": "/compressed-images/compressed/mug.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/mug.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/mug.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": false,
+      "keywords": [
+        "mug",
+        "cup",
+        "coffee",
+        "tea",
+        "ceramic"
+      ]
+    },
+    {
+      "id": "p9",
+      "name": "Echo Mini Speaker",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 2499,
+      "compareAt": 3299,
+      "rating": 4.4,
+      "reviewCount": 742,
+      "image": {
+        "src": "/compressed-images/compressed/speaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/speaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/speaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "speaker",
+        "bluetooth",
+        "wireless",
+        "sound",
+        "music"
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "Terra Mechanical Keyboard",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 5499,
+      "compareAt": 6499,
+      "rating": 4.6,
+      "reviewCount": 418,
+      "image": {
+        "src": "/compressed-images/compressed/keyboard.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/keyboard.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/keyboard.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "keyboard",
+        "mechanical",
+        "typing",
+        "desk",
+        "computer"
+      ]
+    },
+    {
+      "id": "p11",
+      "name": "Nimbus Wireless Earbuds",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 3299,
+      "compareAt": 4499,
+      "rating": 4.3,
+      "reviewCount": 1208,
+      "image": {
+        "src": "/compressed-images/compressed/earbuds.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/earbuds.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/earbuds.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "earbuds",
+        "wireless",
+        "bluetooth",
+        "audio",
+        "music"
+      ]
+    },
+    {
+      "id": "p12",
+      "name": "Flux Power Bank 20000mAh",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 1999,
+      "compareAt": 2599,
+      "rating": 4.2,
+      "reviewCount": 654,
+      "image": {
+        "src": "/compressed-images/compressed/powerbank.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/powerbank.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/powerbank.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "power bank",
+        "charger",
+        "battery",
+        "portable",
+        "usb"
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "Slate Aviator Sunglasses",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 1699,
+      "compareAt": 2299,
+      "rating": 4.4,
+      "reviewCount": 286,
+      "image": {
+        "src": "/compressed-images/compressed/sunglasses.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sunglasses.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sunglasses.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "sunglasses",
+        "shades",
+        "aviator",
+        "eyewear"
+      ]
+    },
+    {
+      "id": "p14",
+      "name": "Voyager Canvas Backpack",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 2799,
+      "compareAt": 3599,
+      "rating": 4.5,
+      "reviewCount": 388,
+      "image": {
+        "src": "/compressed-images/compressed/backpack.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/backpack.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/backpack.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "backpack",
+        "bag",
+        "travel",
+        "college",
+        "canvas"
+      ]
+    },
+    {
+      "id": "p15",
+      "name": "Everyday Tote Bag",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 999,
+      "compareAt": 1399,
+      "rating": 4.2,
+      "reviewCount": 214,
+      "image": {
+        "src": "/compressed-images/compressed/bag.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bag.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bag.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "tote",
+        "bag",
+        "shopping",
+        "canvas",
+        "carry"
+      ]
+    },
+    {
+      "id": "p16",
+      "name": "Weekend Baseball Cap",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 799,
+      "rating": 4.1,
+      "reviewCount": 176,
+      "image": {
+        "src": "/compressed-images/compressed/beanie.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/beanie.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/beanie.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": false,
+      "keywords": [
+        "cap",
+        "hat",
+        "baseball",
+        "outdoor",
+        "sun"
+      ]
+    },
+    {
+      "id": "p17",
+      "name": "Classic Leather Watch",
+      "brand": "Kinetik",
+      "category": "fashion",
+      "price": 5999,
+      "compareAt": 7499,
+      "rating": 4.7,
+      "reviewCount": 512,
+      "image": {
+        "src": "/compressed-images/compressed/watch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/watch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/watch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "watch",
+        "analog",
+        "leather",
+        "classic",
+        "wrist"
+      ]
+    },
+    {
+      "id": "p18",
+      "name": "Terra Ceramic Planter",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1199,
+      "compareAt": 1599,
+      "rating": 4.5,
+      "reviewCount": 132,
+      "image": {
+        "src": "/compressed-images/compressed/plant.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/plant.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/plant.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "planter",
+        "plant",
+        "pot",
+        "ceramic",
+        "garden"
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "Amber Soy Candle",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 899,
+      "compareAt": 1199,
+      "rating": 4.6,
+      "reviewCount": 442,
+      "image": {
+        "src": "/compressed-images/compressed/candle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/candle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/candle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "candle",
+        "soy",
+        "aroma",
+        "home",
+        "fragrance"
+      ]
+    },
+    {
+      "id": "p20",
+      "name": "Linen Cushion Cover",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 849,
+      "compareAt": 1099,
+      "rating": 4.3,
+      "reviewCount": 198,
+      "image": {
+        "src": "/compressed-images/compressed/cushion.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cushion.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cushion.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "cushion",
+        "pillow",
+        "cover",
+        "linen",
+        "sofa"
+      ]
+    },
+    {
+      "id": "p21",
+      "name": "Clear Glass Water Bottle",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 699,
+      "compareAt": 899,
+      "rating": 4.2,
+      "reviewCount": 310,
+      "image": {
+        "src": "/compressed-images/compressed/bottle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bottle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bottle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "water",
+        "bottle",
+        "glass",
+        "hydration",
+        "reusable"
+      ]
+    },
+    {
+      "id": "p22",
+      "name": "Velvet Matte Lipstick",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 749,
+      "compareAt": 999,
+      "rating": 4.4,
+      "reviewCount": 690,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "lipstick",
+        "makeup",
+        "matte",
+        "velvet",
+        "lip"
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "Bloom Eau de Parfum",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 2899,
+      "compareAt": 3799,
+      "rating": 4.5,
+      "reviewCount": 534,
+      "image": {
+        "src": "/compressed-images/compressed/perfume.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/perfume.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/perfume.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "perfume",
+        "fragrance",
+        "parfum",
+        "scent",
+        "floral"
+      ]
+    },
+    {
+      "id": "p24",
+      "name": "Dew Moisturizer Cream",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 1099,
+      "compareAt": 1399,
+      "rating": 4.3,
+      "reviewCount": 728,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "cream",
+        "moisturizer",
+        "skincare",
+        "face",
+        "hydrating"
+      ]
+    },
+    {
+      "id": "p25",
+      "name": "Soothe Hair Oil 100ml",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 649,
+      "compareAt": 849,
+      "rating": 4.1,
+      "reviewCount": 256,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": false,
+      "keywords": [
+        "hair oil",
+        "haircare",
+        "oil",
+        "scalp",
+        "nourish"
+      ]
+    },
+    {
+      "id": "p26",
+      "name": "Nova Studio Monitor Headphones",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 6499,
+      "compareAt": 8299,
+      "rating": 4.5,
+      "reviewCount": 312,
+      "image": {
+        "src": "/compressed-images/compressed/headphones.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/headphones.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/headphones.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "studio",
+        "monitor",
+        "wired",
+        "audio"
+      ]
+    },
+    {
+      "id": "p27",
+      "name": "Volt Noise Cancelling Headphones",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 12999,
+      "compareAt": 15999,
+      "rating": 4.7,
+      "reviewCount": 864,
+      "image": {
+        "src": "/compressed-images/compressed/headphones.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/headphones.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/headphones.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "noise cancelling",
+        "anc",
+        "wireless",
+        "premium"
+      ]
+    },
+    {
+      "id": "p28",
+      "name": "Pulse Air Smartwatch",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 11999,
+      "compareAt": 13999,
+      "rating": 4.6,
+      "reviewCount": 1520,
+      "image": {
+        "src": "/compressed-images/compressed/smartwatch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/smartwatch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/smartwatch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "smartwatch",
+        "amoled",
+        "fitness",
+        "calling"
+      ]
+    },
+    {
+      "id": "p29",
+      "name": "Pulse Lite Fitness Band",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 2499,
+      "compareAt": 3299,
+      "rating": 4.2,
+      "reviewCount": 980,
+      "image": {
+        "src": "/compressed-images/compressed/smartwatch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/smartwatch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/smartwatch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "fitness band",
+        "tracker",
+        "steps",
+        "health"
+      ]
+    },
+    {
+      "id": "p30",
+      "name": "Echo Boom Party Speaker",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 4499,
+      "compareAt": 5599,
+      "rating": 4.4,
+      "reviewCount": 410,
+      "image": {
+        "src": "/compressed-images/compressed/speaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/speaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/speaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "party",
+        "bluetooth",
+        "bass",
+        "speaker"
+      ]
+    },
+    {
+      "id": "p31",
+      "name": "Echo Soundbar 2.1",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 7999,
+      "compareAt": 9999,
+      "rating": 4.5,
+      "reviewCount": 287,
+      "image": {
+        "src": "/compressed-images/compressed/speaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/speaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/speaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "soundbar",
+        "tv",
+        "home theatre",
+        "audio"
+      ]
+    },
+    {
+      "id": "p32",
+      "name": "Kinetik 65W GaN Charger",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 1799,
+      "compareAt": 2299,
+      "rating": 4.4,
+      "reviewCount": 733,
+      "image": {
+        "src": "/compressed-images/compressed/charger.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/charger.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/charger.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "charger",
+        "gan",
+        "usb c",
+        "fast charging"
+      ]
+    },
+    {
+      "id": "p33",
+      "name": "Flux Slim Power Bank 10000mAh",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 1499,
+      "compareAt": 1899,
+      "rating": 4.3,
+      "reviewCount": 1120,
+      "image": {
+        "src": "/compressed-images/compressed/powerbank.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/powerbank.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/powerbank.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "power bank",
+        "slim",
+        "portable",
+        "battery"
+      ]
+    },
+    {
+      "id": "p34",
+      "name": "Terra TKL Mechanical Keyboard",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 6999,
+      "compareAt": 7999,
+      "rating": 4.7,
+      "reviewCount": 265,
+      "image": {
+        "src": "/compressed-images/compressed/keyboard.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/keyboard.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/keyboard.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "keyboard",
+        "tkl",
+        "mechanical",
+        "hot swap"
+      ]
+    },
+    {
+      "id": "p35",
+      "name": "Terra Low Profile Keyboard",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 4499,
+      "compareAt": 5299,
+      "rating": 4.4,
+      "reviewCount": 190,
+      "image": {
+        "src": "/compressed-images/compressed/keyboard.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/keyboard.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/keyboard.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "keyboard",
+        "low profile",
+        "wireless",
+        "desk"
+      ]
+    },
+    {
+      "id": "p36",
+      "name": "Nimbus Pro Earbuds",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 4999,
+      "compareAt": 6299,
+      "rating": 4.5,
+      "reviewCount": 1340,
+      "image": {
+        "src": "/compressed-images/compressed/earbuds.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/earbuds.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/earbuds.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "earbuds",
+        "anc",
+        "tws",
+        "bluetooth"
+      ]
+    },
+    {
+      "id": "p37",
+      "name": "Nimbus Sport Earbuds",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 2799,
+      "compareAt": 3499,
+      "rating": 4.2,
+      "reviewCount": 612,
+      "image": {
+        "src": "/compressed-images/compressed/earbuds.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/earbuds.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/earbuds.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": false,
+      "keywords": [
+        "earbuds",
+        "sport",
+        "sweatproof",
+        "workout"
+      ]
+    },
+    {
+      "id": "p38",
+      "name": "Orbit Portable Bluetooth Speaker",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 1999,
+      "compareAt": 2599,
+      "rating": 4.1,
+      "reviewCount": 534,
+      "image": {
+        "src": "/compressed-images/compressed/speaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/speaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/speaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "speaker",
+        "portable",
+        "bluetooth",
+        "travel"
+      ]
+    },
+    {
+      "id": "p39",
+      "name": "Slate Wireless Mouse",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 1299,
+      "compareAt": 1699,
+      "rating": 4.3,
+      "reviewCount": 488,
+      "image": {
+        "src": "/compressed-images/compressed/mouse.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/mouse.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/mouse.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "mouse",
+        "wireless",
+        "ergonomic",
+        "office"
+      ]
+    },
+    {
+      "id": "p40",
+      "name": "Slate Compact Webcam 1080p",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 2299,
+      "compareAt": 2899,
+      "rating": 4.2,
+      "reviewCount": 221,
+      "image": {
+        "src": "/compressed-images/compressed/webcam.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/webcam.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/webcam.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "webcam",
+        "1080p",
+        "video call",
+        "streaming"
+      ]
+    },
+    {
+      "id": "p41",
+      "name": "Pulse Smart Ring",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 14999,
+      "compareAt": 17999,
+      "rating": 4.3,
+      "reviewCount": 156,
+      "image": {
+        "src": "/compressed-images/compressed/smartwatch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/smartwatch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/smartwatch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "smart ring",
+        "sleep",
+        "health",
+        "wearable"
+      ]
+    },
+    {
+      "id": "p42",
+      "name": "Aurora Kids Headphones",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 1899,
+      "compareAt": 2399,
+      "rating": 4.1,
+      "reviewCount": 342,
+      "image": {
+        "src": "/compressed-images/compressed/headphones.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/headphones.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/headphones.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "kids",
+        "headphones",
+        "volume limit",
+        "school"
+      ]
+    },
+    {
+      "id": "p43",
+      "name": "Flux Car Charger 45W",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 999,
+      "compareAt": 1299,
+      "rating": 4,
+      "reviewCount": 410,
+      "image": {
+        "src": "/compressed-images/compressed/charger.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/charger.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/charger.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": false,
+      "keywords": [
+        "car charger",
+        "usb",
+        "fast charging",
+        "travel"
+      ]
+    },
+    {
+      "id": "p44",
+      "name": "Orbit Desk Speaker",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 3499,
+      "compareAt": 4299,
+      "rating": 4.4,
+      "reviewCount": 178,
+      "image": {
+        "src": "/compressed-images/compressed/speaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/speaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/speaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "desk",
+        "speaker",
+        "usb",
+        "minimal"
+      ]
+    },
+    {
+      "id": "p45",
+      "name": "Terra Numeric Keypad",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 1499,
+      "compareAt": 1899,
+      "rating": 4.2,
+      "reviewCount": 132,
+      "image": {
+        "src": "/compressed-images/compressed/keyboard.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/keyboard.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/keyboard.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "keypad",
+        "numeric",
+        "accounting",
+        "usb"
+      ]
+    },
+    {
+      "id": "p46",
+      "name": "Nova Gaming Headset RGB",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 4299,
+      "compareAt": 5299,
+      "rating": 4.3,
+      "reviewCount": 722,
+      "image": {
+        "src": "/compressed-images/compressed/headphones.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/headphones.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/headphones.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "gaming",
+        "headset",
+        "mic",
+        "rgb"
+      ]
+    },
+    {
+      "id": "p47",
+      "name": "Kinetik USB-C Hub 7 in 1",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 2699,
+      "compareAt": 3399,
+      "rating": 4.4,
+      "reviewCount": 356,
+      "image": {
+        "src": "/compressed-images/compressed/charger.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/charger.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/charger.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "hub",
+        "usb c",
+        "hdmi",
+        "adapter"
+      ]
+    },
+    {
+      "id": "p48",
+      "name": "Pulse GPS Sports Watch",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 9499,
+      "compareAt": 11499,
+      "rating": 4.5,
+      "reviewCount": 402,
+      "image": {
+        "src": "/compressed-images/compressed/watch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/watch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/watch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "gps",
+        "sports",
+        "running",
+        "watch"
+      ]
+    },
+    {
+      "id": "p49",
+      "name": "Orbit Smart Lamp Speaker",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 5499,
+      "compareAt": 6499,
+      "rating": 4.2,
+      "reviewCount": 98,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "smart lamp",
+        "speaker",
+        "bedside",
+        "light"
+      ]
+    },
+    {
+      "id": "p50",
+      "name": "Slate Laptop Stand Aluminium",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 1899,
+      "compareAt": 2399,
+      "rating": 4.5,
+      "reviewCount": 512,
+      "image": {
+        "src": "/compressed-images/compressed/laptop-stand.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/laptop-stand.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/laptop-stand.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "laptop stand",
+        "desk",
+        "aluminium",
+        "ergonomic"
+      ]
+    },
+    {
+      "id": "p51",
+      "name": "Flux Wireless Charging Pad",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 1399,
+      "compareAt": 1799,
+      "rating": 4.1,
+      "reviewCount": 640,
+      "image": {
+        "src": "/compressed-images/compressed/charger.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/charger.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/charger.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "wireless charger",
+        "qi",
+        "pad",
+        "phone"
+      ]
+    },
+    {
+      "id": "p52",
+      "name": "Terra Oxford Shirt",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1799,
+      "compareAt": 2399,
+      "rating": 4.4,
+      "reviewCount": 268,
+      "image": {
+        "src": "/compressed-images/compressed/shirt.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/shirt.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/shirt.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "oxford",
+        "shirt",
+        "formal",
+        "cotton"
+      ]
+    },
+    {
+      "id": "p53",
+      "name": "Terra Linen Shirt",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1999,
+      "compareAt": 2599,
+      "rating": 4.3,
+      "reviewCount": 184,
+      "image": {
+        "src": "/compressed-images/compressed/shirt.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/shirt.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/shirt.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "linen",
+        "shirt",
+        "summer",
+        "casual"
+      ]
+    },
+    {
+      "id": "p54",
+      "name": "Loom Oversized Tee",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 899,
+      "compareAt": 1199,
+      "rating": 4.1,
+      "reviewCount": 512,
+      "image": {
+        "src": "/compressed-images/compressed/shirt.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/shirt.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/shirt.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "t-shirt",
+        "oversized",
+        "cotton",
+        "casual"
+      ]
+    },
+    {
+      "id": "p55",
+      "name": "Loom Corduroy Jacket",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 3999,
+      "compareAt": 4999,
+      "rating": 4.5,
+      "reviewCount": 142,
+      "image": {
+        "src": "/compressed-images/compressed/jacket.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/jacket.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/jacket.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "jacket",
+        "corduroy",
+        "winter",
+        "layer"
+      ]
+    },
+    {
+      "id": "p56",
+      "name": "Loom Polo T-Shirt",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1299,
+      "compareAt": 1599,
+      "rating": 4.2,
+      "reviewCount": 324,
+      "image": {
+        "src": "/compressed-images/compressed/shirt.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/shirt.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/shirt.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "polo",
+        "t-shirt",
+        "collar",
+        "casual"
+      ]
+    },
+    {
+      "id": "p57",
+      "name": "Stride Runner Sneakers",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 3499,
+      "compareAt": 4499,
+      "rating": 4.5,
+      "reviewCount": 870,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "running",
+        "sneakers",
+        "sports",
+        "shoes"
+      ]
+    },
+    {
+      "id": "p58",
+      "name": "Stride Classic White Sneakers",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 2699,
+      "compareAt": 3399,
+      "rating": 4.4,
+      "reviewCount": 1024,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "white",
+        "sneakers",
+        "classic",
+        "casual"
+      ]
+    },
+    {
+      "id": "p59",
+      "name": "Stride Trail Hiking Shoes",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 4299,
+      "compareAt": 5299,
+      "rating": 4.3,
+      "reviewCount": 286,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": false,
+      "keywords": [
+        "hiking",
+        "trail",
+        "shoes",
+        "outdoor"
+      ]
+    },
+    {
+      "id": "p60",
+      "name": "Stride Slip-On Loafers",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 2299,
+      "compareAt": 2899,
+      "rating": 4.2,
+      "reviewCount": 198,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "loafers",
+        "slip on",
+        "formal",
+        "shoes"
+      ]
+    },
+    {
+      "id": "p61",
+      "name": "Stride Leather Chelsea Boots",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 4999,
+      "compareAt": 6299,
+      "rating": 4.6,
+      "reviewCount": 232,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "boots",
+        "chelsea",
+        "leather",
+        "winter"
+      ]
+    },
+    {
+      "id": "p62",
+      "name": "Stride Kids School Shoes",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 1499,
+      "compareAt": 1899,
+      "rating": 4,
+      "reviewCount": 164,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "kids",
+        "school",
+        "shoes",
+        "uniform"
+      ]
+    },
+    {
+      "id": "p63",
+      "name": "Loom Leather Wallet",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 999,
+      "compareAt": 1399,
+      "rating": 4.3,
+      "reviewCount": 446,
+      "image": {
+        "src": "/compressed-images/compressed/bag.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bag.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bag.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "wallet",
+        "leather",
+        "cards",
+        "money"
+      ]
+    },
+    {
+      "id": "p64",
+      "name": "Loom Travel Duffel Bag",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 3499,
+      "compareAt": 4299,
+      "rating": 4.4,
+      "reviewCount": 176,
+      "image": {
+        "src": "/compressed-images/compressed/bag.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bag.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bag.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "duffel",
+        "travel",
+        "bag",
+        "gym"
+      ]
+    },
+    {
+      "id": "p65",
+      "name": "Loom Laptop Backpack",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 3299,
+      "compareAt": 3999,
+      "rating": 4.5,
+      "reviewCount": 508,
+      "image": {
+        "src": "/compressed-images/compressed/backpack.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/backpack.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/backpack.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "laptop",
+        "backpack",
+        "office",
+        "travel"
+      ]
+    },
+    {
+      "id": "p66",
+      "name": "Loom Mini Sling Bag",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1199,
+      "compareAt": 1599,
+      "rating": 4.2,
+      "reviewCount": 274,
+      "image": {
+        "src": "/compressed-images/compressed/backpack.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/backpack.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/backpack.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "sling",
+        "crossbody",
+        "bag",
+        "travel"
+      ]
+    },
+    {
+      "id": "p67",
+      "name": "Loom Canvas Messenger Bag",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1999,
+      "compareAt": 2599,
+      "rating": 4.1,
+      "reviewCount": 132,
+      "image": {
+        "src": "/compressed-images/compressed/bag.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bag.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bag.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "messenger",
+        "bag",
+        "canvas",
+        "office"
+      ]
+    },
+    {
+      "id": "p68",
+      "name": "Loom Structured Handbag",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 2999,
+      "compareAt": 3799,
+      "rating": 4.4,
+      "reviewCount": 218,
+      "image": {
+        "src": "/compressed-images/compressed/bag.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bag.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bag.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "handbag",
+        "women",
+        "tote",
+        "fashion"
+      ]
+    },
+    {
+      "id": "p69",
+      "name": "Stride Aviator Polarized Sunglasses",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 2199,
+      "compareAt": 2899,
+      "rating": 4.5,
+      "reviewCount": 398,
+      "image": {
+        "src": "/compressed-images/compressed/sunglasses.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sunglasses.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sunglasses.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "polarized",
+        "aviator",
+        "sunglasses",
+        "uv"
+      ]
+    },
+    {
+      "id": "p70",
+      "name": "Stride Round Retro Sunglasses",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 1299,
+      "compareAt": 1799,
+      "rating": 4.2,
+      "reviewCount": 210,
+      "image": {
+        "src": "/compressed-images/compressed/sunglasses.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sunglasses.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sunglasses.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "round",
+        "retro",
+        "sunglasses",
+        "shades"
+      ]
+    },
+    {
+      "id": "p71",
+      "name": "Stride Sports Sunglasses",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 1899,
+      "compareAt": 2399,
+      "rating": 4.3,
+      "reviewCount": 176,
+      "image": {
+        "src": "/compressed-images/compressed/sunglasses.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sunglasses.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sunglasses.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "sports",
+        "sunglasses",
+        "cycling",
+        "running"
+      ]
+    },
+    {
+      "id": "p72",
+      "name": "Stride Cargo Joggers",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 1799,
+      "compareAt": 2299,
+      "rating": 4.2,
+      "reviewCount": 344,
+      "image": {
+        "src": "/compressed-images/compressed/pants.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/pants.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/pants.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "joggers",
+        "cargo",
+        "pants",
+        "casual"
+      ]
+    },
+    {
+      "id": "p73",
+      "name": "Stride Denim Jacket",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 3299,
+      "compareAt": 4199,
+      "rating": 4.4,
+      "reviewCount": 268,
+      "image": {
+        "src": "/compressed-images/compressed/jacket.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/jacket.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/jacket.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "denim",
+        "jacket",
+        "casual",
+        "layer"
+      ]
+    },
+    {
+      "id": "p74",
+      "name": "Loom Merino Wool Sweater",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 3499,
+      "compareAt": 4299,
+      "rating": 4.6,
+      "reviewCount": 154,
+      "image": {
+        "src": "/compressed-images/compressed/jacket.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/jacket.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/jacket.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "sweater",
+        "merino",
+        "wool",
+        "winter"
+      ]
+    },
+    {
+      "id": "p75",
+      "name": "Loom Cotton Shorts",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 999,
+      "compareAt": 1299,
+      "rating": 4,
+      "reviewCount": 286,
+      "image": {
+        "src": "/compressed-images/compressed/pants.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/pants.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/pants.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "shorts",
+        "cotton",
+        "summer",
+        "casual"
+      ]
+    },
+    {
+      "id": "p76",
+      "name": "Brightside Floor Lamp Arc",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 4999,
+      "compareAt": 5999,
+      "rating": 4.5,
+      "reviewCount": 142,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "floor lamp",
+        "arc",
+        "living room",
+        "light"
+      ]
+    },
+    {
+      "id": "p77",
+      "name": "Brightside Bedside Table Lamp",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1899,
+      "compareAt": 2399,
+      "rating": 4.3,
+      "reviewCount": 322,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "bedside",
+        "table lamp",
+        "bedroom",
+        "light"
+      ]
+    },
+    {
+      "id": "p78",
+      "name": "Brightside Smart LED Bulb Pack",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1299,
+      "compareAt": 1699,
+      "rating": 4.2,
+      "reviewCount": 640,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "bulb",
+        "smart",
+        "led",
+        "wifi"
+      ]
+    },
+    {
+      "id": "p79",
+      "name": "Brightside Wall Sconce",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1599,
+      "compareAt": 1999,
+      "rating": 4.1,
+      "reviewCount": 98,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "wall light",
+        "sconce",
+        "decor",
+        "lamp"
+      ]
+    },
+    {
+      "id": "p80",
+      "name": "Loom Cotton Bedsheet Set",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 2299,
+      "compareAt": 2899,
+      "rating": 4.4,
+      "reviewCount": 386,
+      "image": {
+        "src": "/compressed-images/compressed/bedding.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bedding.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bedding.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "bedsheet",
+        "cotton",
+        "double bed",
+        "home"
+      ]
+    },
+    {
+      "id": "p81",
+      "name": "Loom Quilted Comforter",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 3499,
+      "compareAt": 4299,
+      "rating": 4.5,
+      "reviewCount": 208,
+      "image": {
+        "src": "/compressed-images/compressed/bedding.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bedding.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bedding.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "comforter",
+        "quilt",
+        "winter",
+        "bed"
+      ]
+    },
+    {
+      "id": "p82",
+      "name": "Loom Knitted Throw",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 1499,
+      "compareAt": 1899,
+      "rating": 4.3,
+      "reviewCount": 176,
+      "image": {
+        "src": "/compressed-images/compressed/bedding.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bedding.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bedding.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "throw",
+        "knitted",
+        "sofa",
+        "warm"
+      ]
+    },
+    {
+      "id": "p83",
+      "name": "Brightside Ceramic Dinner Set",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 2999,
+      "compareAt": 3699,
+      "rating": 4.4,
+      "reviewCount": 234,
+      "image": {
+        "src": "/compressed-images/compressed/mug.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/mug.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/mug.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "dinner set",
+        "ceramic",
+        "plates",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "p84",
+      "name": "Brightside Stoneware Bowl Set",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1499,
+      "compareAt": 1899,
+      "rating": 4.2,
+      "reviewCount": 152,
+      "image": {
+        "src": "/compressed-images/compressed/mug.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/mug.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/mug.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "bowl",
+        "stoneware",
+        "kitchen",
+        "dining"
+      ]
+    },
+    {
+      "id": "p85",
+      "name": "Brightside Insulated Coffee Tumbler",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1199,
+      "compareAt": 1499,
+      "rating": 4.5,
+      "reviewCount": 712,
+      "image": {
+        "src": "/compressed-images/compressed/bottle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bottle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bottle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "tumbler",
+        "coffee",
+        "insulated",
+        "travel"
+      ]
+    },
+    {
+      "id": "p86",
+      "name": "Brightside Copper Water Bottle",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 999,
+      "compareAt": 1299,
+      "rating": 4.2,
+      "reviewCount": 274,
+      "image": {
+        "src": "/compressed-images/compressed/bottle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bottle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bottle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "copper",
+        "bottle",
+        "water",
+        "ayurveda"
+      ]
+    },
+    {
+      "id": "p87",
+      "name": "Brightside Glass Storage Jars Set",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1299,
+      "compareAt": 1699,
+      "rating": 4.3,
+      "reviewCount": 198,
+      "image": {
+        "src": "/compressed-images/compressed/bottle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bottle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bottle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "jars",
+        "glass",
+        "kitchen",
+        "storage"
+      ]
+    },
+    {
+      "id": "p88",
+      "name": "Brightside Aroma Diffuser",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 2499,
+      "compareAt": 2999,
+      "rating": 4.4,
+      "reviewCount": 432,
+      "image": {
+        "src": "/compressed-images/compressed/candle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/candle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/candle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "diffuser",
+        "aroma",
+        "essential oil",
+        "home"
+      ]
+    },
+    {
+      "id": "p89",
+      "name": "Brightside Sandalwood Incense Pack",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 499,
+      "compareAt": 699,
+      "rating": 4.1,
+      "reviewCount": 286,
+      "image": {
+        "src": "/compressed-images/compressed/candle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/candle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/candle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "incense",
+        "sandalwood",
+        "aroma",
+        "puja"
+      ]
+    },
+    {
+      "id": "p90",
+      "name": "Brightside Vanilla Jar Candle",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 749,
+      "compareAt": 999,
+      "rating": 4.4,
+      "reviewCount": 388,
+      "image": {
+        "src": "/compressed-images/compressed/candle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/candle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/candle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "candle",
+        "vanilla",
+        "jar",
+        "fragrance"
+      ]
+    },
+    {
+      "id": "p91",
+      "name": "Loom Woven Floor Rug",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 3999,
+      "compareAt": 4999,
+      "rating": 4.3,
+      "reviewCount": 118,
+      "image": {
+        "src": "/compressed-images/compressed/rug.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/rug.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/rug.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "rug",
+        "carpet",
+        "floor",
+        "woven"
+      ]
+    },
+    {
+      "id": "p92",
+      "name": "Loom Velvet Cushion Cover Set",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 1199,
+      "compareAt": 1499,
+      "rating": 4.2,
+      "reviewCount": 242,
+      "image": {
+        "src": "/compressed-images/compressed/cushion.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cushion.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cushion.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "cushion",
+        "velvet",
+        "sofa",
+        "cover"
+      ]
+    },
+    {
+      "id": "p93",
+      "name": "Loom Boho Cushion Cover",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 899,
+      "compareAt": 1199,
+      "rating": 4.1,
+      "reviewCount": 166,
+      "image": {
+        "src": "/compressed-images/compressed/cushion.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cushion.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cushion.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "cushion",
+        "boho",
+        "decor",
+        "sofa"
+      ]
+    },
+    {
+      "id": "p94",
+      "name": "Brightside Ceramic Vase",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1299,
+      "compareAt": 1699,
+      "rating": 4.3,
+      "reviewCount": 124,
+      "image": {
+        "src": "/compressed-images/compressed/plant.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/plant.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/plant.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "vase",
+        "ceramic",
+        "flowers",
+        "decor"
+      ]
+    },
+    {
+      "id": "p95",
+      "name": "Brightside Indoor Snake Plant",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 999,
+      "compareAt": 1299,
+      "rating": 4.5,
+      "reviewCount": 308,
+      "image": {
+        "src": "/compressed-images/compressed/plant.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/plant.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/plant.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "plant",
+        "snake plant",
+        "indoor",
+        "air purifying"
+      ]
+    },
+    {
+      "id": "p96",
+      "name": "Brightside Fiddle Leaf Fig Planter",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1899,
+      "compareAt": 2399,
+      "rating": 4.2,
+      "reviewCount": 96,
+      "image": {
+        "src": "/compressed-images/compressed/plant.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/plant.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/plant.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "plant",
+        "fig",
+        "planter",
+        "indoor"
+      ]
+    },
+    {
+      "id": "p97",
+      "name": "Brightside Herb Garden Kit",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1499,
+      "compareAt": 1899,
+      "rating": 4.1,
+      "reviewCount": 142,
+      "image": {
+        "src": "/compressed-images/compressed/plant.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/plant.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/plant.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "herb",
+        "garden",
+        "kit",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "p98",
+      "name": "Brightside Ceramic Coffee Mug",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 599,
+      "compareAt": 799,
+      "rating": 4.4,
+      "reviewCount": 512,
+      "image": {
+        "src": "/compressed-images/compressed/mug.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/mug.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/mug.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "mug",
+        "coffee",
+        "ceramic",
+        "cup"
+      ]
+    },
+    {
+      "id": "p99",
+      "name": "Brightside Glass Tea Pot",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1399,
+      "compareAt": 1799,
+      "rating": 4.2,
+      "reviewCount": 168,
+      "image": {
+        "src": "/compressed-images/compressed/bottle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bottle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bottle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "tea pot",
+        "glass",
+        "kitchen",
+        "tea"
+      ]
+    },
+    {
+      "id": "p100",
+      "name": "Brightside Non-Stick Frying Pan",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1699,
+      "compareAt": 2199,
+      "rating": 4.3,
+      "reviewCount": 324,
+      "image": {
+        "src": "/compressed-images/compressed/cookware.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cookware.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cookware.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "frying pan",
+        "cookware",
+        "kitchen",
+        "non stick"
+      ]
+    },
+    {
+      "id": "p101",
+      "name": "Brightside Airtight Storage Box",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 799,
+      "compareAt": 999,
+      "rating": 4,
+      "reviewCount": 208,
+      "image": {
+        "src": "/compressed-images/compressed/organizer.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/organizer.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/organizer.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "storage",
+        "box",
+        "organizer",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "p102",
+      "name": "Loom Wall Clock Minimal",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 1299,
+      "compareAt": 1699,
+      "rating": 4.4,
+      "reviewCount": 188,
+      "image": {
+        "src": "/compressed-images/compressed/clock.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/clock.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/clock.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "wall clock",
+        "minimal",
+        "decor",
+        "time"
+      ]
+    },
+    {
+      "id": "p103",
+      "name": "Brightside Bamboo Laundry Basket",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1799,
+      "compareAt": 2299,
+      "rating": 4.2,
+      "reviewCount": 112,
+      "image": {
+        "src": "/compressed-images/compressed/organizer.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/organizer.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/organizer.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "laundry",
+        "basket",
+        "bamboo",
+        "storage"
+      ]
+    },
+    {
+      "id": "p104",
+      "name": "Petal Lab Vitamin C Serum",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 1299,
+      "compareAt": 1699,
+      "rating": 4.4,
+      "reviewCount": 862,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "vitamin c",
+        "serum",
+        "brightening",
+        "skincare"
+      ]
+    },
+    {
+      "id": "p105",
+      "name": "Petal Lab Hyaluronic Serum",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 1099,
+      "compareAt": 1399,
+      "rating": 4.3,
+      "reviewCount": 640,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "hyaluronic",
+        "serum",
+        "hydration",
+        "face"
+      ]
+    },
+    {
+      "id": "p106",
+      "name": "Petal Lab Retinol Night Serum",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 1599,
+      "compareAt": 1999,
+      "rating": 4.2,
+      "reviewCount": 322,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "retinol",
+        "night",
+        "serum",
+        "anti aging"
+      ]
+    },
+    {
+      "id": "p107",
+      "name": "Petal Lab Sunscreen SPF 50",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 799,
+      "compareAt": 999,
+      "rating": 4.5,
+      "reviewCount": 1180,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "sunscreen",
+        "spf",
+        "sunblock",
+        "uv"
+      ]
+    },
+    {
+      "id": "p108",
+      "name": "Petal Lab Face Wash Gel",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 449,
+      "compareAt": 599,
+      "rating": 4.2,
+      "reviewCount": 942,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "face wash",
+        "cleanser",
+        "gel",
+        "oily skin"
+      ]
+    },
+    {
+      "id": "p109",
+      "name": "Petal Lab Night Repair Cream",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 1499,
+      "compareAt": 1899,
+      "rating": 4.4,
+      "reviewCount": 486,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "night cream",
+        "repair",
+        "moisturizer",
+        "skincare"
+      ]
+    },
+    {
+      "id": "p110",
+      "name": "Petal Lab Body Lotion Shea",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 699,
+      "compareAt": 899,
+      "rating": 4.3,
+      "reviewCount": 720,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "body lotion",
+        "shea",
+        "moisturizer",
+        "body"
+      ]
+    },
+    {
+      "id": "p111",
+      "name": "Petal Lab Rose Lip Balm",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 349,
+      "compareAt": 449,
+      "rating": 4.2,
+      "reviewCount": 534,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "lip balm",
+        "rose",
+        "lips",
+        "moisturizing"
+      ]
+    },
+    {
+      "id": "p112",
+      "name": "Petal Lab Matte Lip Gloss",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 599,
+      "compareAt": 749,
+      "rating": 4.1,
+      "reviewCount": 388,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "lip gloss",
+        "matte",
+        "makeup",
+        "lips"
+      ]
+    },
+    {
+      "id": "p113",
+      "name": "Petal Lab Liquid Eyeliner",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 499,
+      "compareAt": 649,
+      "rating": 4.3,
+      "reviewCount": 612,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "eyeliner",
+        "liquid",
+        "eye makeup",
+        "black"
+      ]
+    },
+    {
+      "id": "p114",
+      "name": "Petal Lab Kajal Pencil",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 299,
+      "compareAt": 399,
+      "rating": 4.2,
+      "reviewCount": 1024,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "kajal",
+        "pencil",
+        "eyes",
+        "makeup"
+      ]
+    },
+    {
+      "id": "p115",
+      "name": "Petal Lab Kohl Eyeliner",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 349,
+      "compareAt": 449,
+      "rating": 4.1,
+      "reviewCount": 474,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "kohl",
+        "eyeliner",
+        "eyes",
+        "makeup"
+      ]
+    },
+    {
+      "id": "p116",
+      "name": "Petal Lab Compact Powder",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 599,
+      "compareAt": 749,
+      "rating": 4.2,
+      "reviewCount": 520,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "compact",
+        "powder",
+        "makeup",
+        "oil control"
+      ]
+    },
+    {
+      "id": "p117",
+      "name": "Petal Lab Foundation Matte",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 1199,
+      "compareAt": 1499,
+      "rating": 4.3,
+      "reviewCount": 690,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "foundation",
+        "matte",
+        "makeup",
+        "base"
+      ]
+    },
+    {
+      "id": "p118",
+      "name": "Petal Lab Hair Shampoo 250ml",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 549,
+      "compareAt": 699,
+      "rating": 4.3,
+      "reviewCount": 888,
+      "image": {
+        "src": "/compressed-images/compressed/haircare.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/haircare.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/haircare.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "shampoo",
+        "haircare",
+        "hair",
+        "wash"
+      ]
+    },
+    {
+      "id": "p119",
+      "name": "Petal Lab Daily Conditioner",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 599,
+      "compareAt": 749,
+      "rating": 4.2,
+      "reviewCount": 604,
+      "image": {
+        "src": "/compressed-images/compressed/haircare.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/haircare.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/haircare.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "conditioner",
+        "hair",
+        "smooth",
+        "haircare"
+      ]
+    },
+    {
+      "id": "p120",
+      "name": "Petal Lab Hair Mask Protein",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 899,
+      "compareAt": 1099,
+      "rating": 4.4,
+      "reviewCount": 342,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "hair mask",
+        "protein",
+        "repair",
+        "haircare"
+      ]
+    },
+    {
+      "id": "p121",
+      "name": "Petal Lab Almond Body Oil",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 749,
+      "compareAt": 949,
+      "rating": 4.3,
+      "reviewCount": 286,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "body oil",
+        "almond",
+        "massage",
+        "skincare"
+      ]
+    },
+    {
+      "id": "p122",
+      "name": "Petal Lab Rose Water Toner",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 449,
+      "compareAt": 599,
+      "rating": 4.2,
+      "reviewCount": 540,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "rose water",
+        "toner",
+        "face",
+        "refreshing"
+      ]
+    },
+    {
+      "id": "p123",
+      "name": "Petal Lab Charcoal Face Mask",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 599,
+      "compareAt": 799,
+      "rating": 4.1,
+      "reviewCount": 376,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "charcoal",
+        "face mask",
+        "detox",
+        "skincare"
+      ]
+    },
+    {
+      "id": "p124",
+      "name": "Petal Lab Night Body Butter",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 899,
+      "compareAt": 1149,
+      "rating": 4.4,
+      "reviewCount": 228,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "body butter",
+        "night",
+        "moisturizer",
+        "dry skin"
+      ]
+    },
+    {
+      "id": "p125",
+      "name": "Petal Lab Hand Cream Trio",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 549,
+      "compareAt": 699,
+      "rating": 4.2,
+      "reviewCount": 194,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "hand cream",
+        "trio",
+        "moisturizer",
+        "travel"
+      ]
+    },
+    {
+      "id": "p126",
+      "name": "Nova Bass Studio Headphones",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 5499,
+      "compareAt": 6999,
+      "rating": 4.6,
+      "reviewCount": 428,
+      "image": {
+        "src": "/compressed-images/compressed/headphones.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/headphones.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/headphones.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "studio",
+        "bass",
+        "headphones",
+        "wired"
+      ]
+    },
+    {
+      "id": "p127",
+      "name": "Nova Commute ANC Earbuds",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 3999,
+      "compareAt": 4999,
+      "rating": 4.5,
+      "reviewCount": 934,
+      "image": {
+        "src": "/compressed-images/compressed/earbuds.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/earbuds.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/earbuds.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "anc",
+        "earbuds",
+        "commute",
+        "bluetooth"
+      ]
+    },
+    {
+      "id": "p128",
+      "name": "Kinetik Ultra Smartwatch",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 13999,
+      "compareAt": 16999,
+      "rating": 4.7,
+      "reviewCount": 1120,
+      "image": {
+        "src": "/compressed-images/compressed/smartwatch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/smartwatch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/smartwatch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "amoled",
+        "smartwatch",
+        "calling",
+        "premium"
+      ]
+    },
+    {
+      "id": "p129",
+      "name": "Kinetik Active Watch 2",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 7499,
+      "compareAt": 8999,
+      "rating": 4.4,
+      "reviewCount": 512,
+      "image": {
+        "src": "/compressed-images/compressed/watch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/watch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/watch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "fitness",
+        "watch",
+        "heart rate",
+        "sport"
+      ]
+    },
+    {
+      "id": "p130",
+      "name": "Nova Cinema Soundbar",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 12499,
+      "compareAt": 14999,
+      "rating": 4.6,
+      "reviewCount": 312,
+      "image": {
+        "src": "/compressed-images/compressed/speaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/speaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/speaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "soundbar",
+        "dolby",
+        "tv",
+        "home theatre"
+      ]
+    },
+    {
+      "id": "p131",
+      "name": "Nova Mini Bluetooth Speaker",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 1699,
+      "compareAt": 2199,
+      "rating": 4.2,
+      "reviewCount": 720,
+      "image": {
+        "src": "/compressed-images/compressed/speaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/speaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/speaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "mini",
+        "speaker",
+        "portable",
+        "bluetooth"
+      ]
+    },
+    {
+      "id": "p132",
+      "name": "Kinetik 100W GaN Dock",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 3499,
+      "compareAt": 4299,
+      "rating": 4.5,
+      "reviewCount": 388,
+      "image": {
+        "src": "/compressed-images/compressed/charger.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/charger.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/charger.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "gan",
+        "charger",
+        "dock",
+        "fast charging"
+      ]
+    },
+    {
+      "id": "p133",
+      "name": "Kinetik Foldable Travel Charger",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 1299,
+      "compareAt": 1699,
+      "rating": 4.2,
+      "reviewCount": 486,
+      "image": {
+        "src": "/compressed-images/compressed/charger.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/charger.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/charger.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "travel",
+        "charger",
+        "compact",
+        "usb"
+      ]
+    },
+    {
+      "id": "p134",
+      "name": "Terra 75 Percent Keyboard",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 8499,
+      "compareAt": 9999,
+      "rating": 4.7,
+      "reviewCount": 246,
+      "image": {
+        "src": "/compressed-images/compressed/keyboard.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/keyboard.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/keyboard.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "keyboard",
+        "75 percent",
+        "mechanical",
+        "rgb"
+      ]
+    },
+    {
+      "id": "p135",
+      "name": "Terra Silent Membrane Keyboard",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 2499,
+      "compareAt": 2999,
+      "rating": 4.1,
+      "reviewCount": 540,
+      "image": {
+        "src": "/compressed-images/compressed/keyboard.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/keyboard.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/keyboard.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "keyboard",
+        "silent",
+        "office",
+        "membrane"
+      ]
+    },
+    {
+      "id": "p136",
+      "name": "Nova Open Ear Headphones",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 6499,
+      "compareAt": 7999,
+      "rating": 4.4,
+      "reviewCount": 364,
+      "image": {
+        "src": "/compressed-images/compressed/headphones.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/headphones.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/headphones.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "open ear",
+        "running",
+        "headphones",
+        "wireless"
+      ]
+    },
+    {
+      "id": "p137",
+      "name": "Nova Podcast Mic Kit",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 4999,
+      "compareAt": 5999,
+      "rating": 4.5,
+      "reviewCount": 218,
+      "image": {
+        "src": "/compressed-images/compressed/microphone.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/microphone.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/microphone.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "microphone",
+        "podcast",
+        "streaming",
+        "usb"
+      ]
+    },
+    {
+      "id": "p138",
+      "name": "Kinetik Smart Pen Tablet",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 5799,
+      "compareAt": 6999,
+      "rating": 4.4,
+      "reviewCount": 178,
+      "image": {
+        "src": "/compressed-images/compressed/tablet.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/tablet.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/tablet.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "tablet",
+        "drawing",
+        "pen",
+        "creative"
+      ]
+    },
+    {
+      "id": "p139",
+      "name": "Kinetik HDMI Capture Card",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 3299,
+      "compareAt": 3999,
+      "rating": 4.3,
+      "reviewCount": 206,
+      "image": {
+        "src": "/compressed-images/compressed/capture-card.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/capture-card.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/capture-card.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "capture card",
+        "streaming",
+        "hdmi",
+        "video"
+      ]
+    },
+    {
+      "id": "p140",
+      "name": "Nova Kids Earbuds",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 1499,
+      "compareAt": 1899,
+      "rating": 4.1,
+      "reviewCount": 264,
+      "image": {
+        "src": "/compressed-images/compressed/earbuds.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/earbuds.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/earbuds.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "kids",
+        "earbuds",
+        "volume limit",
+        "school"
+      ]
+    },
+    {
+      "id": "p141",
+      "name": "Kinetik Power Station 300",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 15999,
+      "compareAt": 18999,
+      "rating": 4.5,
+      "reviewCount": 132,
+      "image": {
+        "src": "/compressed-images/compressed/powerbank.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/powerbank.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/powerbank.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "power station",
+        "camping",
+        "backup",
+        "battery"
+      ]
+    },
+    {
+      "id": "p142",
+      "name": "Kinetik Wireless Keyboard Combo",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 2899,
+      "compareAt": 3499,
+      "rating": 4.2,
+      "reviewCount": 390,
+      "image": {
+        "src": "/compressed-images/compressed/keyboard.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/keyboard.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/keyboard.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "keyboard",
+        "mouse",
+        "combo",
+        "wireless"
+      ]
+    },
+    {
+      "id": "p143",
+      "name": "Nova Turntable Speaker",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 9999,
+      "compareAt": 11999,
+      "rating": 4.4,
+      "reviewCount": 156,
+      "image": {
+        "src": "/compressed-images/compressed/speaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/speaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/speaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "turntable",
+        "vinyl",
+        "speaker",
+        "retro"
+      ]
+    },
+    {
+      "id": "p144",
+      "name": "Kinetik Smart Home Hub",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 6999,
+      "compareAt": 8299,
+      "rating": 4.3,
+      "reviewCount": 284,
+      "image": {
+        "src": "/compressed-images/compressed/speaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/speaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/speaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "hub",
+        "smart home",
+        "wifi",
+        "speaker"
+      ]
+    },
+    {
+      "id": "p145",
+      "name": "Kinetik Mini Projector",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 11999,
+      "compareAt": 13999,
+      "rating": 4.2,
+      "reviewCount": 228,
+      "image": {
+        "src": "/compressed-images/compressed/projector.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/projector.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/projector.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "projector",
+        "mini",
+        "home cinema",
+        "portable"
+      ]
+    },
+    {
+      "id": "p146",
+      "name": "Loom Linen Kurta",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1499,
+      "compareAt": 1999,
+      "rating": 4.3,
+      "reviewCount": 286,
+      "image": {
+        "src": "/compressed-images/compressed/shirt.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/shirt.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/shirt.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "kurta",
+        "linen",
+        "ethnic",
+        "festive"
+      ]
+    },
+    {
+      "id": "p147",
+      "name": "Loom Oxford Formal Shirt",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1899,
+      "compareAt": 2399,
+      "rating": 4.4,
+      "reviewCount": 342,
+      "image": {
+        "src": "/compressed-images/compressed/shirt.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/shirt.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/shirt.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "formal",
+        "shirt",
+        "office",
+        "cotton"
+      ]
+    },
+    {
+      "id": "p148",
+      "name": "Loom Graphic Oversized Tee",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 999,
+      "compareAt": 1299,
+      "rating": 4.2,
+      "reviewCount": 612,
+      "image": {
+        "src": "/compressed-images/compressed/shirt.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/shirt.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/shirt.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "tee",
+        "graphic",
+        "oversized",
+        "casual"
+      ]
+    },
+    {
+      "id": "p149",
+      "name": "Stride Court Sneakers",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 3699,
+      "compareAt": 4499,
+      "rating": 4.5,
+      "reviewCount": 740,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "court",
+        "sneakers",
+        "white",
+        "casual"
+      ]
+    },
+    {
+      "id": "p150",
+      "name": "Stride Runners Pro",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 4999,
+      "compareAt": 5999,
+      "rating": 4.6,
+      "reviewCount": 522,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "running",
+        "shoes",
+        "sports",
+        "cushioned"
+      ]
+    },
+    {
+      "id": "p151",
+      "name": "Stride Leather Sandals",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 1999,
+      "compareAt": 2499,
+      "rating": 4.1,
+      "reviewCount": 286,
+      "image": {
+        "src": "/compressed-images/compressed/sandals.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sandals.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sandals.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "sandals",
+        "leather",
+        "summer",
+        "daily"
+      ]
+    },
+    {
+      "id": "p152",
+      "name": "Loom Hobo Shoulder Bag",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 2499,
+      "compareAt": 3199,
+      "rating": 4.3,
+      "reviewCount": 244,
+      "image": {
+        "src": "/compressed-images/compressed/bag.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bag.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bag.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "bag",
+        "shoulder",
+        "hobo",
+        "women"
+      ]
+    },
+    {
+      "id": "p153",
+      "name": "Loom Anti-Theft Backpack",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 3499,
+      "compareAt": 4299,
+      "rating": 4.5,
+      "reviewCount": 612,
+      "image": {
+        "src": "/compressed-images/compressed/backpack.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/backpack.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/backpack.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "backpack",
+        "anti theft",
+        "travel",
+        "laptop"
+      ]
+    },
+    {
+      "id": "p154",
+      "name": "Loom Canvas Sling",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 999,
+      "compareAt": 1299,
+      "rating": 4.1,
+      "reviewCount": 338,
+      "image": {
+        "src": "/compressed-images/compressed/backpack.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/backpack.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/backpack.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "sling",
+        "canvas",
+        "crossbody",
+        "daily"
+      ]
+    },
+    {
+      "id": "p155",
+      "name": "Stride Polarized Wayfarers",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 1899,
+      "compareAt": 2399,
+      "rating": 4.4,
+      "reviewCount": 402,
+      "image": {
+        "src": "/compressed-images/compressed/sunglasses.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sunglasses.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sunglasses.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "wayfarer",
+        "polarized",
+        "sunglasses",
+        "uv"
+      ]
+    },
+    {
+      "id": "p156",
+      "name": "Stride Knit Beanie",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 699,
+      "compareAt": 899,
+      "rating": 4.2,
+      "reviewCount": 256,
+      "image": {
+        "src": "/compressed-images/compressed/beanie.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/beanie.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/beanie.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "beanie",
+        "winter",
+        "knit",
+        "warm"
+      ]
+    },
+    {
+      "id": "p157",
+      "name": "Loom Quilted Jacket",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 4499,
+      "compareAt": 5499,
+      "rating": 4.5,
+      "reviewCount": 188,
+      "image": {
+        "src": "/compressed-images/compressed/jacket.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/jacket.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/jacket.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "jacket",
+        "quilted",
+        "winter",
+        "layer"
+      ]
+    },
+    {
+      "id": "p158",
+      "name": "Loom Chinos Slim Fit",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1599,
+      "compareAt": 1999,
+      "rating": 4.2,
+      "reviewCount": 398,
+      "image": {
+        "src": "/compressed-images/compressed/pants.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/pants.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/pants.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "chinos",
+        "trousers",
+        "office",
+        "cotton"
+      ]
+    },
+    {
+      "id": "p159",
+      "name": "Stride Flip Flops",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 599,
+      "compareAt": 799,
+      "rating": 4,
+      "reviewCount": 610,
+      "image": {
+        "src": "/compressed-images/compressed/sandals.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sandals.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sandals.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "flip flops",
+        "beach",
+        "casual",
+        "summer"
+      ]
+    },
+    {
+      "id": "p160",
+      "name": "Stride Walking Shoes",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 3199,
+      "compareAt": 3899,
+      "rating": 4.4,
+      "reviewCount": 468,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "walking",
+        "sneakers",
+        "comfort",
+        "daily"
+      ]
+    },
+    {
+      "id": "p161",
+      "name": "Loom Silk Blend Scarf",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1299,
+      "compareAt": 1699,
+      "rating": 4.3,
+      "reviewCount": 164,
+      "image": {
+        "src": "/compressed-images/compressed/scarf.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/scarf.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/scarf.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "scarf",
+        "silk",
+        "winter",
+        "gifting"
+      ]
+    },
+    {
+      "id": "p162",
+      "name": "Loom Weekender Duffel",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 3999,
+      "compareAt": 4899,
+      "rating": 4.4,
+      "reviewCount": 214,
+      "image": {
+        "src": "/compressed-images/compressed/bag.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bag.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bag.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "duffel",
+        "weekender",
+        "travel",
+        "bag"
+      ]
+    },
+    {
+      "id": "p163",
+      "name": "Stride Classic Loafers",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 2999,
+      "compareAt": 3599,
+      "rating": 4.3,
+      "reviewCount": 276,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "loafers",
+        "leather",
+        "formal",
+        "office"
+      ]
+    },
+    {
+      "id": "p164",
+      "name": "Loom Puffer Vest",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 2699,
+      "compareAt": 3299,
+      "rating": 4.2,
+      "reviewCount": 152,
+      "image": {
+        "src": "/compressed-images/compressed/jacket.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/jacket.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/jacket.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "vest",
+        "puffer",
+        "winter",
+        "travel"
+      ]
+    },
+    {
+      "id": "p165",
+      "name": "Loom Canvas Tote XL",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1299,
+      "compareAt": 1699,
+      "rating": 4.4,
+      "reviewCount": 482,
+      "image": {
+        "src": "/compressed-images/compressed/bag.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bag.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bag.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "tote",
+        "xl",
+        "shopper",
+        "canvas"
+      ]
+    },
+    {
+      "id": "p166",
+      "name": "Brightside Arc Reading Lamp",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 3299,
+      "compareAt": 3999,
+      "rating": 4.5,
+      "reviewCount": 218,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "lamp",
+        "reading",
+        "floor",
+        "minimal"
+      ]
+    },
+    {
+      "id": "p167",
+      "name": "Brightside Brass Desk Lamp",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 2799,
+      "compareAt": 3399,
+      "rating": 4.4,
+      "reviewCount": 186,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "desk lamp",
+        "brass",
+        "study",
+        "classic"
+      ]
+    },
+    {
+      "id": "p168",
+      "name": "Brightside Rechargeable Table Lamp",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 2199,
+      "compareAt": 2799,
+      "rating": 4.2,
+      "reviewCount": 432,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "table lamp",
+        "rechargeable",
+        "portable",
+        "mood"
+      ]
+    },
+    {
+      "id": "p169",
+      "name": "Loom Microfiber Bedsheet",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 1799,
+      "compareAt": 2299,
+      "rating": 4.3,
+      "reviewCount": 512,
+      "image": {
+        "src": "/compressed-images/compressed/bedding.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bedding.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bedding.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "bedsheet",
+        "microfiber",
+        "double",
+        "soft"
+      ]
+    },
+    {
+      "id": "p170",
+      "name": "Loom Sofa Throw Set",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 2199,
+      "compareAt": 2799,
+      "rating": 4.4,
+      "reviewCount": 176,
+      "image": {
+        "src": "/compressed-images/compressed/bedding.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bedding.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bedding.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "throw",
+        "sofa",
+        "set",
+        "cozy"
+      ]
+    },
+    {
+      "id": "p171",
+      "name": "Loom Memory Foam Pillow",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 1499,
+      "compareAt": 1899,
+      "rating": 4.5,
+      "reviewCount": 644,
+      "image": {
+        "src": "/compressed-images/compressed/cushion.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cushion.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cushion.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "pillow",
+        "memory foam",
+        "sleep",
+        "neck"
+      ]
+    },
+    {
+      "id": "p172",
+      "name": "Brightside Cast Iron Skillet",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 2299,
+      "compareAt": 2899,
+      "rating": 4.6,
+      "reviewCount": 368,
+      "image": {
+        "src": "/compressed-images/compressed/cookware.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cookware.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cookware.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "skillet",
+        "cast iron",
+        "cooking",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "p173",
+      "name": "Brightside Stainless Steel Tiffin",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 999,
+      "compareAt": 1299,
+      "rating": 4.3,
+      "reviewCount": 486,
+      "image": {
+        "src": "/compressed-images/compressed/cookware.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cookware.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cookware.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "tiffin",
+        "lunch box",
+        "steel",
+        "office"
+      ]
+    },
+    {
+      "id": "p174",
+      "name": "Brightside Glass Coffee Server",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1699,
+      "compareAt": 2099,
+      "rating": 4.4,
+      "reviewCount": 246,
+      "image": {
+        "src": "/compressed-images/compressed/bottle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bottle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bottle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "coffee",
+        "server",
+        "glass",
+        "pour over"
+      ]
+    },
+    {
+      "id": "p175",
+      "name": "Brightside Aroma Lamp Diffuser",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1999,
+      "compareAt": 2499,
+      "rating": 4.2,
+      "reviewCount": 318,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "diffuser",
+        "aroma",
+        "lamp",
+        "bedroom"
+      ]
+    },
+    {
+      "id": "p176",
+      "name": "Brightside Bamboo Organizer",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1299,
+      "compareAt": 1599,
+      "rating": 4.3,
+      "reviewCount": 204,
+      "image": {
+        "src": "/compressed-images/compressed/organizer.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/organizer.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/organizer.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "organizer",
+        "bamboo",
+        "desk",
+        "storage"
+      ]
+    },
+    {
+      "id": "p177",
+      "name": "Loom Cotton Table Runner",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 899,
+      "compareAt": 1199,
+      "rating": 4.1,
+      "reviewCount": 168,
+      "image": {
+        "src": "/compressed-images/compressed/bedding.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bedding.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bedding.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "table runner",
+        "cotton",
+        "dining",
+        "decor"
+      ]
+    },
+    {
+      "id": "p178",
+      "name": "Brightside Ceramic Tea Set",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 2499,
+      "compareAt": 2999,
+      "rating": 4.4,
+      "reviewCount": 142,
+      "image": {
+        "src": "/compressed-images/compressed/mug.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/mug.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/mug.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "tea set",
+        "ceramic",
+        "cups",
+        "gifting"
+      ]
+    },
+    {
+      "id": "p179",
+      "name": "Brightside Hanging Planter",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1199,
+      "compareAt": 1499,
+      "rating": 4.3,
+      "reviewCount": 186,
+      "image": {
+        "src": "/compressed-images/compressed/plant.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/plant.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/plant.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "planter",
+        "hanging",
+        "balcony",
+        "plant"
+      ]
+    },
+    {
+      "id": "p180",
+      "name": "Brightside Monstera Indoor Plant",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1299,
+      "compareAt": 1599,
+      "rating": 4.5,
+      "reviewCount": 374,
+      "image": {
+        "src": "/compressed-images/compressed/plant.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/plant.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/plant.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "monstera",
+        "plant",
+        "indoor",
+        "decor"
+      ]
+    },
+    {
+      "id": "p181",
+      "name": "Loom Kitchen Towel Set",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 599,
+      "compareAt": 799,
+      "rating": 4.2,
+      "reviewCount": 432,
+      "image": {
+        "src": "/compressed-images/compressed/bedding.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bedding.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bedding.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "towels",
+        "kitchen",
+        "cotton",
+        "set"
+      ]
+    },
+    {
+      "id": "p182",
+      "name": "Loom Storage Ottoman",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 3499,
+      "compareAt": 4299,
+      "rating": 4.3,
+      "reviewCount": 128,
+      "image": {
+        "src": "/compressed-images/compressed/cushion.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cushion.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cushion.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "ottoman",
+        "storage",
+        "seating",
+        "living room"
+      ]
+    },
+    {
+      "id": "p183",
+      "name": "Brightside Scented Wax Melts",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 499,
+      "compareAt": 699,
+      "rating": 4.2,
+      "reviewCount": 356,
+      "image": {
+        "src": "/compressed-images/compressed/candle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/candle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/candle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "wax melts",
+        "scent",
+        "home",
+        "fragrance"
+      ]
+    },
+    {
+      "id": "p184",
+      "name": "Brightside Stainless Lunch Jar",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1099,
+      "compareAt": 1399,
+      "rating": 4.1,
+      "reviewCount": 242,
+      "image": {
+        "src": "/compressed-images/compressed/bottle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bottle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bottle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "lunch jar",
+        "insulated",
+        "steel",
+        "office"
+      ]
+    },
+    {
+      "id": "p185",
+      "name": "Loom Faux Fur Cushion",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 1199,
+      "compareAt": 1499,
+      "rating": 4.4,
+      "reviewCount": 198,
+      "image": {
+        "src": "/compressed-images/compressed/cushion.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cushion.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cushion.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "cushion",
+        "faux fur",
+        "sofa",
+        "winter"
+      ]
+    },
+    {
+      "id": "p186",
+      "name": "Petal Lab Cica Repair Serum",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 1399,
+      "compareAt": 1799,
+      "rating": 4.5,
+      "reviewCount": 724,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "cica",
+        "serum",
+        "repair",
+        "sensitive skin"
+      ]
+    },
+    {
+      "id": "p187",
+      "name": "Petal Lab Niacinamide Toner",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 649,
+      "compareAt": 849,
+      "rating": 4.3,
+      "reviewCount": 598,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "niacinamide",
+        "toner",
+        "pores",
+        "oily skin"
+      ]
+    },
+    {
+      "id": "p188",
+      "name": "Petal Lab Overnight Lip Mask",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 549,
+      "compareAt": 699,
+      "rating": 4.4,
+      "reviewCount": 486,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "lip mask",
+        "overnight",
+        "hydration",
+        "lips"
+      ]
+    },
+    {
+      "id": "p189",
+      "name": "Petal Lab Matte Compact",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 699,
+      "compareAt": 899,
+      "rating": 4.2,
+      "reviewCount": 420,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "compact",
+        "matte",
+        "makeup",
+        "oil control"
+      ]
+    },
+    {
+      "id": "p190",
+      "name": "Petal Lab Curl Defining Cream",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 749,
+      "compareAt": 949,
+      "rating": 4.3,
+      "reviewCount": 318,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "hair cream",
+        "curls",
+        "frizz",
+        "styling"
+      ]
+    },
+    {
+      "id": "p191",
+      "name": "Petal Lab Volumizing Shampoo",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 599,
+      "compareAt": 779,
+      "rating": 4.4,
+      "reviewCount": 812,
+      "image": {
+        "src": "/compressed-images/compressed/haircare.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/haircare.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/haircare.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "shampoo",
+        "volume",
+        "hair",
+        "haircare"
+      ]
+    },
+    {
+      "id": "p192",
+      "name": "Petal Lab Repair Hair Serum",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 799,
+      "compareAt": 999,
+      "rating": 4.3,
+      "reviewCount": 542,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "hair serum",
+        "repair",
+        "frizz",
+        "shine"
+      ]
+    },
+    {
+      "id": "p193",
+      "name": "Petal Lab Bright Eye Cream",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 999,
+      "compareAt": 1299,
+      "rating": 4.2,
+      "reviewCount": 364,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "eye cream",
+        "dark circles",
+        "brightening",
+        "skincare"
+      ]
+    },
+    {
+      "id": "p194",
+      "name": "Petal Lab Ubtan Face Scrub",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 449,
+      "compareAt": 599,
+      "rating": 4.4,
+      "reviewCount": 688,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "face scrub",
+        "ubtan",
+        "exfoliate",
+        "glow"
+      ]
+    },
+    {
+      "id": "p195",
+      "name": "Petal Lab Rose Body Wash",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 499,
+      "compareAt": 649,
+      "rating": 4.2,
+      "reviewCount": 602,
+      "image": {
+        "src": "/compressed-images/compressed/haircare.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/haircare.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/haircare.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "body wash",
+        "rose",
+        "shower",
+        "refreshing"
+      ]
+    },
+    {
+      "id": "p196",
+      "name": "Petal Lab Cocoa Body Lotion",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 699,
+      "compareAt": 899,
+      "rating": 4.3,
+      "reviewCount": 456,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "body lotion",
+        "cocoa",
+        "moisturizer",
+        "winter"
+      ]
+    },
+    {
+      "id": "p197",
+      "name": "Petal Lab Precision Kajal",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 349,
+      "compareAt": 449,
+      "rating": 4.4,
+      "reviewCount": 948,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "kajal",
+        "precision",
+        "eyes",
+        "bold"
+      ]
+    },
+    {
+      "id": "p198",
+      "name": "Petal Lab Satin Lip Color",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 649,
+      "compareAt": 799,
+      "rating": 4.2,
+      "reviewCount": 378,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "lip color",
+        "satin",
+        "makeup",
+        "party"
+      ]
+    },
+    {
+      "id": "p199",
+      "name": "Petal Lab Green Tea Face Mist",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 399,
+      "compareAt": 499,
+      "rating": 4.3,
+      "reviewCount": 528,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "face mist",
+        "green tea",
+        "refreshing",
+        "skincare"
+      ]
+    },
+    {
+      "id": "p200",
+      "name": "Petal Lab Almond Scrub Combo",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 799,
+      "compareAt": 999,
+      "rating": 4.2,
+      "reviewCount": 214,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "scrub",
+        "almond",
+        "combo",
+        "gifting"
+      ]
+    },
+    {
+      "id": "p201",
+      "name": "Jaldi Farms Full Cream Milk 1L",
+      "brand": "Jaldi Farms",
+      "category": "grocery",
+      "price": 72,
+      "compareAt": 78,
+      "rating": 4.5,
+      "reviewCount": 2400,
+      "image": {
+        "src": "/compressed-images/compressed/milk.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/milk.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/milk.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "milk",
+        "dairy",
+        "full cream",
+        "daily"
+      ]
+    },
+    {
+      "id": "p202",
+      "name": "Jaldi Farms Toned Milk 500ml",
+      "brand": "Jaldi Farms",
+      "category": "grocery",
+      "price": 34,
+      "compareAt": 36,
+      "rating": 4.4,
+      "reviewCount": 1950,
+      "image": {
+        "src": "/compressed-images/compressed/milk.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/milk.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/milk.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "milk",
+        "toned",
+        "dairy",
+        "daily"
+      ]
+    },
+    {
+      "id": "p203",
+      "name": "Daily Basket Whole Wheat Bread",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 55,
+      "compareAt": 60,
+      "rating": 4.3,
+      "reviewCount": 860,
+      "image": {
+        "src": "/compressed-images/compressed/bread.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bread.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bread.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "bread",
+        "wheat",
+        "bakery",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "p204",
+      "name": "Daily Basket Multigrain Bread",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 69,
+      "compareAt": 75,
+      "rating": 4.2,
+      "reviewCount": 420,
+      "image": {
+        "src": "/compressed-images/compressed/bread.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bread.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bread.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "bread",
+        "multigrain",
+        "healthy",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "p205",
+      "name": "Jaldi Farms Robusta Bananas 6 pcs",
+      "brand": "Jaldi Farms",
+      "category": "grocery",
+      "price": 48,
+      "compareAt": 60,
+      "rating": 4.4,
+      "reviewCount": 1320,
+      "image": {
+        "src": "/compressed-images/compressed/fruit.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/fruit.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/fruit.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "banana",
+        "fruit",
+        "fresh",
+        "robusta"
+      ]
+    },
+    {
+      "id": "p206",
+      "name": "Jaldi Farms Shimla Apples 4 pcs",
+      "brand": "Jaldi Farms",
+      "category": "grocery",
+      "price": 149,
+      "compareAt": 179,
+      "rating": 4.3,
+      "reviewCount": 640,
+      "image": {
+        "src": "/compressed-images/compressed/fruit.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/fruit.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/fruit.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "apple",
+        "fruit",
+        "shimla",
+        "fresh"
+      ]
+    },
+    {
+      "id": "p207",
+      "name": "Daily Basket Basmati Rice 5kg",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 549,
+      "compareAt": 649,
+      "rating": 4.5,
+      "reviewCount": 512,
+      "image": {
+        "src": "/compressed-images/compressed/staples.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/staples.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/staples.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "rice",
+        "basmati",
+        "grain",
+        "staples"
+      ]
+    },
+    {
+      "id": "p208",
+      "name": "Daily Basket Whole Wheat Atta 5kg",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 259,
+      "compareAt": 289,
+      "rating": 4.4,
+      "reviewCount": 788,
+      "image": {
+        "src": "/compressed-images/compressed/staples.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/staples.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/staples.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "atta",
+        "wheat flour",
+        "chapati",
+        "staples"
+      ]
+    },
+    {
+      "id": "p209",
+      "name": "Daily Basket Toor Dal 1kg",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 169,
+      "compareAt": 189,
+      "rating": 4.3,
+      "reviewCount": 486,
+      "image": {
+        "src": "/compressed-images/compressed/staples.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/staples.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/staples.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "dal",
+        "toor",
+        "pulses",
+        "staples"
+      ]
+    },
+    {
+      "id": "p210",
+      "name": "Daily Basket Sunflower Oil 1L",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 139,
+      "compareAt": 159,
+      "rating": 4.2,
+      "reviewCount": 610,
+      "image": {
+        "src": "/compressed-images/compressed/beverage.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/beverage.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/beverage.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "oil",
+        "sunflower",
+        "cooking",
+        "kitchen"
+      ]
+    },
+    {
+      "id": "p211",
+      "name": "Daily Basket Sea Salt Chips",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 20,
+      "rating": 4.1,
+      "reviewCount": 1540,
+      "image": {
+        "src": "/compressed-images/compressed/snacks.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/snacks.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/snacks.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "chips",
+        "snacks",
+        "salt",
+        "crispy"
+      ]
+    },
+    {
+      "id": "p212",
+      "name": "Daily Basket Masala Oats 500g",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 99,
+      "compareAt": 115,
+      "rating": 4.2,
+      "reviewCount": 390,
+      "image": {
+        "src": "/compressed-images/compressed/staples.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/staples.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/staples.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "oats",
+        "masala",
+        "breakfast",
+        "healthy"
+      ]
+    },
+    {
+      "id": "p213",
+      "name": "Jaldi Farms Orange Juice 1L",
+      "brand": "Jaldi Farms",
+      "category": "grocery",
+      "price": 119,
+      "compareAt": 139,
+      "rating": 4.3,
+      "reviewCount": 520,
+      "image": {
+        "src": "/compressed-images/compressed/beverage.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/beverage.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/beverage.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "juice",
+        "orange",
+        "beverage",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "p214",
+      "name": "Jaldi Farms Paneer 200g",
+      "brand": "Jaldi Farms",
+      "category": "grocery",
+      "price": 99,
+      "compareAt": 110,
+      "rating": 4.4,
+      "reviewCount": 720,
+      "image": {
+        "src": "/compressed-images/compressed/fresh.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/fresh.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/fresh.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "paneer",
+        "dairy",
+        "protein",
+        "fresh"
+      ]
+    },
+    {
+      "id": "p215",
+      "name": "Jaldi Farms Farm Eggs 6 pcs",
+      "brand": "Jaldi Farms",
+      "category": "grocery",
+      "price": 60,
+      "rating": 4.3,
+      "reviewCount": 680,
+      "image": {
+        "src": "/compressed-images/compressed/fresh.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/fresh.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/fresh.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "eggs",
+        "farm",
+        "protein",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "p216",
+      "name": "Daily Basket Green Tea Bags 25 pcs",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 149,
+      "compareAt": 175,
+      "rating": 4.4,
+      "reviewCount": 440,
+      "image": {
+        "src": "/compressed-images/compressed/staples.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/staples.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/staples.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "green tea",
+        "tea bags",
+        "beverage",
+        "healthy"
+      ]
+    },
+    {
+      "id": "p217",
+      "name": "Daily Basket Roasted Almonds 250g",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 249,
+      "compareAt": 299,
+      "rating": 4.5,
+      "reviewCount": 560,
+      "image": {
+        "src": "/compressed-images/compressed/staples.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/staples.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/staples.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "almonds",
+        "dry fruits",
+        "healthy",
+        "snacks"
+      ]
+    },
+    {
+      "id": "p218",
+      "name": "Daily Basket Instant Coffee 100g",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 199,
+      "compareAt": 229,
+      "rating": 4.3,
+      "reviewCount": 640,
+      "image": {
+        "src": "/compressed-images/compressed/beverage.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/beverage.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/beverage.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "coffee",
+        "instant",
+        "beverage",
+        "morning"
+      ]
+    },
+    {
+      "id": "p219",
+      "name": "Jaldi Farms Curd Cup 400g",
+      "brand": "Jaldi Farms",
+      "category": "grocery",
+      "price": 45,
+      "compareAt": 50,
+      "rating": 4.2,
+      "reviewCount": 910,
+      "image": {
+        "src": "/compressed-images/compressed/milk.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/milk.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/milk.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "curd",
+        "dahi",
+        "dairy",
+        "fresh"
+      ]
+    }
+  ],
+  "totalCount": 219
+}
