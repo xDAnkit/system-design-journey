@@ -1,0 +1,6 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  display: block;
+  width: 100%;
+}

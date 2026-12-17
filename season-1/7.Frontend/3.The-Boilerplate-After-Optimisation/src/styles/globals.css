@@ -1,0 +1,143 @@
+/*
+ * Theme variables. The values mirror src/styles/tokens.
+ * A component never writes a raw value, it reads a variable from here.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* color */
+  --color-text: #1c2a1f;
+  --color-text-muted: #5b6b60;
+  --color-background: #ffffff;
+  --color-background-alt: #f4f7f3;
+  --color-border: #e1e8e1;
+  --color-brand: #0c831f;
+  --color-brand-strong: #086b19;
+  --color-accent: #f8cb46;
+  --color-accent-strong: #a16207;
+  --color-success: #0c831f;
+  --color-warning: #b45309;
+  --color-danger: #dc2626;
+  --color-on-brand: #ffffff;
+  --color-on-accent: #16241b;
+  --color-on-danger: #ffffff;
+
+  /* space */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 40px;
+  --space-8: 48px;
+
+  /* radius */
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+
+  /* shadow */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.12);
+  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.16);
+
+  /* type */
+  --font-body: system-ui, sans-serif;
+  --font-heading: system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-xxl: 32px;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 700;
+  --line-tight: 1.2;
+  --line-normal: 1.5;
+  --line-loose: 1.7;
+
+  /* stack order */
+  --z-sticky: 10;
+  --z-drawer: 40;
+  --z-modal: 50;
+  --z-toast: 60;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-text: #f2f8f3;
+  --color-text-muted: #b4c6b8;
+  --color-background: #0d1711;
+  --color-background-alt: #132218;
+  --color-border: #294233;
+  --color-brand: #4ade80;
+  --color-brand-strong: #86efac;
+  --color-accent: #f8cb46;
+  --color-accent-strong: #fde68a;
+  --color-success: #4ade80;
+  --color-warning: #fbbf24;
+  --color-danger: #f87171;
+  --color-on-brand: #07130b;
+  --color-on-accent: #16241b;
+  --color-on-danger: #1f0a0a;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  line-height: var(--line-normal);
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
+  }
+}

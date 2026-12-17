@@ -1,0 +1,57 @@
+{
+  "brand": "Jaldi-The Late",
+  "tagline": "Everything you need, delivered in 10 minutes.",
+  "legal": "Jaldi-The Late demo store. Accounts, cart and orders are saved in this browser only.",
+  "columns": [
+    {
+      "id": "shop",
+      "title": "Shop",
+      "items": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "Catalog",
+          "href": "/catalog"
+        },
+        {
+          "label": "Cart",
+          "href": "/cart"
+        }
+      ]
+    },
+    {
+      "id": "account",
+      "title": "Account",
+      "items": [
+        {
+          "label": "Checkout",
+          "href": "/checkout"
+        },
+        {
+          "label": "Orders",
+          "href": "/orders"
+        },
+        {
+          "label": "Profile",
+          "href": "/account/profile"
+        }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "Team",
+      "items": [
+        {
+          "label": "Admin dashboard",
+          "href": "/admin"
+        },
+        {
+          "label": "Seller centre",
+          "href": "/seller"
+        }
+      ]
+    }
+  ]
+}

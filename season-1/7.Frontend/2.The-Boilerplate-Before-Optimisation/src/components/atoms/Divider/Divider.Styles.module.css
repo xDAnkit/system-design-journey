@@ -1,0 +1,36 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.horizontal {
+  width: 100%;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.vertical {
+  align-self: stretch;
+  width: 1px;
+  min-height: var(--space-4);
+  background: var(--color-border);
+}
+
+.labelled {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.labelled::before,
+.labelled::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.label {
+  white-space: nowrap;
+}

@@ -1,0 +1,33 @@
+{
+  "name": "image-compressor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compress images from the CLI or a local web UI. TinyPNG and CloudConvert level output using sharp.",
+  "type": "module",
+  "bin": {
+    "image-compressor": "dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsup",
+    "start": "node dist/cli.js",
+    "ui": "tsx src/server.ts",
+    "ui:prod": "node dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/**/*.test.ts"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.11.0",
+    "busboy": "^1.6.0",
+    "fflate": "^0.8.2",
+    "picocolors": "^1.1.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/busboy": "^1.5.4",
+    "@types/node": "^24.0.0",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}

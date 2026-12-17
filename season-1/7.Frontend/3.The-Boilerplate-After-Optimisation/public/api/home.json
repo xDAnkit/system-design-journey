@@ -1,0 +1,197 @@
+{
+  "heroSlides": [
+    {
+      "id": "audio",
+      "eyebrow": "Delivery in 10 minutes",
+      "title": "Stock up on daily essentials",
+      "body": "Electronics, fashion, home, beauty and grocery delivered to your door in 10 minutes.",
+      "primaryLabel": "Shop now",
+      "primaryHref": "/catalog",
+      "secondaryLabel": "Explore categories",
+      "secondaryHref": "/catalog?category=electronics",
+      "badge": "10 min delivery",
+      "art": "electronics",
+      "artLabel": "Audio and wearables",
+      "image": {
+        "src": "/compressed-images/compressed/electronics.webp",
+        "width": 1536,
+        "height": 1024,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/electronics.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/tablet/electronics.webp",
+            "width": 768,
+            "tier": "tablet"
+          },
+          {
+            "url": "/compressed-images/desktop/electronics.webp",
+            "width": 1440,
+            "tier": "desktop"
+          },
+          {
+            "url": "/compressed-images/compressed/electronics.webp",
+            "width": 1536,
+            "tier": "compressed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fashion",
+      "eyebrow": "Fast fashion drop",
+      "title": "Fresh style in 10 minutes",
+      "body": "Tees, sneakers, bags and layers picked for work, weekends and travel.",
+      "primaryLabel": "Shop fashion",
+      "primaryHref": "/catalog?category=fashion",
+      "secondaryLabel": "See sneakers",
+      "secondaryHref": "/catalog?q=sneakers",
+      "badge": "10 min delivery",
+      "art": "fashion",
+      "artLabel": "Style and accessories",
+      "image": {
+        "src": "/compressed-images/compressed/fashion.webp",
+        "width": 1536,
+        "height": 1024,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/fashion.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/tablet/fashion.webp",
+            "width": 768,
+            "tier": "tablet"
+          },
+          {
+            "url": "/compressed-images/desktop/fashion.webp",
+            "width": 1440,
+            "tier": "desktop"
+          },
+          {
+            "url": "/compressed-images/compressed/fashion.webp",
+            "width": 1536,
+            "tier": "compressed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "home",
+      "eyebrow": "Home essentials, fast",
+      "title": "Your home picks in 10 minutes",
+      "body": "Lamps, cushions, cookware and decor brought to your door without the wait.",
+      "primaryLabel": "Shop home",
+      "primaryHref": "/catalog?category=home",
+      "secondaryLabel": "Browse lamps",
+      "secondaryHref": "/catalog?q=lamp",
+      "badge": "10 min delivery",
+      "art": "home",
+      "artLabel": "Home and kitchen",
+      "image": {
+        "src": "/compressed-images/compressed/home.webp",
+        "width": 1536,
+        "height": 1024,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/home.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/tablet/home.webp",
+            "width": 768,
+            "tier": "tablet"
+          },
+          {
+            "url": "/compressed-images/desktop/home.webp",
+            "width": 1440,
+            "tier": "desktop"
+          },
+          {
+            "url": "/compressed-images/compressed/home.webp",
+            "width": 1536,
+            "tier": "compressed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "beauty",
+      "eyebrow": "Glow on demand",
+      "title": "Skincare and scent, in 10 minutes",
+      "body": "Serums, sunscreens, lip colours and perfumes from the brands shoppers trust.",
+      "primaryLabel": "Shop beauty",
+      "primaryHref": "/catalog?category=beauty",
+      "secondaryLabel": "Shop serums",
+      "secondaryHref": "/catalog?q=serum",
+      "badge": "10 min delivery",
+      "art": "beauty",
+      "artLabel": "Beauty and self care",
+      "image": {
+        "src": "/compressed-images/compressed/beauty.webp",
+        "width": 1536,
+        "height": 1024,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/beauty.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/tablet/beauty.webp",
+            "width": 768,
+            "tier": "tablet"
+          },
+          {
+            "url": "/compressed-images/desktop/beauty.webp",
+            "width": 1440,
+            "tier": "desktop"
+          },
+          {
+            "url": "/compressed-images/compressed/beauty.webp",
+            "width": 1536,
+            "tier": "compressed"
+          }
+        ]
+      }
+    }
+  ],
+  "popularSearches": [
+    "Headphones",
+    "Smartwatch",
+    "Sneakers",
+    "Lamp",
+    "Serum",
+    "Perfume",
+    "Backpack",
+    "Candle",
+    "Milk"
+  ],
+  "trustItems": [
+    {
+      "id": "delivery",
+      "title": "10 minute delivery",
+      "detail": "From a Jaldi-The Late store near you"
+    },
+    {
+      "id": "returns",
+      "title": "Easy 7 day returns",
+      "detail": "No questions asked on unused items"
+    },
+    {
+      "id": "secure",
+      "title": "Secure payments",
+      "detail": "UPI, cards and net banking"
+    },
+    {
+      "id": "support",
+      "title": "24x7 support",
+      "detail": "Help whenever you need it"
+    }
+  ]
+}

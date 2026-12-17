@@ -1,0 +1,20 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  color: var(--color-brand);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+}
+
+.root:hover {
+  color: var(--color-brand-strong);
+}
+
+.muted {
+  color: var(--color-text-muted);
+}
+
+.muted:hover {
+  color: var(--color-text);
+}

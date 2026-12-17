@@ -1,0 +1,40 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circle {
+  display: block;
+  border-style: solid;
+  border-color: var(--color-border);
+  border-top-color: var(--color-brand);
+  border-radius: var(--radius-pill);
+  animation: spin 700ms linear infinite;
+}
+
+.sm .circle {
+  width: var(--text-sm);
+  height: var(--text-sm);
+  border-width: 2px;
+}
+
+.md .circle {
+  width: var(--text-xl);
+  height: var(--text-xl);
+  border-width: 3px;
+}
+
+.lg .circle {
+  width: var(--text-xxl);
+  height: var(--text-xxl);
+  border-width: 4px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

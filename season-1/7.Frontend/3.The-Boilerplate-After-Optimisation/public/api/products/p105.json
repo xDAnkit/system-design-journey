@@ -1,0 +1,181 @@
+{
+  "product": {
+    "id": "p105",
+    "name": "Petal Lab Hyaluronic Serum",
+    "brand": "Petal Lab",
+    "category": "beauty",
+    "price": 1099,
+    "compareAt": 1399,
+    "rating": 4.3,
+    "reviewCount": 640,
+    "image": {
+      "src": "/compressed-images/compressed/serum.webp",
+      "width": 512,
+      "height": 512,
+      "variants": [
+        {
+          "url": "/compressed-images/mobile/serum.webp",
+          "width": 480,
+          "tier": "mobile"
+        },
+        {
+          "url": "/compressed-images/compressed/serum.webp",
+          "width": 512,
+          "tier": "compressed"
+        }
+      ]
+    },
+    "inStock": true,
+    "tag": "new",
+    "keywords": [
+      "hyaluronic",
+      "serum",
+      "hydration",
+      "face"
+    ]
+  },
+  "related": [
+    {
+      "id": "p4",
+      "name": "Glow Serum 30ml",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 899,
+      "compareAt": 1199,
+      "rating": 4.1,
+      "reviewCount": 876,
+      "image": {
+        "src": "/compressed-images/compressed/serum.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/serum.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/serum.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "serum",
+        "skincare",
+        "face",
+        "glow",
+        "vitamin"
+      ]
+    },
+    {
+      "id": "p22",
+      "name": "Velvet Matte Lipstick",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 749,
+      "compareAt": 999,
+      "rating": 4.4,
+      "reviewCount": 690,
+      "image": {
+        "src": "/compressed-images/compressed/makeup.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/makeup.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/makeup.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "lipstick",
+        "makeup",
+        "matte",
+        "velvet",
+        "lip"
+      ]
+    },
+    {
+      "id": "p23",
+      "name": "Bloom Eau de Parfum",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 2899,
+      "compareAt": 3799,
+      "rating": 4.5,
+      "reviewCount": 534,
+      "image": {
+        "src": "/compressed-images/compressed/perfume.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/perfume.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/perfume.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "perfume",
+        "fragrance",
+        "parfum",
+        "scent",
+        "floral"
+      ]
+    },
+    {
+      "id": "p24",
+      "name": "Dew Moisturizer Cream",
+      "brand": "Petal Lab",
+      "category": "beauty",
+      "price": 1099,
+      "compareAt": 1399,
+      "rating": 4.3,
+      "reviewCount": 728,
+      "image": {
+        "src": "/compressed-images/compressed/cream.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cream.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cream.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "cream",
+        "moisturizer",
+        "skincare",
+        "face",
+        "hydrating"
+      ]
+    }
+  ]
+}

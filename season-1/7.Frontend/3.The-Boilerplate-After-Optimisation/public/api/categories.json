@@ -1,0 +1,139 @@
+{
+  "items": [
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "count": 128,
+      "image": {
+        "src": "/compressed-images/compressed/electronics-2.webp",
+        "width": 1024,
+        "height": 1024,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/electronics-2.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/tablet/electronics-2.webp",
+            "width": 768,
+            "tier": "tablet"
+          },
+          {
+            "url": "/compressed-images/compressed/electronics-2.webp",
+            "width": 1024,
+            "tier": "compressed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "count": 342,
+      "image": {
+        "src": "/compressed-images/compressed/fashion-2.webp",
+        "width": 1024,
+        "height": 1024,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/fashion-2.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/tablet/fashion-2.webp",
+            "width": 768,
+            "tier": "tablet"
+          },
+          {
+            "url": "/compressed-images/compressed/fashion-2.webp",
+            "width": 1024,
+            "tier": "compressed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "home",
+      "name": "Home and kitchen",
+      "count": 96,
+      "image": {
+        "src": "/compressed-images/compressed/home-2.webp",
+        "width": 1024,
+        "height": 1024,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/home-2.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/tablet/home-2.webp",
+            "width": 768,
+            "tier": "tablet"
+          },
+          {
+            "url": "/compressed-images/compressed/home-2.webp",
+            "width": 1024,
+            "tier": "compressed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "beauty",
+      "name": "Beauty",
+      "count": 54,
+      "image": {
+        "src": "/compressed-images/compressed/beauty-2.webp",
+        "width": 1024,
+        "height": 1024,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/beauty-2.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/tablet/beauty-2.webp",
+            "width": 768,
+            "tier": "tablet"
+          },
+          {
+            "url": "/compressed-images/compressed/beauty-2.webp",
+            "width": 1024,
+            "tier": "compressed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "grocery",
+      "name": "Grocery",
+      "count": 120,
+      "image": {
+        "src": "/compressed-images/compressed/grocery.webp",
+        "width": 1024,
+        "height": 1024,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/grocery.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/tablet/grocery.webp",
+            "width": 768,
+            "tier": "tablet"
+          },
+          {
+            "url": "/compressed-images/compressed/grocery.webp",
+            "width": 1024,
+            "tier": "compressed"
+          }
+        ]
+      }
+    }
+  ]
+}
