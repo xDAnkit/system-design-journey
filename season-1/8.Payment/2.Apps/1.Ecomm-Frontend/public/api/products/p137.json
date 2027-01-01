@@ -1,0 +1,182 @@
+{
+  "product": {
+    "id": "p137",
+    "name": "Nova Podcast Mic Kit",
+    "brand": "Nova Audio",
+    "category": "electronics",
+    "price": 4999,
+    "compareAt": 5999,
+    "rating": 4.5,
+    "reviewCount": 218,
+    "image": {
+      "src": "/compressed-images/compressed/microphone.webp",
+      "width": 512,
+      "height": 512,
+      "variants": [
+        {
+          "url": "/compressed-images/mobile/microphone.webp",
+          "width": 480,
+          "tier": "mobile"
+        },
+        {
+          "url": "/compressed-images/compressed/microphone.webp",
+          "width": 512,
+          "tier": "compressed"
+        }
+      ]
+    },
+    "inStock": true,
+    "tag": "limited",
+    "keywords": [
+      "microphone",
+      "podcast",
+      "streaming",
+      "usb"
+    ]
+  },
+  "related": [
+    {
+      "id": "p1",
+      "name": "Aurora Wireless Headphones",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 4999,
+      "compareAt": 7999,
+      "rating": 4.6,
+      "reviewCount": 1284,
+      "image": {
+        "src": "/compressed-images/compressed/headphones.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/headphones.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/headphones.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "wireless",
+        "bluetooth",
+        "over ear",
+        "audio",
+        "music"
+      ]
+    },
+    {
+      "id": "p5",
+      "name": "Pulse Smart Watch",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 8999,
+      "rating": 4.5,
+      "reviewCount": 2310,
+      "image": {
+        "src": "/compressed-images/compressed/watch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/watch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/watch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "smartwatch",
+        "watch",
+        "fitness",
+        "tracker",
+        "wearable"
+      ]
+    },
+    {
+      "id": "p9",
+      "name": "Echo Mini Speaker",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 2499,
+      "compareAt": 3299,
+      "rating": 4.4,
+      "reviewCount": 742,
+      "image": {
+        "src": "/compressed-images/compressed/speaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/speaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/speaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "speaker",
+        "bluetooth",
+        "wireless",
+        "sound",
+        "music"
+      ]
+    },
+    {
+      "id": "p10",
+      "name": "Terra Mechanical Keyboard",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 5499,
+      "compareAt": 6499,
+      "rating": 4.6,
+      "reviewCount": 418,
+      "image": {
+        "src": "/compressed-images/compressed/keyboard.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/keyboard.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/keyboard.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "keyboard",
+        "mechanical",
+        "typing",
+        "desk",
+        "computer"
+      ]
+    }
+  ]
+}

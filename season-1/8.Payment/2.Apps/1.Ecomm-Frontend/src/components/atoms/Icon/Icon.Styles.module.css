@@ -1,0 +1,22 @@
+/* Tokens only. No hex, no magic numbers. Size follows the type scale. */
+
+.root {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  flex: none;
+  fill: currentColor;
+  vertical-align: middle;
+}
+
+.sm {
+  font-size: var(--text-sm);
+}
+
+.md {
+  font-size: var(--text-md);
+}
+
+.lg {
+  font-size: var(--text-xl);
+}

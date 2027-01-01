@@ -1,0 +1,14 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  position: relative;
+  font-family: var(--font-body);
+}
+
+.panel {
+  position: absolute;
+  top: calc(100% + var(--space-1));
+  left: 0;
+  right: 0;
+  z-index: var(--z-sticky);
+}

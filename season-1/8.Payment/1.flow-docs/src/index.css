@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --safe-area-inset-top: env(safe-area-inset-top, 0px);
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --ink: #16213a;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --primary: #1d4ed8;
+  --primary-soft: #eff4ff;
+  --success: #15803d;
+  --fail: #dc2626;
+  --warn: #d97706;
+}
+html, body { background: var(--bg); }
+body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: var(--ink); }
+.mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+
+.dotgrid {
+  background-image: radial-gradient(circle, #dbe3ef 1.1px, transparent 1.1px);
+  background-size: 22px 22px;
+}
+.node-card {
+  transition: scale .35s cubic-bezier(.34,1.56,.64,1), box-shadow .35s ease, border-color .3s ease;
+}
+.node-card:hover { scale: 1.09; box-shadow: 0 14px 34px rgba(22,33,58,.16); z-index: 30; }
+.node-active { box-shadow: 0 0 0 3px rgba(29,78,216,.25), 0 12px 28px rgba(22,33,58,.14); }
+@keyframes tipPop {
+  0% { opacity: 0; transform: scale(.55) translateY(10px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+.node-tip { animation: tipPop .38s cubic-bezier(.34,1.56,.64,1) both; transform-origin: bottom center; }
+@keyframes floaty {
+  0%,100% { transform: translate(-50%,-130%) translateY(0); }
+  50% { transform: translate(-50%,-130%) translateY(-4px); }
+}
+.packet-chip { animation: floaty 1.1s ease-in-out infinite; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp .45s ease both; }
+@keyframes cardPop {
+  0% { opacity: 0; transform: scale(.75); }
+  100% { opacity: 1; transform: scale(1); }
+}
+.check-card { animation: cardPop .32s cubic-bezier(.34,1.56,.64,1) both; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }

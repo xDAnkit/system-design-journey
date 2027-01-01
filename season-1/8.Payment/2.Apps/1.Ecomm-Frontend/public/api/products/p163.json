@@ -1,0 +1,180 @@
+{
+  "product": {
+    "id": "p163",
+    "name": "Stride Classic Loafers",
+    "brand": "Stride",
+    "category": "fashion",
+    "price": 2999,
+    "compareAt": 3599,
+    "rating": 4.3,
+    "reviewCount": 276,
+    "image": {
+      "src": "/compressed-images/compressed/sneaker.webp",
+      "width": 512,
+      "height": 512,
+      "variants": [
+        {
+          "url": "/compressed-images/mobile/sneaker.webp",
+          "width": 480,
+          "tier": "mobile"
+        },
+        {
+          "url": "/compressed-images/compressed/sneaker.webp",
+          "width": 512,
+          "tier": "compressed"
+        }
+      ]
+    },
+    "inStock": true,
+    "keywords": [
+      "loafers",
+      "leather",
+      "formal",
+      "office"
+    ]
+  },
+  "related": [
+    {
+      "id": "p2",
+      "name": "Terra Cotton Shirt",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 1299,
+      "compareAt": 1899,
+      "rating": 4.3,
+      "reviewCount": 342,
+      "image": {
+        "src": "/compressed-images/compressed/shirt.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/shirt.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/shirt.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "cotton",
+        "shirt",
+        "clothing",
+        "top",
+        "casual"
+      ]
+    },
+    {
+      "id": "p7",
+      "name": "Daily Canvas Sneakers",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 2999,
+      "compareAt": 3999,
+      "rating": 4.2,
+      "reviewCount": 560,
+      "image": {
+        "src": "/compressed-images/compressed/sneaker.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sneaker.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sneaker.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "shoes",
+        "sneakers",
+        "canvas",
+        "footwear",
+        "casual"
+      ]
+    },
+    {
+      "id": "p13",
+      "name": "Slate Aviator Sunglasses",
+      "brand": "Stride",
+      "category": "fashion",
+      "price": 1699,
+      "compareAt": 2299,
+      "rating": 4.4,
+      "reviewCount": 286,
+      "image": {
+        "src": "/compressed-images/compressed/sunglasses.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/sunglasses.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/sunglasses.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "sunglasses",
+        "shades",
+        "aviator",
+        "eyewear"
+      ]
+    },
+    {
+      "id": "p14",
+      "name": "Voyager Canvas Backpack",
+      "brand": "Loom and Co",
+      "category": "fashion",
+      "price": 2799,
+      "compareAt": 3599,
+      "rating": 4.5,
+      "reviewCount": 388,
+      "image": {
+        "src": "/compressed-images/compressed/backpack.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/backpack.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/backpack.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "backpack",
+        "bag",
+        "travel",
+        "college",
+        "canvas"
+      ]
+    }
+  ]
+}

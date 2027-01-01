@@ -1,0 +1,180 @@
+{
+  "id": "home",
+  "label": "Home and kitchen",
+  "caption": "Loved lamps, cookware and decor picks for warm rooms.",
+  "products": [
+    {
+      "id": "p85",
+      "name": "Brightside Insulated Coffee Tumbler",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1199,
+      "compareAt": 1499,
+      "rating": 4.5,
+      "reviewCount": 712,
+      "image": {
+        "src": "/compressed-images/compressed/bottle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bottle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bottle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "tumbler",
+        "coffee",
+        "insulated",
+        "travel"
+      ]
+    },
+    {
+      "id": "p171",
+      "name": "Loom Memory Foam Pillow",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 1499,
+      "compareAt": 1899,
+      "rating": 4.5,
+      "reviewCount": 644,
+      "image": {
+        "src": "/compressed-images/compressed/cushion.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/cushion.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/cushion.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "pillow",
+        "memory foam",
+        "sleep",
+        "neck"
+      ]
+    },
+    {
+      "id": "p78",
+      "name": "Brightside Smart LED Bulb Pack",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1299,
+      "compareAt": 1699,
+      "rating": 4.2,
+      "reviewCount": 640,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "bulb",
+        "smart",
+        "led",
+        "wifi"
+      ]
+    },
+    {
+      "id": "p98",
+      "name": "Brightside Ceramic Coffee Mug",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 599,
+      "compareAt": 799,
+      "rating": 4.4,
+      "reviewCount": 512,
+      "image": {
+        "src": "/compressed-images/compressed/mug.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/mug.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/mug.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "mug",
+        "coffee",
+        "ceramic",
+        "cup"
+      ]
+    },
+    {
+      "id": "p169",
+      "name": "Loom Microfiber Bedsheet",
+      "brand": "Loom and Co",
+      "category": "home",
+      "price": 1799,
+      "compareAt": 2299,
+      "rating": 4.3,
+      "reviewCount": 512,
+      "image": {
+        "src": "/compressed-images/compressed/bedding.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bedding.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bedding.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "bedsheet",
+        "microfiber",
+        "double",
+        "soft"
+      ]
+    }
+  ]
+}

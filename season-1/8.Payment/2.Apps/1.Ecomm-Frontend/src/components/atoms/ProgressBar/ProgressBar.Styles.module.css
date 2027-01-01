@@ -1,0 +1,17 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  width: 100%;
+  height: var(--space-2);
+  overflow: hidden;
+  background: var(--color-background-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  background: var(--color-brand);
+  transition: width 200ms ease;
+}

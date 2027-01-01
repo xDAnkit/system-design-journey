@@ -1,0 +1,183 @@
+{
+  "id": "electronics",
+  "label": "Electronics",
+  "caption": "Most viewed audio, wearables and smart devices this week.",
+  "products": [
+    {
+      "id": "p5",
+      "name": "Pulse Smart Watch",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 8999,
+      "rating": 4.5,
+      "reviewCount": 2310,
+      "image": {
+        "src": "/compressed-images/compressed/watch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/watch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/watch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "limited",
+      "keywords": [
+        "smartwatch",
+        "watch",
+        "fitness",
+        "tracker",
+        "wearable"
+      ]
+    },
+    {
+      "id": "p28",
+      "name": "Pulse Air Smartwatch",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 11999,
+      "compareAt": 13999,
+      "rating": 4.6,
+      "reviewCount": 1520,
+      "image": {
+        "src": "/compressed-images/compressed/smartwatch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/smartwatch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/smartwatch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "smartwatch",
+        "amoled",
+        "fitness",
+        "calling"
+      ]
+    },
+    {
+      "id": "p36",
+      "name": "Nimbus Pro Earbuds",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 4999,
+      "compareAt": 6299,
+      "rating": 4.5,
+      "reviewCount": 1340,
+      "image": {
+        "src": "/compressed-images/compressed/earbuds.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/earbuds.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/earbuds.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "earbuds",
+        "anc",
+        "tws",
+        "bluetooth"
+      ]
+    },
+    {
+      "id": "p1",
+      "name": "Aurora Wireless Headphones",
+      "brand": "Nova Audio",
+      "category": "electronics",
+      "price": 4999,
+      "compareAt": 7999,
+      "rating": 4.6,
+      "reviewCount": 1284,
+      "image": {
+        "src": "/compressed-images/compressed/headphones.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/headphones.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/headphones.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "wireless",
+        "bluetooth",
+        "over ear",
+        "audio",
+        "music"
+      ]
+    },
+    {
+      "id": "p128",
+      "name": "Kinetik Ultra Smartwatch",
+      "brand": "Kinetik",
+      "category": "electronics",
+      "price": 13999,
+      "compareAt": 16999,
+      "rating": 4.7,
+      "reviewCount": 1120,
+      "image": {
+        "src": "/compressed-images/compressed/smartwatch.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/smartwatch.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/smartwatch.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "amoled",
+        "smartwatch",
+        "calling",
+        "premium"
+      ]
+    }
+  ]
+}

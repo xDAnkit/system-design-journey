@@ -1,0 +1,14 @@
+{
+  "name": "jaldi-payment-gateway",
+  "version": "1.0.0",
+  "description": "Mock payment gateway for the Jaldi payment demo",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

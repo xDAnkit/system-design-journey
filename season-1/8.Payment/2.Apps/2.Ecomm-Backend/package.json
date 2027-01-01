@@ -1,0 +1,50 @@
+{
+  "name": "jaldi-backend",
+  "version": "1.0.0",
+  "description": "Jaldi payment backend, source of truth",
+  "main": "src/server.ts",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "start": "tsx src/server.ts",
+    "build": "tsup",
+    "migrate": "tsx src/database/migrate.ts",
+    "seed": "tsx src/database/seeds/seed.ts",
+    "seed:reset": "tsx src/database/seeds/seed.ts --reset",
+    "test": "node --import tsx --test --test-concurrency=1 src/tests/flow.test.ts src/tests/race.test.ts src/tests/security.test.ts src/tests/money.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^9.5.1",
+    "@fastify/compress": "^9.2.0",
+    "@fastify/cors": "^11.3.0",
+    "@fastify/helmet": "^13.1.1",
+    "bcrypt": "^6.0.0",
+    "fastify": "^5.12.5",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.9.5",
+    "pg": "^8.13.1",
+    "redis": "^6.2.1",
+    "winston": "^3.19.0",
+    "zod": "^4.5.4"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^26.4.1",
+    "@types/pg": "^8.11.10",
+    "tsup": "^8.5.1",
+    "tsx": "^4.20.0",
+    "typescript": "^7.0.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.5.2",
+      "onFail": "download"
+    }
+  },
+  "type": "module"
+}
