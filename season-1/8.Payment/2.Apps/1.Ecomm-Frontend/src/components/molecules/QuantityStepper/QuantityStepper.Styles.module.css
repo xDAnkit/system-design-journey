@@ -1,0 +1,17 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-family: var(--font-body);
+}
+
+.value {
+  min-width: var(--space-6);
+  text-align: center;
+  font-size: var(--text-md);
+  font-weight: var(--weight-medium);
+  line-height: var(--line-tight);
+  color: var(--color-text);
+}

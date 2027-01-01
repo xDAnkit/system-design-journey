@@ -1,0 +1,1 @@
+export { AdminPayments } from "./AdminPayments";

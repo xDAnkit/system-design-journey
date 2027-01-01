@@ -1,0 +1,23 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-background);
+}
+
+.kpi {
+  min-height: calc(var(--space-8) * 3);
+}
+
+.section {
+  min-height: calc(var(--space-8) * 9);
+}
+
+.cards {
+  min-height: calc(var(--space-8) * 6);
+}

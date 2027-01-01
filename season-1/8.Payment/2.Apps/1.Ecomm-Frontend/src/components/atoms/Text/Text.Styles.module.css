@@ -1,0 +1,57 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  font-family: var(--font-body);
+  line-height: var(--line-normal);
+  color: var(--color-text);
+}
+
+.xs {
+  font-size: var(--text-xs);
+}
+
+.sm {
+  font-size: var(--text-sm);
+}
+
+.md {
+  font-size: var(--text-md);
+}
+
+.lg {
+  font-size: var(--text-lg);
+}
+
+.muted {
+  color: var(--color-text-muted);
+}
+
+.brand {
+  color: var(--color-brand);
+}
+
+.danger {
+  color: var(--color-danger);
+}
+
+.success {
+  color: var(--color-success);
+}
+
+.regular {
+  font-weight: var(--weight-regular);
+}
+
+.medium {
+  font-weight: var(--weight-medium);
+}
+
+.bold {
+  font-weight: var(--weight-bold);
+}
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

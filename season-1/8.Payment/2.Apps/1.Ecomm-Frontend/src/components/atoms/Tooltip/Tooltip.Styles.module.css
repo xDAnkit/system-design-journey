@@ -1,0 +1,32 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.bubble {
+  position: absolute;
+  bottom: calc(100% + var(--space-2));
+  left: 50%;
+  z-index: var(--z-sticky);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--color-text);
+  color: var(--color-background);
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  line-height: var(--line-tight);
+  white-space: nowrap;
+  transform: translateX(-50%);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 120ms ease;
+}
+
+.root:hover .bubble,
+.root:focus-within .bubble {
+  opacity: 1;
+  visibility: visible;
+}

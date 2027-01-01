@@ -1,0 +1,24 @@
+/* Tokens only. No hex, no magic numbers. */
+
+.root {
+  font-family: var(--font-heading);
+  font-weight: var(--weight-bold);
+  line-height: var(--line-tight);
+  color: var(--color-text);
+}
+
+.sm {
+  font-size: var(--text-lg);
+}
+
+.md {
+  font-size: var(--text-xl);
+}
+
+.lg {
+  font-size: var(--text-xxl);
+}
+
+.xl {
+  font-size: calc(var(--text-xxl) * 1.25);
+}

@@ -1,0 +1,178 @@
+{
+  "product": {
+    "id": "p207",
+    "name": "Daily Basket Basmati Rice 5kg",
+    "brand": "Daily Basket",
+    "category": "grocery",
+    "price": 549,
+    "compareAt": 649,
+    "rating": 4.5,
+    "reviewCount": 512,
+    "image": {
+      "src": "/compressed-images/compressed/staples.webp",
+      "width": 512,
+      "height": 512,
+      "variants": [
+        {
+          "url": "/compressed-images/mobile/staples.webp",
+          "width": 480,
+          "tier": "mobile"
+        },
+        {
+          "url": "/compressed-images/compressed/staples.webp",
+          "width": 512,
+          "tier": "compressed"
+        }
+      ]
+    },
+    "inStock": true,
+    "tag": "bestseller",
+    "keywords": [
+      "rice",
+      "basmati",
+      "grain",
+      "staples"
+    ]
+  },
+  "related": [
+    {
+      "id": "p201",
+      "name": "Jaldi Farms Full Cream Milk 1L",
+      "brand": "Jaldi Farms",
+      "category": "grocery",
+      "price": 72,
+      "compareAt": 78,
+      "rating": 4.5,
+      "reviewCount": 2400,
+      "image": {
+        "src": "/compressed-images/compressed/milk.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/milk.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/milk.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "milk",
+        "dairy",
+        "full cream",
+        "daily"
+      ]
+    },
+    {
+      "id": "p202",
+      "name": "Jaldi Farms Toned Milk 500ml",
+      "brand": "Jaldi Farms",
+      "category": "grocery",
+      "price": 34,
+      "compareAt": 36,
+      "rating": 4.4,
+      "reviewCount": 1950,
+      "image": {
+        "src": "/compressed-images/compressed/milk.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/milk.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/milk.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "milk",
+        "toned",
+        "dairy",
+        "daily"
+      ]
+    },
+    {
+      "id": "p203",
+      "name": "Daily Basket Whole Wheat Bread",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 55,
+      "compareAt": 60,
+      "rating": 4.3,
+      "reviewCount": 860,
+      "image": {
+        "src": "/compressed-images/compressed/bread.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bread.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bread.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "bread",
+        "wheat",
+        "bakery",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "p204",
+      "name": "Daily Basket Multigrain Bread",
+      "brand": "Daily Basket",
+      "category": "grocery",
+      "price": 69,
+      "compareAt": 75,
+      "rating": 4.2,
+      "reviewCount": 420,
+      "image": {
+        "src": "/compressed-images/compressed/bread.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/bread.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/bread.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "bread",
+        "multigrain",
+        "healthy",
+        "breakfast"
+      ]
+    }
+  ]
+}

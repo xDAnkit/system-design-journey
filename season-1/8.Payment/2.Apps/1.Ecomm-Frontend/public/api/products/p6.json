@@ -1,0 +1,178 @@
+{
+  "product": {
+    "id": "p6",
+    "name": "Weave Throw Blanket",
+    "brand": "Loom and Co",
+    "category": "home",
+    "price": 1750,
+    "rating": 4.4,
+    "reviewCount": 98,
+    "image": {
+      "src": "/compressed-images/compressed/bedding.webp",
+      "width": 512,
+      "height": 512,
+      "variants": [
+        {
+          "url": "/compressed-images/mobile/bedding.webp",
+          "width": 480,
+          "tier": "mobile"
+        },
+        {
+          "url": "/compressed-images/compressed/bedding.webp",
+          "width": 512,
+          "tier": "compressed"
+        }
+      ]
+    },
+    "inStock": true,
+    "keywords": [
+      "blanket",
+      "throw",
+      "bed",
+      "sofa",
+      "warm"
+    ]
+  },
+  "related": [
+    {
+      "id": "p3",
+      "name": "Halo Desk Lamp",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 2450,
+      "rating": 4.7,
+      "reviewCount": 210,
+      "image": {
+        "src": "/compressed-images/compressed/lamp.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/lamp.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/lamp.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "keywords": [
+        "desk",
+        "lamp",
+        "light",
+        "study",
+        "table"
+      ]
+    },
+    {
+      "id": "p8",
+      "name": "Clay Mug Set of 2",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 749,
+      "rating": 4.8,
+      "reviewCount": 64,
+      "image": {
+        "src": "/compressed-images/compressed/mug.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/mug.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/mug.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": false,
+      "keywords": [
+        "mug",
+        "cup",
+        "coffee",
+        "tea",
+        "ceramic"
+      ]
+    },
+    {
+      "id": "p18",
+      "name": "Terra Ceramic Planter",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 1199,
+      "compareAt": 1599,
+      "rating": 4.5,
+      "reviewCount": 132,
+      "image": {
+        "src": "/compressed-images/compressed/plant.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/plant.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/plant.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "new",
+      "keywords": [
+        "planter",
+        "plant",
+        "pot",
+        "ceramic",
+        "garden"
+      ]
+    },
+    {
+      "id": "p19",
+      "name": "Amber Soy Candle",
+      "brand": "Brightside",
+      "category": "home",
+      "price": 899,
+      "compareAt": 1199,
+      "rating": 4.6,
+      "reviewCount": 442,
+      "image": {
+        "src": "/compressed-images/compressed/candle.webp",
+        "width": 512,
+        "height": 512,
+        "variants": [
+          {
+            "url": "/compressed-images/mobile/candle.webp",
+            "width": 480,
+            "tier": "mobile"
+          },
+          {
+            "url": "/compressed-images/compressed/candle.webp",
+            "width": 512,
+            "tier": "compressed"
+          }
+        ]
+      },
+      "inStock": true,
+      "tag": "bestseller",
+      "keywords": [
+        "candle",
+        "soy",
+        "aroma",
+        "home",
+        "fragrance"
+      ]
+    }
+  ]
+}
